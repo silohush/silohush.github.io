@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0C0A0A">
+<meta name="description" content="Official links for PROJECT 00: Discord, Roblox, Instagram, GitHub and TikTok.">
+<title>PROJECT 00</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root {
+  /* One visual world: a rain-soaked gothic city at night. Single dark theme by design. */
+  --ink: #0C0A0A;
+  --surface: rgba(110, 99, 99, 0.30);
+  --surface-press: rgba(110, 99, 99, 0.48);
+  --hairline: rgba(237, 230, 220, 0.14);
+  --bone: #EDE6DC;
+  --muted: #A89D95;
+  --amber: #E0A458;
+  --violet: #9B7CF6;
+  --font-display: "Cinzel", "Trajan Pro", "Times New Roman", serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: var(--ink); color: var(--bone); }
+body { font: 400 16px/1.5 var(--font-body); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; z-index: 0; }
+.veil {
+  position: fixed; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(130% 75% at 50% 40%, rgba(12,10,10,0) 0%, rgba(12,10,10,0.35) 62%, rgba(12,10,10,0.8) 100%),
+    linear-gradient(180deg, rgba(12,10,10,0) 0%, rgba(12,10,10,0.35) 55%, rgba(12,10,10,0.75) 100%);
+}
+
+main {
+  position: relative; z-index: 2;
+  width: min(100% - 32px, 440px);
+  margin: 0 auto;
+  padding: clamp(56px, 12vh, 104px) 0 40px;
+  display: flex; flex-direction: column; align-items: center;
+}
+
+.crest {
+  width: 104px; height: 104px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 35%, #2a2323 0%, #120e0e 70%);
+  box-shadow: 0 0 0 1.5px var(--amber), 0 0 0 6px rgba(224,164,88,0.10), 0 0 36px rgba(224,164,88,0.22), inset 0 0 22px rgba(0,0,0,0.8);
+  margin-bottom: 26px;
+}
+.crest span {
+  font: 600 38px/1 var(--font-display); letter-spacing: 0.04em; padding-left: 0.04em;
+  background: linear-gradient(180deg, #F4EEE6 0%, #CFC4BA 45%, #8E8178 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+h1 {
+  margin: 0;
+  font: 700 clamp(2.15rem, 1.5rem + 3vw, 2.9rem)/1.05 var(--font-display);
+  letter-spacing: 0.14em; padding-left: 0.14em; text-align: center; text-wrap: balance;
+  background: linear-gradient(180deg, #F6F1EA 0%, #D9CFC5 42%, #8F8279 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(0,0,0,0.7));
+}
+.handle { margin: 10px 0 0; font-size: 0.95rem; font-weight: 500; letter-spacing: 0.02em; color: var(--muted); }
+
+.rule {
+  display: flex; align-items: center; gap: 12px;
+  width: 180px; margin: 24px 0 30px; color: var(--amber); opacity: 0.85;
+}
+.rule::before, .rule::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(224,164,88,0.7)); }
+.rule::after { background: linear-gradient(90deg, rgba(224,164,88,0.7), transparent); }
+.rule svg { width: 9px; height: 9px; }
+
+.links { list-style: none; margin: 0; padding: 0; width: 100%; display: flex; flex-direction: column; gap: 14px; }
+.links a {
+  position: relative; display: grid; grid-template-columns: 28px 1fr 28px; align-items: center;
+  min-height: 60px; padding: 0 20px;
+  border-radius: 14px; border: 1px solid var(--hairline);
+  background: var(--surface);
+  -webkit-backdrop-filter: blur(14px) saturate(120%); backdrop-filter: blur(14px) saturate(120%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.06), 0 10px 30px rgba(0,0,0,0.35);
+  color: var(--bone); text-decoration: none;
+  font-weight: 600; font-size: 1.02rem; letter-spacing: 0.04em;
+  transition: transform 160ms cubic-bezier(0.2, 0, 0, 1), border-color 200ms ease, box-shadow 200ms ease, background-color 200ms ease;
+  opacity: 0; transform: translateY(12px);
+  animation: rise 560ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
+  animation-delay: calc(240ms + var(--i) * 80ms);
+}
+.links a .icon { width: 22px; height: 22px; fill: currentColor; opacity: 0.92; }
+.links a .label { text-align: center; }
+.links a .arrow { width: 16px; height: 16px; justify-self: end; stroke: var(--muted); fill: none; stroke-width: 1.6; transition: transform 200ms ease, stroke 200ms ease; }
+.links a:active { transform: scale(0.985); background: var(--surface-press); border-color: rgba(224,164,88,0.65); box-shadow: 0 0 0 1px rgba(224,164,88,0.35), 0 0 26px rgba(224,164,88,0.28); }
+.links a:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+@media (hover: hover) {
+  .links a:hover { border-color: rgba(224,164,88,0.55); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 0 24px rgba(224,164,88,0.18), 0 12px 34px rgba(0,0,0,0.4); }
+  .links a:hover .arrow { transform: translate(2px, -2px); stroke: var(--amber); }
+}
+@keyframes rise { to { opacity: 1; transform: translateY(0); } }
+
+footer { position: relative; z-index: 2; text-align: center; padding: 8px 16px 32px; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(168,157,149,0.7); }
+
+.head-fade { opacity: 0; animation: fade 900ms ease forwards; }
+.head-fade.d1 { animation-delay: 60ms; } .head-fade.d2 { animation-delay: 140ms; } .head-fade.d3 { animation-delay: 200ms; }
+@keyframes fade { to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .links a, .head-fade { animation-duration: 1ms; animation-delay: 0ms; }
+  .links a { transition: none; }
+}
+</style>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<main>
+  <div class="crest head-fade d1" aria-hidden="true"><span>00</span></div>
+  <h1 class="head-fade d2">PROJECT 00</h1>
+  <p class="handle head-fade d3">@purelyproject00</p>
+  <div class="rule head-fade d3" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5z" fill="currentColor"/></svg></div>
+  <ul class="links" id="links"></ul>
+</main>
+<footer>Project 00 · 2026</footer>
+
+<script>
+/* ---------- Links: edit this list to add, remove or reorder ---------- */
+const LINKS = [
+  { label: "Discord",   url: "https://discord.gg/FZemNM4gK2",                       icon: "discord" },
+  { label: "Roblox",    url: "https://www.roblox.com/users/11574513231/profile",    icon: "roblox" },
+  { label: "Instagram", url: "https://www.instagram.com/purelyproject00",           icon: "instagram" },
+  { label: "GitHub",    url: "https://github.com/silohush",                         icon: "github" },
+  { label: "TikTok",    url: "https://www.tiktok.com/@purelyproject00",             icon: "tiktok" },
+];
+/* Brand icons from Simple Icons (CC0). */
+const ICONS = {"discord": "M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z", "roblox": "M18.926 23.998 0 18.892 5.075.002 24 5.108ZM15.348 10.09l-5.282-1.453-1.414 5.273 5.282 1.453z", "instagram": "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077", "github": "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12", "tiktok": "M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"};
+
+(function renderLinks() {
+  const list = document.getElementById("links");
+  LINKS.forEach((l, i) => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = l.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.style.setProperty("--i", i);
+    a.setAttribute("aria-label", l.label + " (opens in a new tab)");
+    const path = ICONS[l.icon] || "";
+    a.innerHTML =
+      '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="' + path + '"/></svg>' +
+      '<span class="label"></span>' +
+      '<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>';
+    a.querySelector(".label").textContent = l.label;
+    li.appendChild(a); list.appendChild(li);
+  });
+})();
+
+/* ---------- Scene: moonlit gothic city, river, lantern, rain ---------- */
+(function scene() {
+  const canvas = document.getElementById("scene");
+  const ctx = canvas.getContext("2d");
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W = 0, H = 0, DPR = 1, sky, city, clouds = [], drops = [], leaves = [], windows = [], lightning = 0, nextBolt = 0, last = 0, t0 = performance.now();
+
+  // Seeded random so the skyline is the same on every visit.
+  let seed = 7;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    build();
+    if (reduce) draw(0, 0);
+  }
+
+  function off(w, h) { const c = document.createElement("canvas"); c.width = Math.round(w * DPR); c.height = Math.round(h * DPR); const x = c.getContext("2d"); x.setTransform(DPR, 0, 0, DPR, 0, 0); return [c, x]; }
+
+  function build() {
+    seed = 7;
+    const horizon = H * 0.50;
+    // Sky
+    let x; [sky, x] = off(W, H);
+    const g = x.createLinearGradient(0, 0, 0, horizon);
+    g.addColorStop(0, "#07080a"); g.addColorStop(0.55, "#16131a"); g.addColorStop(1, "#2a211f");
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    // Stars, faint
+    for (let i = 0; i < 70; i++) { x.fillStyle = "rgba(237,230,220," + (0.08 + rnd() * 0.25) + ")"; x.fillRect(rnd() * W, rnd() * horizon * 0.7, 1, 1); }
+
+    // City silhouette with gothic spires, bridge and water
+    [city, x] = off(W, H);
+    windows = [];
+    const base = horizon;
+    // far layer
+    x.fillStyle = "#151215";
+    let cx = -20;
+    while (cx < W + 40) {
+      const w = 14 + rnd() * 34, h = 18 + rnd() * 46;
+      x.fillRect(cx, base - h, w, h + 2);
+      if (rnd() < 0.35) { x.beginPath(); x.moveTo(cx, base - h); x.lineTo(cx + w / 2, base - h - 12 - rnd() * 22); x.lineTo(cx + w, base - h); x.fill(); }
+      cx += w + rnd() * 6;
+    }
+    // cathedral, off-centre
+    const kx = W * 0.62, ky = base;
+    x.fillStyle = "#100d10";
+    x.fillRect(kx - 46, ky - 70, 92, 72);
+    [[-34, 120], [34, 120], [0, 168]].forEach(([dx, h]) => {
+      x.fillRect(kx + dx - 9, ky - h, 18, h);
+      x.beginPath(); x.moveTo(kx + dx - 11, ky - h); x.lineTo(kx + dx, ky - h - 44); x.lineTo(kx + dx + 11, ky - h); x.fill();
+    });
+    // near layer
+    x.fillStyle = "#0d0b0d";
+    cx = -30;
+    while (cx < W + 40) {
+      const w = 22 + rnd() * 46, h = 10 + rnd() * 34;
+      if (Math.abs(cx - kx) > 60) {
+        x.fillRect(cx, base - h, w, h + 2);
+        if (rnd() < 0.3) { x.beginPath(); x.moveTo(cx + 2, base - h); x.lineTo(cx + w / 2, base - h - 10 - rnd() * 16); x.lineTo(cx + w - 2, base - h); x.fill(); }
+        const n = Math.floor(rnd() * 3);
+        for (let k = 0; k < n; k++) windows.push({ x: cx + 4 + rnd() * (w - 8), y: base - 4 - rnd() * (h - 6), p: rnd() * 6.28, s: 0.4 + rnd() * 0.8 });
+      }
+      cx += w + rnd() * 10;
+    }
+    // bridge with arches
+    const by = base + 6;
+    x.fillStyle = "#0a0809";
+    x.fillRect(0, by - 8, W, 10);
+    for (let ax = 10; ax < W; ax += 74) {
+      x.fillRect(ax, by - 2, 12, 16);
+      x.beginPath(); x.ellipse(ax + 43, by + 14, 31, 14, 0, Math.PI, 0); x.lineTo(ax + 74, by + 2); x.lineTo(ax + 12, by + 2); x.fill();
+    }
+    // water
+    const wg = x.createLinearGradient(0, by + 10, 0, H);
+    wg.addColorStop(0, "#14100f"); wg.addColorStop(1, "#060505");
+    x.fillStyle = wg; x.fillRect(0, by + 10, W, H - by);
+
+    // Clouds
+    clouds = [];
+    for (let i = 0; i < 7; i++) clouds.push({ x: rnd() * W, y: 30 + rnd() * horizon * 0.5, r: 120 + rnd() * 200, s: 2 + rnd() * 5, a: 0.05 + rnd() * 0.07 });
+    // Rain: two depths
+    const count = Math.round(Math.min(220, (W * H) / 5200));
+    drops = [];
+    for (let i = 0; i < count; i++) drops.push(newDrop(true));
+    // Leaves
+    leaves = [];
+    for (let i = 0; i < 6; i++) leaves.push(newLeaf(true));
+  }
+
+  function newDrop(any) {
+    const near = Math.random() < 0.3;
+    return { x: Math.random() * (W + 200) - 100, y: any ? Math.random() * H : -20, l: near ? 18 + Math.random() * 10 : 9 + Math.random() * 7,
+             v: near ? 820 + Math.random() * 260 : 480 + Math.random() * 200, a: near ? 0.22 : 0.12, w: near ? 1.1 : 0.7 };
+  }
+  function newLeaf(any) {
+    return { x: Math.random() * W, y: any ? Math.random() * H : -20, v: 26 + Math.random() * 22, sway: Math.random() * 6.28, r: Math.random() * 6.28, s: 4 + Math.random() * 4 };
+  }
+
+  function draw(t, dt) {
+    const horizon = H * 0.50, by = horizon + 6;
+    ctx.drawImage(sky, 0, 0, W, H);
+
+    // Moon with breathing halo
+    const mx = Math.min(W * 0.14, 90), my = H * 0.075, pulse = reduce ? 0 : Math.sin(t * 0.35) * 0.04;
+    let mg = ctx.createRadialGradient(mx, my, 0, mx, my, 170);
+    mg.addColorStop(0, "rgba(226,222,214," + (0.20 + pulse) + ")"); mg.addColorStop(1, "rgba(226,222,214,0)");
+    ctx.fillStyle = mg; ctx.fillRect(mx - 170, my - 170, 340, 340);
+    ctx.fillStyle = "#e6e0d6"; ctx.beginPath(); ctx.arc(mx, my, 20, 0, 6.283); ctx.fill();
+    ctx.fillStyle = "rgba(160,150,140,0.35)"; ctx.beginPath(); ctx.arc(mx - 7, my - 5, 6, 0, 6.283); ctx.arc(mx + 8, my + 7, 4, 0, 6.283); ctx.fill();
+
+    // Clouds drifting across the moon
+    clouds.forEach(c => {
+      if (!reduce) { c.x += c.s * dt; if (c.x - c.r > W) c.x = -c.r; }
+      const cg = ctx.createRadialGradient(c.x, c.y, 0, c.x, c.y, c.r);
+      cg.addColorStop(0, "rgba(46,40,44," + c.a * 2.2 + ")"); cg.addColorStop(1, "rgba(46,40,44,0)");
+      ctx.fillStyle = cg; ctx.fillRect(c.x - c.r, c.y - c.r * 0.5, c.r * 2, c.r);
+    });
+
+    // Lightning: rare, faint sky flash
+    if (!reduce) {
+      if (t > nextBolt) { lightning = 1; nextBolt = t + 14 + Math.random() * 14; }
+      if (lightning > 0) { ctx.fillStyle = "rgba(200,196,220," + lightning * 0.10 + ")"; ctx.fillRect(0, 0, W, horizon); lightning = Math.max(0, lightning - dt * 2.4); }
+    }
+
+    ctx.drawImage(city, 0, 0, W, H);
+
+    // Window lights flicker
+    windows.forEach(w => {
+      const a = reduce ? 0.6 : 0.45 + Math.sin(t * w.s + w.p) * 0.25;
+      ctx.fillStyle = "rgba(224,164,88," + a + ")"; ctx.fillRect(w.x, w.y, 1.6, 2.2);
+    });
+
+    // Reflections on the water
+    ctx.save();
+    for (let i = 0; i < 26; i++) {
+      const rx = (i * 97.3) % W, ry = by + 18 + ((i * 37) % Math.max(20, H - by - 30));
+      const shimmer = reduce ? 0.12 : 0.08 + (Math.sin(t * 1.6 + i) + 1) * 0.07;
+      ctx.fillStyle = (i % 5 === 0 ? "rgba(226,222,214," : "rgba(224,164,88,") + shimmer + ")";
+      ctx.fillRect(rx + (reduce ? 0 : Math.sin(t * 0.9 + i) * 3), ry, 10 + (i % 4) * 6, 1);
+    }
+    // moon path on water
+    const mp = ctx.createLinearGradient(0, by + 10, 0, H);
+    mp.addColorStop(0, "rgba(226,222,214,0.10)"); mp.addColorStop(1, "rgba(226,222,214,0)");
+    ctx.fillStyle = mp; ctx.fillRect(mx - 20, by + 10, 40, H - by);
+    ctx.restore();
+
+    // Lantern, right edge, flickering
+    const lx = W - Math.max(30, W * 0.07), ly = Math.max(70, H * 0.10);
+    const flick = reduce ? 1 : 0.86 + Math.sin(t * 9.1) * 0.05 + Math.sin(t * 23.7) * 0.04 + (Math.random() < 0.012 ? -0.25 : 0);
+    let lg = ctx.createRadialGradient(lx, ly, 0, lx, ly, 190);
+    lg.addColorStop(0, "rgba(224,164,88," + 0.32 * flick + ")"); lg.addColorStop(0.35, "rgba(224,164,88," + 0.10 * flick + ")"); lg.addColorStop(1, "rgba(224,164,88,0)");
+    ctx.fillStyle = lg; ctx.fillRect(lx - 190, ly - 190, 380, 380);
+    ctx.fillStyle = "#0a0808";
+    ctx.fillRect(lx - 2, ly + 18, 4, H - ly);           // post
+    ctx.fillRect(lx - 14, ly - 20, 28, 4);               // cap
+    ctx.beginPath(); ctx.moveTo(lx - 12, ly - 16); ctx.lineTo(lx + 12, ly - 16); ctx.lineTo(lx + 9, ly + 18); ctx.lineTo(lx - 9, ly + 18); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = "rgba(240,190,120," + 0.9 * flick + ")";
+    ctx.fillRect(lx - 7, ly - 12, 14, 26);
+    ctx.fillStyle = "#0a0808"; ctx.fillRect(lx - 1, ly - 12, 2, 26); ctx.fillRect(lx - 7, ly, 14, 2);
+
+    // Rain
+    ctx.lineCap = "round";
+    drops.forEach(d => {
+      if (!reduce) { d.y += d.v * dt; d.x -= d.v * 0.12 * dt; if (d.y > H + 20) Object.assign(d, newDrop(false)); }
+      const nearLamp = Math.abs(d.x - lx) < 150 && Math.abs(d.y - ly) < 170;
+      ctx.strokeStyle = nearLamp ? "rgba(240,190,120," + (d.a + 0.25) + ")" : "rgba(200,196,206," + d.a + ")";
+      ctx.lineWidth = d.w;
+      ctx.beginPath(); ctx.moveTo(d.x, d.y); ctx.lineTo(d.x + d.l * 0.12, d.y - d.l); ctx.stroke();
+    });
+
+    // A few falling leaves
+    leaves.forEach(f => {
+      if (!reduce) { f.y += f.v * dt; f.sway += dt * 1.3; f.r += dt * 1.7; if (f.y > H + 20) Object.assign(f, newLeaf(false)); }
+      const fx = f.x + Math.sin(f.sway) * 22;
+      ctx.save(); ctx.translate(fx, f.y); ctx.rotate(f.r);
+      ctx.fillStyle = "rgba(92,52,34,0.75)";
+      ctx.beginPath(); ctx.ellipse(0, 0, f.s, f.s * 0.45, 0, 0, 6.283); ctx.fill();
+      ctx.restore();
+    });
+  }
+
+  function loop(now) {
+    const t = (now - t0) / 1000, dt = Math.min(0.05, (now - last) / 1000 || 0);
+    last = now;
+    if (!document.hidden) draw(t, dt);
+    requestAnimationFrame(loop);
+  }
+
+  window.addEventListener("resize", resize);
+  resize();
+  if (!reduce) { nextBolt = 6; requestAnimationFrame(loop); }
+})();
+</script>
+</body>
+</html>
