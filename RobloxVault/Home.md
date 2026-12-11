@@ -9,6 +9,9 @@ tags: [brain/stem]
 
 One brief in, usable work out: research, build, inspect, repair, deliver, learn. Open this folder in Obsidian; use Claude Code from here.
 
+## Topic hubs
+[[Hubs Index]]: [[Hub - Luau]], [[Hub - Gameplay]], [[Hub - Animation]], [[Hub - Blender]], [[Hub - Audio]], [[Hub - VFX]], [[Hub - World Building]], [[Hub - UI]], [[Hub - Studio]], [[Hub - Design]], [[Hub - Styles]], [[Hub - Memory]], [[Hub - Process]]. Find a note by words: `python3 Tools/find.py "camera shake"`.
+
 ## Run now
 - `/make <brief>` production job. `/research <topic>`. `/learn <feedback>`. `/benchmark core`.
 - `python3 Tools/doctor.py --write` then read [[Tool Compatibility]].

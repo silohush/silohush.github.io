@@ -10,3 +10,4 @@ Read `Knowledge/Animation/AnimationTrack and Animator - reference.md` and `Knowl
 - Real import path is a gap: record what you observe in `Knowledge/Animation/Pipeline - Blender to Roblox animation.md`.
 - Capture video or keyframe frames for review when a rig is available.
 - R15 pose-to-pose clips: `Tools/anim_pose.py` (`Knowledge/Workflows/Workflow - R15 pose animation.md`). Always read the pose sheet: sign errors and floating feet show there, not in the numbers.
+- Knowledge first: open `Knowledge/Hubs/Hub - Animation.md`, or run `python3 Tools/find.py "<words from the brief>" --hub animation`, and read the best matches (their Key facts and Pitfalls) before producing anything.

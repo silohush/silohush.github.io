@@ -24,6 +24,7 @@ Status words: **verified** = run with evidence on this machine; **checked off-en
 | [[Workflow - Runway biome map]] | themed lane map, Luau builder | Python, numpy, matplotlib | `Tools/runway_map.py` | checked off-engine; Luau authored | `Examples/Runway/` |
 | [[Workflow - UI build]] | ScreenGui Luau, styled mocks | Python, Pillow | `Tools/ui_build.py` | checked on mocks; Luau authored | `Examples/UI/star_shop/` |
 | [[Workflow - R15 pose animation]] | KeyframeSequence Luau, pose sheet | Python, numpy, Pillow | `Tools/anim_pose.py` | checked off-engine; Luau authored | `Examples/Animation/r15/` |
+| [[Workflow - API lookup and Luau name check]] | offline Roblox API lookup (types, defaults, deprecations); name check of Luau | Python | `Tools/api.py` | implemented; names only | `Tools/data/roblox_api.json` |
 | [[Workflow - Vault operations]] | jobs, lessons, benchmarks | Python | `Tools/new_project.py`, `Tools/learn.py`, `Tools/benchmark.py` | run | `Projects/_template/` |
 
 ## Whole production stack, early view

@@ -23,3 +23,5 @@ Records of what was read and how it was used. Dates are when the page was read. 
 
 ## Provenance and reuse
 Third-party files added to the vault need a row here with owner, license and allowed use. None have been added. The user's references are inputs to jobs; the vault stores observations about them, not copies.
+
+One third-party data file is stored: `Tools/data/roblox_api.json`, a compacted copy of Roblox's `Full-API-Dump.json` for Studio 0.750.0.7502041 (build version-1c723b482cbb4ba4), downloaded from setup.rbxcdn.com on 2026-12-11. Owner: Roblox. It holds API names, types, defaults and tags, and is used only by `Tools/api.py` on this machine. Refresh with `python3 Tools/api.py update`.

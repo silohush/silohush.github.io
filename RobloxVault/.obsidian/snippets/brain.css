@@ -6,7 +6,7 @@
   --graph-node-tag: #36d6ff;
   --graph-node-attachment: #ff7a45;
   --graph-node-unresolved: rgba(255, 255, 255, 0.25);
-  --graph-text: #c9c2ff;
+  --graph-text: #e8e3ff;
 }
 .workspace-leaf-content[data-type="graph"] .view-content {
   background: radial-gradient(ellipse at 50% 48%, #1b1040 0%, #0a0618 52%, #000000 100%);
@@ -16,4 +16,4 @@
 }
 .workspace-leaf-content[data-type="canvas"] .canvas-wrapper { background: radial-gradient(ellipse at 50% 48%, #190d3a 0%, #09051a 55%, #000 100%); }
 .workspace-leaf-content[data-type="canvas"] .canvas-node-container { box-shadow: 0 0 14px 1px var(--canvas-color, rgba(124, 92, 255, .6)); border-radius: 10px; }
-.workspace-leaf-content[data-type="canvas"] .canvas-edges path { filter: drop-shadow(0 0 3px currentColor); stroke-width: 2px; }
+.workspace-leaf-content[data-type="canvas"] .canvas-edges path { filter: drop-shadow(0 0 3px currentColor); stroke-width: 2px; opacity: .55; }

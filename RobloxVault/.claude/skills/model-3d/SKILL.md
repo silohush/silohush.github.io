@@ -10,3 +10,4 @@ Read `Knowledge/3D/Roblox mesh, rig and texture limits - reference.md` and the s
 - Always: scale (1 unit = 1 stud), axes, origin on the ground, normals, UVs 0-1, one material per mesh, frozen transforms, 4 influences max. Render three views. Import in Studio when available and record the result.
 - Style profile first if the style is new: use `style-research`.
 - Voxel pets, props and foliage: `Tools/voxel_forge.py` with a part spec; read `Styles/Style - Voxel stud creatures.md` and `Knowledge/Workflows/Workflow - Voxel forge.md`. Look at the three-view render before delivering.
+- Knowledge first: open `Knowledge/Hubs/Hub - Blender.md`, or run `python3 Tools/find.py "<words from the brief>" --hub blender`, and read the best matches (their Key facts and Pitfalls) before producing anything.

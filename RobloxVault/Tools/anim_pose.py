@@ -105,7 +105,7 @@ def luau(c):
           "\tif k.marker then local m = Instance.new('KeyframeMarker'); m.Name = k.marker; kf:AddMarker(m) end", "\tseq:AddKeyframe(kf)", "end",
           "seq.Parent = rig  -- keep it: right-click > save, or open it in the Animation Editor to polish and publish",
           "local id = game:GetService('KeyframeSequenceProvider'):RegisterKeyframeSequence(seq)  -- temporary id, works only in this Studio session",
-          "local anim = Instance.new('Animation'); anim.AnimationId = id", "local animator = rig:FindFirstChildOfClass('Humanoid'):FindFirstChildOfClass('Animator') or Instance.new('Animator', rig:FindFirstChildOfClass('Humanoid'))",
+          "local anim = Instance.new('Animation'); anim.AnimationId = id", "local animator = rig:FindFirstChildOfClass('Humanoid'):FindFirstChildOfClass('Animator') or (function() local a = Instance.new('Animator'); a.Parent = rig:FindFirstChildOfClass('Humanoid'); return a end)()",
           "local track = animator:LoadAnimation(anim); track:Play(); print('playing', seq.Name, 'length', track.Length)"]
     return "\n".join(L) + "\n"
 

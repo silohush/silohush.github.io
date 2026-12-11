@@ -19,3 +19,6 @@ Follow the eight steps in `Knowledge/Process/Process - Make loop.md`. Do not ski
 8. **Deliver and learn.** Write `run-report.md`: what was built, paths to editable source and ready exports, how to open or integrate, what was tested with measured values, manual steps left. Then `python3 Tools/learn.py add ...` for each generalizable lesson. Run `python3 Tools/vault_check.py` before finishing.
 
 Rules: originals only; references are inputs to this job. Uploads, publishing and credentials need the owner's explicit instruction. Keep everything local unless told otherwise.
+
+## Knowledge lookup (do this in step 1)
+Run `python3 Tools/find.py "<key words of the brief>"` and read the top matches. Hubs per discipline are in `Knowledge/Hubs/`. For full experiences also read `Knowledge/Hubs/Hub - Design.md` (genre templates, economy maths) and `Knowledge/Hubs/Hub - Studio.md` (Studio MCP, testing, publishing).

@@ -1,0 +1,33 @@
+{
+ "name": "lantern_tortoise",
+ "voxels": 25130,
+ "triangles": 9656,
+ "parts_if_built_from_parts": 7904,
+ "extent_studs": [
+  12.4,
+  9.4,
+  7.2
+ ],
+ "colours_used": [
+  "dark",
+  "glow",
+  "moss",
+  "roof",
+  "shell",
+  "shell2",
+  "skin",
+  "skin2",
+  "wood"
+ ],
+ "checks": {
+  "triangles_within_20000": true,
+  "touches_ground": true,
+  "palette_at_most_10": true,
+  "has_glow_accent": true,
+  "roughly_symmetric": true,
+  "single_piece": true
+ },
+ "stray_voxels_removed": 0,
+ "pass": true,
+ "imported_in_studio": false
+}

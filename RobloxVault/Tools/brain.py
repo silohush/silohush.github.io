@@ -3,27 +3,20 @@
 Outputs: .obsidian/{app,appearance,core-plugins,graph}.json, .obsidian/snippets/brain.css,
          `Brain Map.canvas` (notes placed inside a brain silhouette, links drawn as neurons),
          `Brain Preview.png` (rendering of the same layout; what the canvas is meant to look like).
-Also tags every note with `brain/<lobe>` so graph colour groups work with a plain tag query.
+Notes are grouped by topic hub (Tools/hubs.py): each hub sits at a fixed point in the brain and its notes cluster around it.
+Also tags every note with `brain/<hub>` so graph colour groups work with a plain tag query.
 Usage: python3 Tools/brain.py [--no-tags] [--seed N]
 Honest limits: Obsidian is not installed where this was written, so the .obsidian files and the CSS are unverified in the app.
 Obsidian's graph view is force-directed and cannot pin nodes, so only the Canvas (and the PNG) have an exact brain silhouette."""
 import os, re, sys, json, random, math
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import hubs
+GROUPS = hubs.GROUPS
 import numpy as np
 V = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = {".obsidian", ".git", ".claude", "_template", "node_modules"}
 SEED = int(sys.argv[sys.argv.index("--seed") + 1]) if "--seed" in sys.argv else 11
 
-LOBES = {  # name: (hex colour, label, role)
-    "frontal":    ("#7c5cff", "FRONTAL  planning", "gameplay, process, benchmarks"),
-    "parietal":   ("#4d7bff", "PARIETAL  space", "3D, world"),
-    "occipital":  ("#36d6ff", "OCCIPITAL  vision", "UI, VFX, styles"),
-    "temporal":   ("#e04dff", "TEMPORAL  memory", "audio, references, research, lessons"),
-    "cerebellum": ("#ff7a45", "CEREBELLUM  timing", "animation"),
-    "stem":       ("#f2efff", "STEM  core", "home, tools, projects"),
-}
-REGION2LOBE = {"gameplay": "frontal", "process": "frontal", "benchmarks": "frontal", "3d": "parietal", "world": "parietal", "ui": "occipital", "vfx": "occipital", "styles": "occipital",
-               "audio": "temporal", "references": "temporal", "animation": "cerebellum", "core": "stem", "projects": "stem", "tools": "stem"}
-TYPE2LOBE = {"ledger": "temporal", "sources": "temporal", "log": "temporal", "research": "temporal", "compatibility": "stem"}
 
 # ---------- silhouette (side view, facing left; x 0..100, y -14..62) ----------
 CEREBRUM = [(3, 27), (6, 36), (13, 46), (24, 54), (38, 59), (54, 61), (69, 59), (82, 53), (92, 44), (97, 33), (96, 23), (90, 15), (80, 11), (70, 10), (62, 8), (52, 4), (42, 2),
@@ -58,27 +51,13 @@ def inside_lobe(x, y, lobe, margin=0.0):
 
 # ---------- notes ----------
 def scan():
-    notes = {}
-    for root, dirs, files in os.walk(V):
-        dirs[:] = [d for d in dirs if d not in SKIP]
-        for f in files:
-            if not f.endswith(".md") or f == "CLAUDE.md": continue
-            p = os.path.join(root, f); t = open(p, encoding="utf-8").read(); stem = f[:-3]
-            m = re.match(r"^---\n(.*?)\n---\n", t, re.S); fm = m.group(1) if m else ""
-            g = lambda k: (re.search(rf"^{k}:\s*(.+)$", fm, re.M) or [0, ""])[1].strip().strip('"')
-            region, typ = g("region"), g("type")
-            rel = os.path.relpath(p, V)
-            if not region:
-                region = {"Knowledge/Animation": "animation", "Knowledge/VFX": "vfx", "Knowledge/UI": "ui", "Knowledge/3D": "3d", "Knowledge/Audio": "audio", "Knowledge/World": "world", "Knowledge/Gameplay": "gameplay"}.get(os.path.dirname(rel), "core")
-            lobe = TYPE2LOBE.get(typ) or REGION2LOBE.get(region, "stem")
-            body = re.sub(r"```.*?```", "", t, flags=re.S)
-            links = {os.path.basename(x.strip()) for x in re.findall(r"\[\[([^\]|#]+)", body)}
-            notes[stem] = {"path": p, "rel": rel, "lobe": lobe, "links": links, "type": typ}
+    notes = hubs.scan()
+    for n in notes.values(): n["lobe"] = n["group"]
     return notes
 
 def tag_notes(notes):
     for stem, n in notes.items():
-        t = open(n["path"], encoding="utf-8").read(); tag = f"brain/{n['lobe']}"
+        t = open(n["path"], encoding="utf-8").read(); tag = f"brain/{n['group']}"
         m = re.match(r"^---\n(.*?)\n---\n", t, re.S)
         if not m: continue
         fm = m.group(1)
@@ -93,47 +72,59 @@ def tag_notes(notes):
         if fm2 != fm: open(n["path"], "w", encoding="utf-8").write(t.replace(fm, fm2, 1))
 
 # ---------- layout ----------
-CARD_W, CARD_H, S = 230, 64, 70  # canvas px; px per unit
+CARD_W, CARD_H = 230, 64
+HUB_W, HUB_H = 380, 120
+def is_hub(notes, s): return notes[s]["type"] == "hub"
 def place(notes, rng):
+    """Hub at its fixed centre; member notes sampled around it in a growing disc, kept inside the silhouette and off each other."""
+    n = len(notes); S = max(70.0, 6.2 * math.sqrt(n))  # canvas px per brain unit; grows with the vault so cards never crowd
     by = {}
-    for s, n in notes.items(): by.setdefault(n["lobe"], []).append(s)
-    pos = {}; placed = []
-    bounds = {"frontal": (0, 40, 8, 62), "parietal": (36, 76, 26, 62), "occipital": (68, 98, 12, 56), "temporal": (24, 76, 0, 30), "cerebellum": (70, 98, 0, 16), "stem": (56, 78, -15, 10)}
-    # hubs near their lobe centre first
-    for lobe, names in by.items():
-        names.sort(key=lambda s: -len(notes[s]["links"]))
-        x0, x1, y0, y1 = bounds[lobe]; scale = 1.0
+    for s, x in notes.items(): by.setdefault(x["group"], []).append(s)
+    pos, rects = {}, []
+    def fits(x, y, w, h, gap=1.0):
+        hw, hh = w / S / 2, h / S / 2
+        if not all(lobe_of_point(x + dx, y + dy) is not None for dx in (-hw, hw) for dy in (-hh, hh)): return False
+        for px, py, pw, ph in rects:
+            if abs(x - px) * S < (w + pw) / 2 + 24 * gap and abs(y - py) * S < (h + ph) / 2 + 20 * gap: return False
+        return True
+    # hubs first so nothing takes their seat
+    for g, (title, col, (cx, cy), *_rest) in GROUPS.items():
+        hub = f"Hub - {title}"
+        if hub in notes:
+            pos[hub] = (cx, cy); rects.append((cx, cy, HUB_W, HUB_H))
+    for g in sorted(by, key=lambda k: -len(by[k])):
+        cx, cy = GROUPS[g][2]
+        names = sorted((s for s in by[g] if s not in pos), key=lambda s: (-len(notes[s]["links"]), s))
+        R = 3.0
         for s in names:
             ok = False
-            for attempt in range(6000):
-                if attempt and attempt % 1500 == 0: scale *= .85
-                x, y = rng.uniform(x0, x1), rng.uniform(y0, y1)
-                if not inside_lobe(x, y, lobe): continue
-                # keep cards fully inside the silhouette: test the card corners
-                hw, hh = CARD_W / S / 2, CARD_H / S / 2
-                if not all(lobe_of_point(x + dx, y + dy) is not None for dx in (-hw, hw) for dy in (-hh, hh)): continue
-                if all(abs(x - px) * S >= (CARD_W + 26) * scale or abs(y - py) * S >= (CARD_H + 22) * scale for px, py in placed):
-                    pos[s] = (x, y); placed.append((x, y)); ok = True; break
-            if not ok: raise SystemExit(f"could not place {s} in {lobe}")
-    return pos
+            for attempt in range(9000):
+                if attempt and attempt % 60 == 0: R *= 1.04
+                r = R * math.sqrt(rng.random()); th = rng.uniform(0, 2 * math.pi)
+                x, y = cx + r * math.cos(th) * 1.25, cy + r * math.sin(th) * 0.8
+                if fits(x, y, CARD_W, CARD_H):
+                    pos[s] = (x, y); rects.append((x, y, CARD_W, CARD_H)); ok = True; break
+            if not ok: raise SystemExit(f"could not place {s} in {g}")
+    return pos, S
 
-def canvas(notes, pos):
+def canvas(notes, pos, S):
     nodes, edges, ids = [], [], {}
     for i, (s, (x, y)) in enumerate(sorted(pos.items())):
-        col = LOBES[notes[s]["lobe"]][0]; nid = f"n{i}"; ids[s] = nid
-        nodes.append({"id": nid, "type": "file", "file": notes[s]["rel"].replace(os.sep, "/"), "x": int(x * S - CARD_W / 2), "y": int(-y * S - CARD_H / 2), "width": CARD_W, "height": CARD_H, "color": col})
-    for lobe, (c, label, role) in LOBES.items():
-        pts = np.array([pos[s] for s in pos if notes[s]["lobe"] == lobe]); cx, cy = pts.mean(0)
-        nodes.append({"id": f"lbl_{lobe}", "type": "text", "text": f"## {label}\n{role}", "x": int(cx * S - 190), "y": int(-(pts[:, 1].max() + 4.2) * S - 40), "width": 380, "height": 80, "color": c})
+        col = GROUPS[notes[s]["group"]][1]; nid = f"n{i}"; ids[s] = nid
+        w, h = (HUB_W, HUB_H) if is_hub(notes, s) else (CARD_W, CARD_H)
+        nodes.append({"id": nid, "type": "file", "file": notes[s]["rel"].replace(os.sep, "/"), "x": int(x * S - w / 2), "y": int(-y * S - h / 2), "width": w, "height": h, "color": col})
+    for g, (title, col, (cx, cy), _r, scope, _s) in GROUPS.items():
+        if not any(notes[s]["group"] == g for s in pos): continue
+        nodes.append({"id": f"lbl_{g}", "type": "text", "text": f"# {title.upper()}", "x": int(cx * S - 260), "y": int(-cy * S - HUB_H / 2 - 150), "width": 520, "height": 110, "color": col})
     seen = set(); k = 0
     for s, n in notes.items():
-        for t in n["links"]:
+        for t in sorted(n["links"]):
             if t in pos and t != s and (min(s, t), max(s, t)) not in seen:
                 seen.add((min(s, t), max(s, t)))
                 (x1, y1), (x2, y2) = pos[s], pos[t]; dx, dy = x2 - x1, y2 - y1
                 if abs(dx) * 0.4 > abs(dy): fs, ts = ("right", "left") if dx > 0 else ("left", "right")
                 else: fs, ts = ("top", "bottom") if dy > 0 else ("bottom", "top")
-                edges.append({"id": f"e{k}", "fromNode": ids[s], "toNode": ids[t], "fromSide": fs, "toSide": ts, "color": LOBES[n["lobe"]][0], "toEnd": "none"}); k += 1
+                edges.append({"id": f"e{k}", "fromNode": ids[s], "toNode": ids[t], "fromSide": fs, "toSide": ts, "color": GROUPS[n["group"]][1], "toEnd": "none"}); k += 1
     return {"nodes": nodes, "edges": edges}
 
 # ---------- Obsidian config ----------
@@ -144,11 +135,11 @@ def write_config():
     J("app.json", {"alwaysUpdateLinks": True, "showFrontmatter": True, "newFileLocation": "folder", "newFileFolderPath": "Projects", "useMarkdownLinks": False, "propertiesInDocument": "visible"})
     J("appearance.json", {"theme": "obsidian", "cssTheme": "", "enabledCssSnippets": ["brain"], "accentColor": "#7c5cff", "baseFontSize": 16})
     J("core-plugins.json", ["file-explorer", "global-search", "switcher", "graph", "backlink", "canvas", "outgoing-link", "tag-pane", "properties", "page-preview", "command-palette", "outline", "word-count", "file-recovery"])
-    J("graph.json", {"collapse-filter": True, "search": "-path:Projects/_template", "showTags": False, "showAttachments": False, "hideUnresolved": False, "showOrphans": True,
+    J("graph.json", {"collapse-filter": True, "search": "-path:Projects/_template -path:Benchmarks/briefs", "showTags": False, "showAttachments": False, "hideUnresolved": True, "showOrphans": True,
         "collapse-color-groups": False,
-        "colorGroups": [{"query": f"tag:#brain/{l}", "color": {"a": 1, "rgb": rgbint(c)}} for l, (c, _, _) in LOBES.items()],
-        "collapse-display": False, "showArrow": False, "textFadeMultiplier": -1.2, "nodeSizeMultiplier": 1.35, "lineSizeMultiplier": 0.55,
-        "collapse-forces": False, "centerStrength": 0.62, "repelStrength": 14, "linkStrength": 1, "linkDistance": 140, "scale": 0.55, "close": False})
+        "colorGroups": [{"query": "tag:#hub", "color": {"a": 1, "rgb": rgbint("#ffffff")}}] + [{"query": f"tag:#brain/{g}", "color": {"a": 1, "rgb": rgbint(v[1])}} for g, v in GROUPS.items()],
+        "collapse-display": False, "showArrow": False, "textFadeMultiplier": -0.6, "nodeSizeMultiplier": 1.25, "lineSizeMultiplier": 0.45,
+        "collapse-forces": False, "centerStrength": 0.5, "repelStrength": 12, "linkStrength": 1, "linkDistance": 120, "scale": 0.35, "close": False})
     css = """/* Brain look. Written by Tools/brain.py. UNVERIFIED in Obsidian (not installed where it was written). Toggle: Settings > Appearance > CSS snippets > brain. */
 .theme-dark {
   --graph-line: rgba(130, 110, 255, 0.35);
@@ -157,7 +148,7 @@ def write_config():
   --graph-node-tag: #36d6ff;
   --graph-node-attachment: #ff7a45;
   --graph-node-unresolved: rgba(255, 255, 255, 0.25);
-  --graph-text: #c9c2ff;
+  --graph-text: #e8e3ff;
 }
 .workspace-leaf-content[data-type="graph"] .view-content {
   background: radial-gradient(ellipse at 50% 48%, #1b1040 0%, #0a0618 52%, #000000 100%);
@@ -167,7 +158,7 @@ def write_config():
 }
 .workspace-leaf-content[data-type="canvas"] .canvas-wrapper { background: radial-gradient(ellipse at 50% 48%, #190d3a 0%, #09051a 55%, #000 100%); }
 .workspace-leaf-content[data-type="canvas"] .canvas-node-container { box-shadow: 0 0 14px 1px var(--canvas-color, rgba(124, 92, 255, .6)); border-radius: 10px; }
-.workspace-leaf-content[data-type="canvas"] .canvas-edges path { filter: drop-shadow(0 0 3px currentColor); stroke-width: 2px; }
+.workspace-leaf-content[data-type="canvas"] .canvas-edges path { filter: drop-shadow(0 0 3px currentColor); stroke-width: 2px; opacity: .55; }
 """
     open(os.path.join(o, "snippets", "brain.css"), "w").write(css)
 
@@ -175,67 +166,77 @@ def write_config():
 def render(notes, pos, edges_pairs, out):
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
     from matplotlib.collections import LineCollection
-    rng = np.random.default_rng(SEED); fig = plt.figure(figsize=(16, 9), dpi=120, facecolor="black"); ax = fig.add_axes([0, 0, 1, 1], facecolor="black")
-    ax.set_xlim(-8, 108); ax.set_ylim(-20, 72); ax.set_aspect("equal"); ax.axis("off")
-    cer = POLY["cerebrum"]
-    # body glow: many faint nodes sampled inside the silhouette (neuron cloud)
-    cloud = []
-    allp = np.vstack([POLY["cerebrum"], POLY["cerebellum"], POLY["stem"]]); 
-    while len(cloud) < 5200:
-        x, y = rng.uniform(0, 100), rng.uniform(-14, 62); l = lobe_of_point(x, y)
-        if l: cloud.append((x, y, l))
-    cx = np.array([c[0] for c in cloud]); cy = np.array([c[1] for c in cloud]); cc = np.array([LOBES[c[2]][0] for c in cloud])
     from matplotlib.colors import to_rgba
-    cols = np.array([to_rgba(c, 1) for c in cc])
-    for sz, al in ((26, .02), (10, .05), (3, .35)):
+    import matplotlib.patheffects as pe
+    rng = np.random.default_rng(SEED); fig = plt.figure(figsize=(16, 10), dpi=130, facecolor="black"); ax = fig.add_axes([0, 0, 1, 1], facecolor="black")
+    ax.set_xlim(-10, 110); ax.set_ylim(-20, 68); ax.set_aspect("equal"); ax.axis("off")
+    cen = {g: v[2] for g, v in GROUPS.items()}; gcol = {g: v[1] for g, v in GROUPS.items()}
+    def nearest_group(x, y): return min(cen, key=lambda g: (cen[g][0] - x) ** 2 + (cen[g][1] - y) ** 2 * 1.6)
+    # neuron cloud: faint points inside the silhouette, tinted by the nearest hub
+    cloud = []
+    while len(cloud) < 7000:
+        x, y = rng.uniform(0, 100), rng.uniform(-14, 62)
+        if lobe_of_point(x, y): cloud.append((x, y, nearest_group(x, y)))
+    cx = np.array([c[0] for c in cloud]); cy = np.array([c[1] for c in cloud]); cols = np.array([to_rgba(gcol[c[2]], 1) for c in cloud])
+    mix = np.array(to_rgba("#6f5cff", 1)); cols = cols * .55 + mix * .45
+    for sz, al in ((30, .018), (10, .05), (2.6, .38)):
         k = cols.copy(); k[:, 3] = al; ax.scatter(cx, cy, s=sz, c=k, linewidths=0)
-    # silhouette rim
     for poly in POLY.values():
-        for lw, al in ((6, .06), (3, .12), (1.1, .5)): ax.plot(*np.vstack([poly, poly[:1]]).T, color="#9a8aff", lw=lw, alpha=al)
-    # fine neural filaments: curved links between nearby cloud points
-    idx = rng.choice(len(cx), 900, replace=False); segs = []; scol = []
+        for lw, al in ((7, .05), (3, .12), (1.0, .55)): ax.plot(*np.vstack([poly, poly[:1]]).T, color="#9a8aff", lw=lw, alpha=al)
+    # fine filaments between nearby cloud points
+    idx = rng.choice(len(cx), 1500, replace=False); segs = []; scol = []
     for i in idx:
-        d = np.hypot(cx - cx[i], cy - cy[i]); j = np.argsort(d)[rng.integers(2, 6)]
+        d = np.hypot(cx - cx[i], cy - cy[i]); j = np.argsort(d)[rng.integers(2, 7)]
         t = np.linspace(0, 1, 12); mx, my = (cx[i] + cx[j]) / 2 + rng.normal(0, 1.2), (cy[i] + cy[j]) / 2 + rng.normal(0, 1.2)
-        px = (1 - t) ** 2 * cx[i] + 2 * (1 - t) * t * mx + t ** 2 * cx[j]; py = (1 - t) ** 2 * cy[i] + 2 * (1 - t) * t * my + t ** 2 * cy[j]
-        segs.append(np.column_stack([px, py])); scol.append(to_rgba(cc[i], .22))
-    ax.add_collection(LineCollection(segs, colors=scol, linewidths=.5))
-    # note-to-note links as bright neural pathways
+        segs.append(np.column_stack([(1 - t) ** 2 * cx[i] + 2 * (1 - t) * t * mx + t ** 2 * cx[j], (1 - t) ** 2 * cy[i] + 2 * (1 - t) * t * my + t ** 2 * cy[j]])); scol.append(tuple(cols[i][:3]) + (.22,))
+    ax.add_collection(LineCollection(segs, colors=scol, linewidths=.45))
+    # links: hub spokes straight and thin; note-to-note links curved and brighter
+    t = np.linspace(0, 1, 24); spoke, cross, ccol, scol2 = [], [], [], []
     for a, b in edges_pairs:
-        (x1, y1), (x2, y2) = pos[a], pos[b]; col = LOBES[notes[a]["lobe"]][0]
-        mx, my = (x1 + x2) / 2 + rng.normal(0, 3), (y1 + y2) / 2 + rng.normal(0, 3); t = np.linspace(0, 1, 30)
-        px = (1 - t) ** 2 * x1 + 2 * (1 - t) * t * mx + t ** 2 * x2; py = (1 - t) ** 2 * y1 + 2 * (1 - t) * t * my + t ** 2 * y2
-        hub = max(len(notes[a]["links"]), len(notes[b]["links"])) > 22; f = .3 if hub else 1.0
-        for lw, al in ((3.2, .05), (1.4, .16), (.5, .75)): ax.plot(px, py, color=col, lw=lw, alpha=al * f, solid_capstyle="round")
-    # note nodes with dendrites + glow
-    for s, (x, y) in pos.items():
-        col = LOBES[notes[s]["lobe"]][0]; deg = len(notes[s]["links"]); r = 0.5 + min(deg, 30) * .05
-        for _ in range(rng.integers(5, 9)):
-            a = rng.uniform(0, 6.28); L = rng.uniform(1.2, 3.4); xs = [x, x + L * .55 * math.cos(a) + rng.normal(0, .3), x + L * math.cos(a)]; ys = [y, y + L * .55 * math.sin(a) + rng.normal(0, .3), y + L * math.sin(a)]
-            ax.plot(xs, ys, color=col, lw=.45, alpha=.55)
-        for sz, al in ((520 * r, .05), (170 * r, .12), (46 * r, .5), (11 * r, 1)): ax.scatter([x], [y], s=sz, color=col, alpha=al, linewidths=0)
-        ax.scatter([x], [y], s=4 * r, color="white", linewidths=0, alpha=.95)
-    # hub labels (like the HUD tags in the reference)
-    hubs = sorted(pos, key=lambda s: -len(notes[s]["links"]))[:9]
-    for s in hubs: ax.text(pos[s][0] + 1.2, pos[s][1] + 1.6, s[:26], color="#e8e3ff", fontsize=5.5, alpha=.85, family="monospace")
-    for lobe, (c, label, role) in LOBES.items():
-        pts = np.array([pos[s] for s in pos if notes[s]["lobe"] == lobe]); cxl = pts[:, 0].mean(); cyl = pts[:, 1].max() + 3.4
-        if lobe == "stem": cxl, cyl = 86, -12
-        if lobe == "cerebellum": cxl, cyl = 90, -2.5
-        ax.text(cxl, cyl, label, color=c, fontsize=7.5, ha="center", family="monospace", alpha=.95)
-    # HUD arc + ticks (reference flavour)
-    th = np.linspace(2.4, 3.9, 60); ax.plot(-1 + 60 * np.cos(th) + 52, 28 + 46 * np.sin(th), color="#5fd6ff", lw=1.4, alpha=.5, linestyle=(0, (2, 6)))
-    ax.text(-6, 70, f"ROBLOX VAULT  /  {len(pos)} NOTES  /  {len(edges_pairs)} SYNAPSES", color="#9fb4ff", fontsize=8, family="monospace")
+        (x1, y1), (x2, y2) = pos[a], pos[b]; ha, hb = is_hub(notes, a), is_hub(notes, b)
+        if ha or hb:
+            h = a if ha else b
+            spoke.append([(x1, y1), (x2, y2)]); scol2.append(to_rgba(gcol[notes[h]["group"]], .30))
+        else:
+            mx, my = (x1 + x2) / 2 + rng.normal(0, 2.2), (y1 + y2) / 2 + rng.normal(0, 2.2)
+            cross.append(np.column_stack([(1 - t) ** 2 * x1 + 2 * (1 - t) * t * mx + t ** 2 * x2, (1 - t) ** 2 * y1 + 2 * (1 - t) * t * my + t ** 2 * y2])); ccol.append(to_rgba(gcol[notes[a]["group"]], .42))
+    ax.add_collection(LineCollection(cross, colors=[c[:3] + (.07,) for c in ccol], linewidths=1.8)); ax.add_collection(LineCollection(cross, colors=ccol, linewidths=.42))
+    ax.add_collection(LineCollection(spoke, colors=scol2, linewidths=.38))
+    # note nodes
+    X = np.array([pos[s] for s in pos if not is_hub(notes, s)]); C = [gcol[notes[s]["group"]] for s in pos if not is_hub(notes, s)]
+    for sz, al in ((120, .05), (38, .14), (9, .9)): ax.scatter(X[:, 0], X[:, 1], s=sz, c=C, alpha=al, linewidths=0)
+    ax.scatter(X[:, 0], X[:, 1], s=1.6, c="white", linewidths=0, alpha=.9)
+    # hubs: starburst, glow, bold label (as in the reference picture)
+    for s in pos:
+        if not is_hub(notes, s): continue
+        x, y = pos[s]; col = gcol[notes[s]["group"]]
+        for _ in range(46):
+            a = rng.uniform(0, 6.283); L = rng.gamma(2.2, 1.1)
+            ax.plot([x, x + L * math.cos(a)], [y, y + L * math.sin(a)], color=col, lw=.5, alpha=.5)
+        for sz, al in ((2600, .05), (1100, .09), (360, .22), (110, .7)): ax.scatter([x], [y], s=sz, color=col, alpha=al, linewidths=0)
+        ax.scatter([x], [y], s=34, color="white", linewidths=0)
+        ax.text(x, y + 3.1, s[6:], color="white", fontsize=13, fontweight="bold", ha="center", va="bottom", family="DejaVu Sans",
+                path_effects=[pe.withStroke(linewidth=3, foreground="black", alpha=.75)])
+    # HUD flavour: dashed arc, header, legend
+    th = np.linspace(2.45, 3.85, 60); ax.plot(51 + 61 * np.cos(th), 28 + 47 * np.sin(th), color="#5fd6ff", lw=1.6, alpha=.5, linestyle=(0, (2, 6)))
+    nh = sum(1 for s in pos if is_hub(notes, s))
+    ax.text(-8, 65.5, f"ROBLOX VAULT   {len(pos)} NOTES   {nh} HUBS   {len(edges_pairs)} SYNAPSES", color="#9fb4ff", fontsize=9, family="monospace")
+    from matplotlib.patches import FancyBboxPatch
+    ax.add_patch(FancyBboxPatch((88.5, -18.2), 19.5, 14.6, boxstyle="round,pad=0.2,rounding_size=1.2", fc="#0c0a16", ec="#3a3560", lw=1, alpha=.92))
+    ax.text(90, -5.9, "Knowledge Graph", color="white", fontsize=9, fontweight="bold")
+    ax.scatter([90.9], [-8.6], s=95, color="#c77dff", alpha=.5, linewidths=0); ax.scatter([90.9], [-8.6], s=22, color="white", linewidths=0); ax.text(92.8, -9.1, "Topic Hub", color="#d6d2ee", fontsize=8)
+    ax.scatter([90.9], [-11.4], s=16, color="#36d6ff", linewidths=0); ax.text(92.8, -11.9, "Note", color="#d6d2ee", fontsize=8)
+    ax.plot([90, 91.8], [-14.2, -14.2], color="#b79cff", lw=1); ax.text(92.8, -14.7, "Link", color="#d6d2ee", fontsize=8)
     fig.savefig(out, facecolor="black"); plt.close(fig)
 
 def main():
     rng = random.Random(SEED); notes = scan()
     if "--no-tags" not in sys.argv: tag_notes(notes)
-    pos = place(notes, rng); cv = canvas(notes, pos)
+    pos, S = place(notes, rng); cv = canvas(notes, pos, S)
     json.dump(cv, open(os.path.join(V, "Brain Map.canvas"), "w"), indent=1)
     pairs = sorted({(min(s, t), max(s, t)) for s, n in notes.items() for t in n["links"] if t in pos and t != s})
     write_config(); render(notes, pos, pairs, os.path.join(V, "Brain Preview.png"))
-    counts = {l: sum(1 for n in notes.values() if n["lobe"] == l) for l in LOBES}
-    print(json.dumps({"notes": len(notes), "synapses": len(pairs), "lobes": counts}))
+    counts = {g: sum(1 for n in notes.values() if n["group"] == g) for g in GROUPS}
+    print(json.dumps({"notes": len(notes), "synapses": len(pairs), "canvas_px_per_unit": round(S, 1), "groups": counts}))
 
 if __name__ == "__main__": main()

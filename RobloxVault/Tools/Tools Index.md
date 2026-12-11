@@ -27,4 +27,7 @@ All scripts are in `Tools/`, run with `python3`. Missing dependencies: `pip inst
 | `runway_map.py` | runway biome maps | [[Workflow - Runway biome map]] |
 | `ui_build.py` | UI Luau and mocks | [[Workflow - UI build]] |
 | `anim_pose.py` | R15 keyframe animation | [[Workflow - R15 pose animation]] |
+| `api.py` | Roblox API lookup and Luau name check | [[Workflow - API lookup and Luau name check]] |
+| `find.py` | search notes by words | [[Hubs Index]] |
+| `hubs.py` | rebuild topic hubs | [[Hubs Index]] |
 | `brain.py` | Obsidian brain graph, canvas, preview | [[Brain Map]] |

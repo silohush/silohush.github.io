@@ -1,0 +1,470 @@
+{
+ "name": "lantern_tortoise",
+ "size": [
+  66,
+  48,
+  44
+ ],
+ "voxel_studs": 0.2,
+ "palette": {
+  "shell": "#3f8f78",
+  "shell2": "#337562",
+  "moss": "#9bdc6e",
+  "skin": "#ecd29a",
+  "skin2": "#d9b872",
+  "wood": "#7a4a2a",
+  "roof": "#c8413a",
+  "glow": "#ffd866",
+  "dark": "#2a2333"
+ },
+ "emissive": [
+  "glow"
+ ],
+ "parts": [
+  {
+   "shape": "ellipsoid",
+   "c": [
+    31,
+    14,
+    22
+   ],
+   "r": [
+    22,
+    16,
+    18
+   ],
+   "color": "shell"
+  },
+  {
+   "shape": "box",
+   "min": [
+    0,
+    0,
+    0
+   ],
+   "max": [
+    66,
+    11.9,
+    44
+   ],
+   "color": "shell",
+   "op": "sub"
+  },
+  {
+   "shape": "box",
+   "min": [
+    0,
+    12,
+    0
+   ],
+   "max": [
+    66,
+    14.9,
+    44
+   ],
+   "color": "skin2",
+   "op": "recolor"
+  },
+  {
+   "shape": "ellipsoid",
+   "c": [
+    32,
+    12,
+    22
+   ],
+   "r": [
+    20,
+    6,
+    14
+   ],
+   "color": "skin"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    45,
+    10,
+    10.5
+   ],
+   "b": [
+    46,
+    3,
+    9.5
+   ],
+   "r": [
+    4.4,
+    3.8
+   ],
+   "color": "skin",
+   "mirror": true
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    19,
+    10,
+    10.5
+   ],
+   "b": [
+    18,
+    3,
+    9.5
+   ],
+   "r": [
+    4.4,
+    3.8
+   ],
+   "color": "skin",
+   "mirror": true
+  },
+  {
+   "shape": "box",
+   "min": [
+    43,
+    0,
+    6
+   ],
+   "max": [
+    49.9,
+    1.9,
+    12.9
+   ],
+   "color": "skin2",
+   "op": "recolor",
+   "mirror": true
+  },
+  {
+   "shape": "box",
+   "min": [
+    15,
+    0,
+    6
+   ],
+   "max": [
+    21.9,
+    1.9,
+    12.9
+   ],
+   "color": "skin2",
+   "op": "recolor",
+   "mirror": true
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    48,
+    13,
+    22
+   ],
+   "b": [
+    56,
+    18,
+    22
+   ],
+   "r": [
+    4.6,
+    4.2
+   ],
+   "color": "skin"
+  },
+  {
+   "shape": "ellipsoid",
+   "c": [
+    58.5,
+    19.5,
+    22
+   ],
+   "r": [
+    6.2,
+    5.6,
+    5.8
+   ],
+   "color": "skin"
+  },
+  {
+   "shape": "box",
+   "min": [
+    60,
+    20,
+    16.4
+   ],
+   "max": [
+    61.9,
+    22.9,
+    17.9
+   ],
+   "color": "dark",
+   "mirror": true
+  },
+  {
+   "shape": "box",
+   "min": [
+    63,
+    17,
+    19
+   ],
+   "max": [
+    64.9,
+    17.9,
+    24.9
+   ],
+   "color": "dark",
+   "op": "recolor"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    11,
+    12,
+    22
+   ],
+   "b": [
+    4,
+    10,
+    22
+   ],
+   "r": [
+    2.6,
+    1.2
+   ],
+   "color": "skin"
+  },
+  {
+   "shape": "box",
+   "min": [
+    25,
+    28,
+    16
+   ],
+   "max": [
+    37.9,
+    31.9,
+    27.9
+   ],
+   "color": "wood"
+  },
+  {
+   "shape": "box",
+   "min": [
+    26,
+    32,
+    17
+   ],
+   "max": [
+    36.9,
+    37.9,
+    26.9
+   ],
+   "color": "skin"
+  },
+  {
+   "shape": "box",
+   "min": [
+    36,
+    32,
+    20
+   ],
+   "max": [
+    36.9,
+    35.9,
+    23.9
+   ],
+   "color": "glow",
+   "op": "recolor"
+  },
+  {
+   "shape": "box",
+   "min": [
+    29,
+    34,
+    17
+   ],
+   "max": [
+    33.9,
+    36.9,
+    17.9
+   ],
+   "color": "glow",
+   "op": "recolor",
+   "mirror": true
+  },
+  {
+   "shape": "box",
+   "min": [
+    24,
+    38,
+    15
+   ],
+   "max": [
+    38.9,
+    39.9,
+    28.9
+   ],
+   "color": "roof"
+  },
+  {
+   "shape": "box",
+   "min": [
+    26,
+    40,
+    17
+   ],
+   "max": [
+    36.9,
+    41.9,
+    26.9
+   ],
+   "color": "roof"
+  },
+  {
+   "shape": "box",
+   "min": [
+    28,
+    42,
+    19
+   ],
+   "max": [
+    34.9,
+    43.9,
+    24.9
+   ],
+   "color": "roof"
+  },
+  {
+   "shape": "box",
+   "min": [
+    30,
+    44,
+    21
+   ],
+   "max": [
+    32.9,
+    46.9,
+    22.9
+   ],
+   "color": "glow"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    13,
+    22,
+    22
+   ],
+   "b": [
+    13,
+    31,
+    22
+   ],
+   "r": [
+    1.6,
+    1.4
+   ],
+   "color": "wood"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    13,
+    28,
+    22
+   ],
+   "b": [
+    13,
+    35,
+    22
+   ],
+   "r": [
+    5,
+    1.2
+   ],
+   "color": "moss"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    13,
+    33,
+    22
+   ],
+   "b": [
+    13,
+    40,
+    22
+   ],
+   "r": [
+    3.8,
+    0.9
+   ],
+   "color": "moss"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    45,
+    23,
+    14
+   ],
+   "b": [
+    47.5,
+    29,
+    11.5
+   ],
+   "r": [
+    1.9,
+    0.7
+   ],
+   "color": "glow",
+   "mirror": true
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    41,
+    25,
+    10.5
+   ],
+   "b": [
+    42,
+    29.5,
+    8
+   ],
+   "r": [
+    1.5,
+    0.7
+   ],
+   "color": "glow",
+   "mirror": true
+  }
+ ],
+ "paint": [
+  {
+   "rule": "speckle",
+   "on": [
+    "shell"
+   ],
+   "color": "shell2",
+   "p": 0.3,
+   "seed": 3
+  },
+  {
+   "rule": "top",
+   "on": [
+    "shell",
+    "shell2"
+   ],
+   "color": "moss",
+   "p": 0.45,
+   "seed": 5
+  },
+  {
+   "rule": "speckle",
+   "on": [
+    "skin"
+   ],
+   "color": "skin2",
+   "p": 0.2,
+   "seed": 7
+  }
+ ]
+}
