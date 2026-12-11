@@ -135,4 +135,4 @@ end)
 ## Verify in Studio
 Not run. Check with API access enabled: entries arrive as `entry.key` and `entry.value`; the board survives a failed read; two servers in a team test do not refresh at the same second.
 
-Related: [[Reference - DataStore limits and budgets]], [[Reference - Leaderstats teams and spawning]], [[Reference - MemoryStoreService structures and limits]]
+Related: [[Reference - DataStore limits and budgets]], [[Pattern - Player data module with session locking]], [[Reference - MemoryStoreService structures and limits]]

@@ -156,4 +156,4 @@ end)
 ## Verify in Studio
 Not run in Studio. `MeleeRules` was run in standalone Luau (not Roblox) with a stand-in Vector3: in-range front hit accepted, behind rejected, out of budget rejected, height rejected, ping capped at 0.3 s. In Studio, test two clients with simulated latency (Studio network settings) and confirm hits register at the edge of reach and a fired remote with a far target does nothing.
 
-Related: [[Reference - Spatial queries and collision groups]], [[Checklist - Anti-exploit sanity checks by system]], [[Pattern - Ability and cooldown framework]]
+Related: [[Reference - Spatial queries and collision groups]], [[Checklist - Anti-exploit sanity checks by system]], [[Pattern - Typed remote layer with validation and rate limits]]

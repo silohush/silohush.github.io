@@ -155,4 +155,4 @@ end
 ## Verify in Studio
 Not run in Studio. The `next` function was run in standalone Luau (not Roblox) through every transition, including the under-populated Loading fallback. In Studio, start a 2-player local server test, join a third client during Playing and confirm it shows the right phase and remaining time and is not counted as alive.
 
-Related: [[Reference - Leaderstats teams and spawning]], [[Reference - Remote and bindable events]], [[Pattern - Soft shutdown and server updates]]
+Related: [[Reference - Humanoid essentials]], [[Reference - Remote and bindable events]], [[Pattern - Soft shutdown and server updates]]
