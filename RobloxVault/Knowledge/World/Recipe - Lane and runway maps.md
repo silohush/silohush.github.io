@@ -14,7 +14,7 @@ tags: [runway, lane, layout, landmarks, dressing]
 ## Key facts
 - Builds on [[Style - Runway biome map]]: lane 40 studs wide, 3-stud Neon edge strips, checker side floors (tiles 12 x 8) 36 studs deep, stepped skyline columns, props only beside the lane at about 14 per 100 studs, landmark every 150 studs alternating sides, fog in the sky colour.
 - The generator checks: lane clear, density 8 to 24 per 100 studs, left/right balance, landmark gap 170 or less, under 6,000 parts.
-- `Lighting.FogStart` (default 0) and `FogEnd` (default 100000) are distances from the camera in studs; they are hidden and unused when an `Atmosphere` exists in Lighting.
+- `Lighting.FogStart` (default 0) and `FogEnd` (default 100000) are distances from the camera in studs; the docs say they are hidden when an `Atmosphere` exists in Lighting (the Atmosphere then controls haze).
 - Walking the 640-stud default lane takes 40 s at 16 studs/s.
 - New numbers below are (starting value).
 

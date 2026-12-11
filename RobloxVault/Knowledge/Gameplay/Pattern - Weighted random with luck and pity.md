@@ -121,12 +121,13 @@ end
 ```
 
 ```lua
--- Deterministic test (plain Luau, no Roblox): fixed LCG so results repeat on every run
+-- Deterministic test (plain Luau, no Roblox): fixed generator so results repeat on every run.
+-- Park-Miller constants: state * 48271 stays below 2^53, so doubles lose no bits.
 local function lcg(seed: number): () -> number
 	local state = seed
 	return function()
-		state = (state * 1103515245 + 12345) % 2147483648
-		return state / 2147483648
+		state = (state * 48271) % 2147483647
+		return state / 2147483647
 	end
 end
 
@@ -175,6 +176,6 @@ On the pity roll (count 99): Dragon 99%, Phoenix 1%.
 - A drought longer than `pityAt - 1` means the pity counter is not being saved or is being reset on join.
 
 ## Verify in Studio
-Not run in Studio. Run in standalone Luau with the LCG above: 200,000 rolls matched the computed odds within 1%, the longest streak without rarity 4 or higher was 99, and the odds table above was produced by the module. In Studio confirm `Random.new():NextNumber()` feeds the same function and that the saved pity survives a rejoin.
+Not run in Studio. Run in standalone Luau (not Roblox) with the generator above: with pity on, the longest streak without rarity 4 or higher over 200,000 rolls was 99; with pity off, the 200,000-roll frequencies sat within 2% (relative) of the computed odds for every entry; the odds table above was produced by `Loot.odds`. A first version of the test used the multiplier 1103515245, which overflows 2^53 in Luau doubles and skewed the frequencies by up to 9%; a test generator must keep its products below 2^53. In Studio confirm `Random.new():NextNumber()` feeds the same function and that the saved pity survives a rejoin.
 
 Related: [[Reference - Paid random items and PolicyService]], [[Pattern - Pets and followers]], [[Pattern - Inventory data model]]

@@ -110,10 +110,11 @@ local function setBed(name: string)
 end
 
 -- Start placed emitters at a random offset so identical loops do not phase.
-local function startEmitter(sound: Instance)
-	if not sound:IsA("Sound") then
+local function startEmitter(item: Instance)
+	if not item:IsA("Sound") then
 		return
 	end
+	local sound: Sound = item
 	task.spawn(function()
 		if not sound.IsLoaded then
 			sound.Loaded:Wait()
@@ -123,8 +124,8 @@ local function startEmitter(sound: Instance)
 		sound:Play()
 	end)
 end
-for _, sound in CollectionService:GetTagged("LoopEmitter") do
-	startEmitter(sound)
+for _, item in CollectionService:GetTagged("LoopEmitter") do
+	startEmitter(item)
 end
 CollectionService:GetInstanceAddedSignal("LoopEmitter"):Connect(startEmitter)
 
