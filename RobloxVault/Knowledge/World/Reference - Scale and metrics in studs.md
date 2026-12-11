@@ -4,7 +4,7 @@ type: reference
 region: world
 status: docs-read
 verified: 2026-12-11
-sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterPlayer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/physics/units.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/avatar/character-bodies/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/characters/pathfinding.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/tutorials/curriculums/environmental-art/greybox-your-environment.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml]
+sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterPlayer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/physics/units.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/avatar/character-bodies/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/characters/pathfinding.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/tutorials/curriculums/environmental-art/greybox-your-environment.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml]
 tags: [scale, metrics, jump, character, level-design]
 ---
 # Reference - Scale and metrics in studs
@@ -21,7 +21,8 @@ Engine defaults (docs):
 - Pathfinding agent defaults: `AgentRadius` 2, `AgentHeight` 5. Treat the character as a 4 wide by 5 tall box.
 - Marketplace bodies may be 1 to 8 studs wide, 4 to 10 tall, 0.5 to 4 deep. Avatar Settings can force a custom height and a single collider for consistency.
 - Classic blocky avatar: about 4 wide (with arms), 5 to 5.5 tall, 1 deep; HumanoidRootPart 2 x 2 x 1 (recall).
-- `StarterPlayer.CameraMaxZoomDistance` default 128 studs, min 0.5 (recall).
+- `StarterPlayer.CameraMaxZoomDistance` engine default 400 studs, `CameraMinZoomDistance` 0.5 (API dump). Studio templates may set a smaller maximum such as 128 (recall); read the place.
+- `StarterPlayer.DevCameraOcclusionMode` default `Zoom`: the camera jumps toward the character when geometry is behind it. `Invisicam` fades the geometry instead.
 
 ## Values
 Derived jump numbers (ballistic, no air control loss):

@@ -4,7 +4,7 @@ type: pattern
 region: vfx
 status: docs-read
 verified: 2026-12-11
-sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/effects/particle-emitters.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Debris.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/NumberSequence.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/ColorSequence.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml]
+sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/effects/particle-emitters.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Debris.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/NumberSequence.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/ColorSequence.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml]
 tags: [vfx, particleemitter, module, builder]
 ---
 # Pattern - VfxKit emitter spec builder
@@ -14,6 +14,7 @@ tags: [vfx, particleemitter, module, builder]
 ## Key facts
 - A ParticleEmitter only renders when parented to a BasePart or to an Attachment inside one. Emission from an Attachment starts at the attachment position and travels along its +Y (EmissionDirection Top) unless changed.
 - `Emit(particleCount)` defaults to 16 and ignores `Enabled`. `Rate` is capped at 400/s (100/s on mobile); `Lifetime` is capped at 20 s and 0 emits nothing.
+- `Instance.new("ParticleEmitter")` defaults (API dump): Enabled true, Rate 20, Lifetime 5 to 10, Speed 5, Size 1, Transparency 0, SpreadAngle 0,0, Drag 0, LightEmission 0, LightInfluence 0, Orientation FacingCamera, EmissionDirection Top, Texture `rbxasset://textures/particles/sparkles_main.dds`. A fresh emitter therefore starts streaming 20 particles per second; the kit sets `Enabled = false` first.
 - `LightInfluence` is 0 from `Instance.new` and 1 when inserted with Studio tools. The kit sets 0 explicitly; override per layer.
 - NumberSequence: at most 20 keypoints, first at time 0, last at time 1. ColorSequence: 2 to 20 keypoints. Keypoint envelope adds per-particle random variance.
 - TweenService cannot tween NumberSequence, ColorSequence or NumberRange (supported: number, boolean, CFrame, Rect, Color3, UDim, UDim2, Vector2, Vector2int16, Vector3, EnumItem). Animate emitter curves by assigning new sequences in code.
@@ -75,6 +76,16 @@ function VfxKit.attachment(cframe: CFrame, parent: Instance?): Attachment
 	a.Parent = parent or getHost()
 	a.WorldCFrame = cframe
 	return a
+end
+
+-- CFrame at `position` whose +Y is the surface normal (emitters fire along +Y).
+function VfxKit.surface(position: Vector3, normal: Vector3): CFrame
+	local up = normal.Unit
+	local right = up:Cross(Vector3.zAxis)
+	if right.Magnitude < 0.01 then
+		right = up:Cross(Vector3.xAxis)
+	end
+	return CFrame.fromMatrix(position, right.Unit, up)
 end
 
 function VfxKit.emitter(parent: Instance, props: { [string]: any }): ParticleEmitter

@@ -93,8 +93,7 @@ end
 
 function Slash.sparks(position: Vector3, normal: Vector3)
 	-- attachment +Y along the surface normal so sparks leave the surface
-	local cf = CFrame.lookAlong(position, normal) * CFrame.Angles(math.rad(-90), 0, 0)
-	VfxKit.oneShot(cf, SPARKS, 0.5)
+	VfxKit.oneShot(VfxKit.surface(position, normal), SPARKS, 0.5)
 end
 
 -- blade: long axis assumed +Y. Call once when the tool is equipped.
