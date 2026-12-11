@@ -57,4 +57,4 @@ tags: [collaboration, versions, packages, drafts, team-create, brain/studio]
 ## Verify in Studio
 Nothing here has been run. On first use confirm the menu names (Experience Settings is also labelled Game Settings in parts of the docs) and try a restore on a scratch place.
 
-Related: [[Checklist - Publishing an experience]], Guide - Live operations (planned), [[Reference - Rojo project workflow]]
+Related: [[Checklist - Publishing an experience]], [[Guide - Live operations]], [[Reference - Rojo project workflow]]

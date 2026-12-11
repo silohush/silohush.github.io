@@ -129,4 +129,4 @@ end)
 ## Verify in Studio
 Not run. Place 30 torches: check frame time at Editor Quality Level 1, that flames lean with `Workspace.GlobalWind` only via embers and smoke, and that flicker looks like fire, not a strobe.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], Reference - Light sources and mobile light budget (planned), [[Recipe - Explosion]], [[Particle performance rules]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], [[Reference - Light sources and mobile light budget]], [[Recipe - Explosion]], [[Particle performance rules]]

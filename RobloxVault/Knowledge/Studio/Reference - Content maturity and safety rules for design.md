@@ -76,4 +76,4 @@ The attribute only drives which shop UI the client shows; the server must check 
 ## Verify in Studio
 Nothing here has been run. `GetPolicyInfoForPlayerAsync` results differ by region and account age; test with the Player Emulator's region setting.
 
-Related: [[Checklist - Publishing an experience]], Guide - Monetisation design within Roblox rules (planned), Guide - Retention systems and their costs (planned)
+Related: [[Checklist - Publishing an experience]], [[Guide - Monetisation design within Roblox rules]], [[Guide - Retention systems and their costs]]

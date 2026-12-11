@@ -144,4 +144,4 @@ Call `Ambient.set("snow", "low")` when entering a zone, `Ambient.set(nil)` indoo
 ## Verify in Studio
 Not run. Check particle count per preset against the table (MicroProfiler or the Render stats), behaviour while sprinting and while standing under a roof, and that `Ambient.set` swaps presets without popping.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], Recipe - Lighting mood presets (planned), [[Particle performance rules]], [[Workflow - VFX preset check]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], [[Recipe - Lighting mood presets]], [[Particle performance rules]], [[Workflow - VFX preset check]]

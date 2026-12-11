@@ -104,4 +104,4 @@ Footsteps: call `Smoke.puff` from the foot-plant animation marker with the floor
 ## Verify in Studio
 Not run. Look at each preset at noon and at night, on bright and dark floors. Walk the camera through the fog volume and watch for hard intersection lines and for frame time at Editor Quality Level 1.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Fire torch and brazier]], [[Recipe - Ambient environment particles]], Reference - Atmosphere Sky and Clouds (planned), [[Particle performance rules]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Fire torch and brazier]], [[Recipe - Ambient environment particles]], [[Reference - Atmosphere Sky and Clouds]], [[Particle performance rules]]

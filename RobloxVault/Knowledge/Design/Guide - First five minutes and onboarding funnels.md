@@ -105,4 +105,4 @@ Call `Onboarding.reach(player, "FirstPurchase")` from the server code that perfo
 ## Verify in Studio
 Nothing here has been run. In the live game, confirm steps appear in the Creator Dashboard funnel view (data can take time to show) and that a rejoining player does not create a second step 1.
 
-Related: [[bench-first-five-minutes]], Guide - Metrics that matter on Roblox (planned), [[Guide - Core loop design and one-page concept]], [[Recipe - Lobby and spawn design]]
+Related: [[bench-first-five-minutes]], [[Guide - Metrics that matter on Roblox]], [[Guide - Core loop design and one-page concept]], [[Recipe - Lobby and spawn design]]

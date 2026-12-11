@@ -30,4 +30,5 @@ All scripts are in `Tools/`, run with `python3`. Missing dependencies: `pip inst
 | `api.py` | Roblox API lookup and Luau name check | [[Workflow - API lookup and Luau name check]] |
 | `find.py` | search notes by words | [[Hubs Index]] |
 | `hubs.py` | rebuild topic hubs | [[Hubs Index]] |
+| `links_fix.py` | relink or delink planned notes, rewrite the backlog | [[Planned notes]] |
 | `brain.py` | Obsidian brain graph, canvas, preview | [[Brain Map]] |

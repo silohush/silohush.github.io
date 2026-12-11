@@ -98,4 +98,4 @@ Checks for a prestige design:
 ## Verify in Studio
 Nothing here has been run or playtested. Time a fresh player through the first hour and replace this table with the measured minutes.
 
-Related: [[Guide - Economy design maths]], [[Guide - Core loop design and one-page concept]], Guide - Retention systems and their costs (planned), Guide - Difficulty and balance (planned)
+Related: [[Guide - Economy design maths]], [[Guide - Core loop design and one-page concept]], [[Guide - Retention systems and their costs]], [[Guide - Difficulty and balance]]

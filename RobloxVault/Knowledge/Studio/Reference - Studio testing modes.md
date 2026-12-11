@@ -59,4 +59,4 @@ Custom ranges: latency and jitter 0 to 1000 ms, loss 0 to 0.50%. Changes are sta
 ## Verify in Studio
 Nothing here has been run. Menu labels differ between Studio versions; confirm the names and shortcuts in the Test tab on first use.
 
-Related: [[Guide - Testing Roblox code]], [[Reference - Developer Console and performance tools]], Guide - Playtesting protocol, bug triage and scope control (planned)
+Related: [[Guide - Testing Roblox code]], [[Reference - Developer Console and performance tools]], [[Guide - Playtesting protocol, bug triage and scope control]]

@@ -8,7 +8,7 @@ tags: [hub, vfx, brain/vfx]
 ---
 # Hub - VFX
 
-Particles, beams, trails, camera feel, lighting and post effects. **31 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Particles, beams, trails, camera feel, lighting and post effects. **39 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `vfx-build`.
@@ -22,9 +22,18 @@ Particles, beams, trails, camera feel, lighting and post effects. **31 notes.** 
 - [[Beam and Trail - property reference]] `docs-read`
 - [[Glow tools - Bloom Highlight and friends]] `docs-read`
 - [[ParticleEmitter - property reference]] `docs-read`
+- [[Reference - Atmosphere Sky and Clouds]] `docs-read` - building depth, haze and a sky that fits the mood.
+- [[Reference - Light sources and mobile light budget]] `docs-read` - adding PointLight, SpotLight or SurfaceLight to props and effects.
+- [[Reference - Lighting service properties]] `docs-read` - setting the base look of a place from a script or in Studio.
+- [[Reference - Post-processing effects]] `docs-read` - adding bloom, grading, focus or blur on top of a scene.
 - [[TweenService and easing - reference]] `docs-read`
 
+## Guides
+- [[Guide - Glow done right]] `assumption` - making magic, crystals and signs glow without blowing out the scene.
+- [[Guide - Lighting a map for readability]] `assumption` - making sure the player sees the path, threats and goals.
+
 ## Patterns (code)
+- [[Pattern - Day-night cycle and zone lighting transitions]] `docs-read` - a day-night cycle, or a different look per zone that blends when the player crosses.
 - [[Pattern - VfxKit emitter spec builder]] `docs-read` - any recipe in this vault gives an emitter stack as a `LAYERS` table. This module turns those tables into emitters and plays them. Every VFX recipe 
 - [[Technique - Character aura]] `docs-read`
 - [[Technique - Crystal glow]] `docs-read`
@@ -37,6 +46,7 @@ Particles, beams, trails, camera feel, lighting and post effects. **31 notes.** 
 - [[Recipe - Ice and frost]] `docs-read` - an ice spell, freeze status or frozen prop needs shards, cold mist, glints and crystals that grow out of the ground.
 - [[Recipe - Impact stack]] `docs-read` - a hit, landing or bullet strike needs to read instantly: one bright frame, a shape, flying bits, lingering dust, a mark and a light.
 - [[Recipe - Laser beam]] `docs-read`
+- [[Recipe - Lighting mood presets]] `assumption` - giving a map a consistent mood in one step; all numbers are starting values to tune by eye.
 - [[Recipe - Lightning and electric arcs]] `docs-read` - a lightning strike, chain-lightning spell or a looping electric arc between two points needs a jagged, flickering bolt.
 - [[Recipe - Pet halo]] `docs-read` - small creatures (about 2 studs) need orbiting wisps, sparkles and a ground ring, with 30 pets on screen on a phone.
 - [[Recipe - Projectile with trail]] `docs-read` - a magic bolt, bullet tracer or thrown orb needs a core, glow, trail and a clean hand-off to an impact effect, reused from a pool.
