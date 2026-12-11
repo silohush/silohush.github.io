@@ -1,0 +1,10 @@
+{
+ "recipe": "wind_loop",
+ "seed": 2000,
+ "sample_rate": 48000,
+ "params": {
+  "seconds": 8.0,
+  "gusts": 3
+ },
+ "numpy": "2.5.3"
+}

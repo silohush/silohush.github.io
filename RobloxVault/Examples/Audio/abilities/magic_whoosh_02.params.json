@@ -1,0 +1,9 @@
+{
+ "recipe": "magic_whoosh",
+ "seed": 1001,
+ "sample_rate": 48000,
+ "params": {
+  "pitch": 409.0075942855961
+ },
+ "numpy": "2.5.3"
+}

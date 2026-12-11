@@ -1,0 +1,9 @@
+{
+ "recipe": "ui_click",
+ "seed": 1001,
+ "sample_rate": 48000,
+ "params": {
+  "pitch": 924.3205045711094
+ },
+ "numpy": "2.5.3"
+}

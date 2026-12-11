@@ -1,0 +1,11 @@
+---
+name: model-3d
+description: Create Roblox-ready 3D assets (props, kits, creatures, vehicles, accessories) with budgets, export and preview. Use when a brief needs a mesh or model.
+argument-hint: ""
+---
+# model-3d
+Read `Knowledge/3D/Roblox mesh, rig and texture limits - reference.md` and the style note for the brief (`Styles/`).
+- Procedural path with no Blender: `Tools/shard_creature.py`, audit with `Tools/mesh_audit.py --profile Tools/profiles/roblox_mesh.json`. Workflow: `Knowledge/Workflows/Workflow - Procedural mesh and audit.md`.
+- Blender path: `Tools/blender/export_roblox_fbx.py` (unverified until Blender runs). Workflow: `Knowledge/Workflows/Workflow - Blender export.md`.
+- Always: scale (1 unit = 1 stud), axes, origin on the ground, normals, UVs 0-1, one material per mesh, frozen transforms, 4 influences max. Render three views. Import in Studio when available and record the result.
+- Style profile first if the style is new: use `style-research`.

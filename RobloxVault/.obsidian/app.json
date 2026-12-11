@@ -1,0 +1,8 @@
+{
+  "alwaysUpdateLinks": true,
+  "showFrontmatter": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Projects",
+  "useMarkdownLinks": false,
+  "propertiesInDocument": "visible"
+}

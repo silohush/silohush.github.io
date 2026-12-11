@@ -1,0 +1,126 @@
+{
+ "files": [
+  {
+   "file": "footstep_stone_01.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.28,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -9.28,
+   "head_silence_ms": 0.3,
+   "tail_silence_ms": 203.7,
+   "lufs_integrated": -70.0,
+   "true_peak_dbtp": -9.0,
+   "rms_db": -29.3,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "footstep_stone_02.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.28,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -6.79,
+   "head_silence_ms": 0.3,
+   "tail_silence_ms": 206.7,
+   "lufs_integrated": -70.0,
+   "true_peak_dbtp": -6.7,
+   "rms_db": -27.83,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "footstep_stone_03.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.28,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -6.25,
+   "head_silence_ms": 0.4,
+   "tail_silence_ms": 210.4,
+   "lufs_integrated": -70.0,
+   "true_peak_dbtp": -6.1,
+   "rms_db": -28.23,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "footstep_stone_04.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.28,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -5.64,
+   "head_silence_ms": 0.3,
+   "tail_silence_ms": 206.9,
+   "lufs_integrated": -70.0,
+   "true_peak_dbtp": -5.5,
+   "rms_db": -26.51,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "footstep_stone_05.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.28,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -6.02,
+   "head_silence_ms": 0.3,
+   "tail_silence_ms": 205.2,
+   "lufs_integrated": -70.0,
+   "true_peak_dbtp": -6.0,
+   "rms_db": -27.66,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "footstep_stone_06.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.28,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -6.81,
+   "head_silence_ms": 0.5,
+   "tail_silence_ms": 208.2,
+   "lufs_integrated": -70.0,
+   "true_peak_dbtp": -6.8,
+   "rms_db": -28.2,
+   "pass": true,
+   "listened": false
+  }
+ ],
+ "max_onset_correlation": 0.885,
+ "variants_distinct": true
+}

@@ -1,0 +1,23 @@
+{
+ "archetype": "quadruped",
+ "theme": "ice",
+ "seed": 7,
+ "shards": 210,
+ "colors": {
+  "body": [
+   0.45,
+   0.55,
+   0.7
+  ],
+  "accent": [
+   0.7,
+   0.88,
+   1.0
+  ],
+  "glow": [
+   0.35,
+   0.95,
+   1.0
+  ]
+ }
+}

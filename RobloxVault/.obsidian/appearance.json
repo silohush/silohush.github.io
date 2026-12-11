@@ -1,0 +1,9 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "",
+  "enabledCssSnippets": [
+    "brain"
+  ],
+  "accentColor": "#7c5cff",
+  "baseFontSize": 16
+}

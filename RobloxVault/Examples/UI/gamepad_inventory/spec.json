@@ -1,0 +1,774 @@
+{
+ "tokens": {
+  "bg": "#0e1120",
+  "panel": "#1a1f36",
+  "cell": "#242a48",
+  "text": "#eef1ff",
+  "muted": "#9ba4cc",
+  "accent": "#7c5cff"
+ },
+ "viewports": [
+  {
+   "name": "phone_landscape",
+   "w": 844,
+   "h": 390,
+   "touch": true,
+   "safe": [
+    47,
+    47,
+    0,
+    21
+   ]
+  },
+  {
+   "name": "tablet",
+   "w": 1024,
+   "h": 768,
+   "touch": true
+  },
+  {
+   "name": "desktop_1080p",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "name": "tv_gamepad",
+   "w": 1920,
+   "h": 1080,
+   "gamepad": true,
+   "safe": [
+    96,
+    96,
+    54,
+    54
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "root",
+   "kind": "panel",
+   "pos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "size": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "bg": "bg"
+  },
+  {
+   "id": "title",
+   "kind": "text",
+   "parent": "root",
+   "pos": [
+    0.02,
+    0,
+    0.03,
+    0
+   ],
+   "size": [
+    0.4,
+    0,
+    0,
+    40
+   ],
+   "text": "INVENTORY",
+   "text_size": 28,
+   "fg": "text",
+   "bg": "bg"
+  },
+  {
+   "id": "grid",
+   "kind": "panel",
+   "parent": "root",
+   "pos": [
+    0.02,
+    0,
+    0.14,
+    0
+   ],
+   "size": [
+    0.6,
+    0,
+    0.8,
+    0
+   ],
+   "bg": "panel"
+  },
+  {
+   "id": "detail",
+   "kind": "panel",
+   "parent": "root",
+   "pos": [
+    0.66,
+    0,
+    0.14,
+    0
+   ],
+   "size": [
+    0.32,
+    0,
+    0.8,
+    0
+   ],
+   "bg": "panel"
+  },
+  {
+   "id": "detail_name",
+   "kind": "text",
+   "parent": "detail",
+   "pos": [
+    0.05,
+    0,
+    0.04,
+    0
+   ],
+   "size": [
+    0.9,
+    0,
+    0,
+    34
+   ],
+   "text": "Frost Axe of the Long Winter",
+   "text_size": 20,
+   "fg": "text",
+   "bg": "panel",
+   "wraps": true
+  },
+  {
+   "id": "detail_hint",
+   "kind": "text",
+   "parent": "detail",
+   "pos": [
+    0.05,
+    0,
+    0.9,
+    0
+   ],
+   "size": [
+    0.9,
+    0,
+    0,
+    26
+   ],
+   "text": "A: Equip  X: Drop",
+   "text_size": 16,
+   "fg": "muted",
+   "bg": "panel",
+   "wraps": true
+  },
+  {
+   "id": "cell_0",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.02,
+    0,
+    0.03,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_1",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.18,
+    0,
+    0.03,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_2",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.34,
+    0,
+    0.03,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_3",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.5,
+    0,
+    0.03,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_4",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.66,
+    0,
+    0.03,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_5",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.8200000000000001,
+    0,
+    0.03,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_6",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.02,
+    0,
+    0.27,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_7",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.18,
+    0,
+    0.27,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_8",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.34,
+    0,
+    0.27,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_9",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.5,
+    0,
+    0.27,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_10",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.66,
+    0,
+    0.27,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_11",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.8200000000000001,
+    0,
+    0.27,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_12",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.02,
+    0,
+    0.51,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_13",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.18,
+    0,
+    0.51,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_14",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.34,
+    0,
+    0.51,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_15",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.5,
+    0,
+    0.51,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_16",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.66,
+    0,
+    0.51,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_17",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.8200000000000001,
+    0,
+    0.51,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_18",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.02,
+    0,
+    0.75,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_19",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.18,
+    0,
+    0.75,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_20",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.34,
+    0,
+    0.75,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_21",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.5,
+    0,
+    0.75,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_22",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.66,
+    0,
+    0.75,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  },
+  {
+   "id": "cell_23",
+   "kind": "cell",
+   "parent": "grid",
+   "pos": [
+    0.8200000000000001,
+    0,
+    0.75,
+    0
+   ],
+   "size": [
+    0.14,
+    0,
+    0.21,
+    0
+   ],
+   "bg": "cell",
+   "interactive": true,
+   "focusable": true
+  }
+ ],
+ "focus": {
+  "cell_0": {
+   "down": "cell_6",
+   "right": "cell_1"
+  },
+  "cell_1": {
+   "down": "cell_7",
+   "left": "cell_0",
+   "right": "cell_2"
+  },
+  "cell_2": {
+   "down": "cell_8",
+   "left": "cell_1",
+   "right": "cell_3"
+  },
+  "cell_3": {
+   "down": "cell_9",
+   "left": "cell_2",
+   "right": "cell_4"
+  },
+  "cell_4": {
+   "down": "cell_10",
+   "left": "cell_3",
+   "right": "cell_5"
+  },
+  "cell_5": {
+   "down": "cell_11",
+   "left": "cell_4"
+  },
+  "cell_6": {
+   "up": "cell_0",
+   "down": "cell_12",
+   "right": "cell_7"
+  },
+  "cell_7": {
+   "up": "cell_1",
+   "down": "cell_13",
+   "left": "cell_6",
+   "right": "cell_8"
+  },
+  "cell_8": {
+   "up": "cell_2",
+   "down": "cell_14",
+   "left": "cell_7",
+   "right": "cell_9"
+  },
+  "cell_9": {
+   "up": "cell_3",
+   "down": "cell_15",
+   "left": "cell_8",
+   "right": "cell_10"
+  },
+  "cell_10": {
+   "up": "cell_4",
+   "down": "cell_16",
+   "left": "cell_9",
+   "right": "cell_11"
+  },
+  "cell_11": {
+   "up": "cell_5",
+   "down": "cell_17",
+   "left": "cell_10"
+  },
+  "cell_12": {
+   "up": "cell_6",
+   "down": "cell_18",
+   "right": "cell_13"
+  },
+  "cell_13": {
+   "up": "cell_7",
+   "down": "cell_19",
+   "left": "cell_12",
+   "right": "cell_14"
+  },
+  "cell_14": {
+   "up": "cell_8",
+   "down": "cell_20",
+   "left": "cell_13",
+   "right": "cell_15"
+  },
+  "cell_15": {
+   "up": "cell_9",
+   "down": "cell_21",
+   "left": "cell_14",
+   "right": "cell_16"
+  },
+  "cell_16": {
+   "up": "cell_10",
+   "down": "cell_22",
+   "left": "cell_15",
+   "right": "cell_17"
+  },
+  "cell_17": {
+   "up": "cell_11",
+   "down": "cell_23",
+   "left": "cell_16"
+  },
+  "cell_18": {
+   "up": "cell_12",
+   "right": "cell_19"
+  },
+  "cell_19": {
+   "up": "cell_13",
+   "left": "cell_18",
+   "right": "cell_20"
+  },
+  "cell_20": {
+   "up": "cell_14",
+   "left": "cell_19",
+   "right": "cell_21"
+  },
+  "cell_21": {
+   "up": "cell_15",
+   "left": "cell_20",
+   "right": "cell_22"
+  },
+  "cell_22": {
+   "up": "cell_16",
+   "left": "cell_21",
+   "right": "cell_23"
+  },
+  "cell_23": {
+   "up": "cell_17",
+   "left": "cell_22"
+  }
+ },
+ "focus_start": "cell_0"
+}

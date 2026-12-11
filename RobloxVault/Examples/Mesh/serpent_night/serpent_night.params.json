@@ -1,0 +1,23 @@
+{
+ "archetype": "serpent",
+ "theme": "night",
+ "seed": 11,
+ "shards": 280,
+ "colors": {
+  "body": [
+   0.18,
+   0.14,
+   0.3
+  ],
+  "accent": [
+   0.55,
+   0.4,
+   0.85
+  ],
+  "glow": [
+   0.7,
+   0.6,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{"name":"rain_mobile","kind":"loop","concurrent":{"low":1,"mid":1,"high":1},
+ "backgrounds":["#1b2a3a","#d8e2ea","#3a2f25","#0a0a0f"],
+ "stages":[
+  {"name":"ramp_in_clouds_hint","role":"anticipation","rate":4,"lifetime":[3,5],"size":[8,10],"color":"#6b7a88","tiers":{"low":0,"mid":0.5,"high":1}},
+  {"name":"rain_streaks","role":"core","rate":60,"lifetime":[1.0,1.5],"size":[0.12,0.12],"color":"#2f7fc0","tiers":{"low":1,"mid":2.5,"high":5},"required_on_low":true},
+  {"name":"ground_splash","role":"core","rate":18,"lifetime":[0.25,0.4],"size":[0.4,0.1],"color":"#4aa8e8","tiers":{"low":0,"mid":1,"high":2}},
+  {"name":"fade_out_mist","role":"cleanup","rate":2,"lifetime":[4,6],"size":[10,12],"color":"#8899aa","tiers":{"low":0,"mid":0.5,"high":1}}]}

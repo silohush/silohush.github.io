@@ -1,0 +1,66 @@
+{
+ "files": [
+  {
+   "file": "impact_heavy_01.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 1.1,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "loudness_in_range": true
+   },
+   "peak_db": -2.76,
+   "head_silence_ms": 0.3,
+   "tail_silence_ms": 700.3,
+   "lufs_integrated": -27.0,
+   "true_peak_dbtp": -2.0,
+   "rms_db": -23.27,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "impact_heavy_02.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 1.1,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "loudness_in_range": true
+   },
+   "peak_db": -4.87,
+   "head_silence_ms": 0.2,
+   "tail_silence_ms": 731.5,
+   "lufs_integrated": -29.1,
+   "true_peak_dbtp": -4.1,
+   "rms_db": -26.53,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "impact_heavy_03.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 1.1,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "loudness_in_range": true
+   },
+   "peak_db": -3.72,
+   "head_silence_ms": 0.2,
+   "tail_silence_ms": 696.0,
+   "lufs_integrated": -27.2,
+   "true_peak_dbtp": -3.4,
+   "rms_db": -25.36,
+   "pass": true,
+   "listened": false
+  }
+ ],
+ "max_onset_correlation": 0.165,
+ "variants_distinct": true
+}

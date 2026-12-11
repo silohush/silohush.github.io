@@ -1,0 +1,41 @@
+{
+ "preset": "ice_burst",
+ "tiers": {
+  "low": {
+   "live_particles_worst_case": 55,
+   "budget": 150,
+   "within_budget": true,
+   "stages_active": 2,
+   "rates_within_limits": true
+  },
+  "mid": {
+   "live_particles_worst_case": 209,
+   "budget": 400,
+   "within_budget": true,
+   "stages_active": 4,
+   "rates_within_limits": true
+  },
+  "high": {
+   "live_particles_worst_case": 448,
+   "budget": 1200,
+   "within_budget": true,
+   "stages_active": 4,
+   "rates_within_limits": true
+  }
+ },
+ "checks": {
+  "all_tiers_within_budget": true,
+  "rates_and_lifetimes_within_roblox_limits": true,
+  "low_tier_keeps_required_stages": true,
+  "tiers_monotonic": true,
+  "core_visible_on_all_backgrounds": true,
+  "has_anticipation_core_and_cleanup_roles": true
+ },
+ "min_contrast_core_vs_background": {
+  "ratio": 1.98,
+  "stage": "core_shards",
+  "background": "#d8e2ea"
+ },
+ "pass": true,
+ "profiled_in_studio": false
+}

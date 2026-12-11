@@ -1,0 +1,42 @@
+{
+ "viewports": [
+  {
+   "name": "phone_landscape",
+   "size": [
+    844,
+    390
+   ],
+   "ok": true,
+   "issues": []
+  },
+  {
+   "name": "tablet",
+   "size": [
+    1024,
+    768
+   ],
+   "ok": true,
+   "issues": []
+  },
+  {
+   "name": "desktop_1080p",
+   "size": [
+    1920,
+    1080
+   ],
+   "ok": true,
+   "issues": []
+  },
+  {
+   "name": "tv_gamepad",
+   "size": [
+    1920,
+    1080
+   ],
+   "ok": true,
+   "issues": []
+  }
+ ],
+ "pass": true,
+ "rendered_in_studio": false
+}

@@ -1,0 +1,22 @@
+{
+ "checks": {
+  "no_foot_slide": false,
+  "loop_seam_closed": true,
+  "loop_contact_matches": true,
+  "always_supported": true,
+  "markers_inside_clip": true
+ },
+ "metrics": {
+  "planted_foot_speed_max_studs_per_s": 1.5002,
+  "per_foot": {
+   "FL": 1.5002,
+   "BR": 1.5002,
+   "FR": 1.5002,
+   "BL": 1.5002
+  },
+  "slide_per_step_studs": 0.6,
+  "loop_seam_max_error": 0.0,
+  "min_feet_planted": 2
+ },
+ "pass": false
+}

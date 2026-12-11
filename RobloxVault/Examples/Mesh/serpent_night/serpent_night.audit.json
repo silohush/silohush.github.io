@@ -1,0 +1,46 @@
+{
+ "file": "serpent_night.glb",
+ "profile": {
+  "max_triangles": 20000,
+  "max_influences": 4,
+  "max_materials_per_mesh": 8,
+  "ground_origin_tolerance": 0.05,
+  "max_extent_studs": 2048
+ },
+ "checks": {
+  "triangles_within_budget": true,
+  "materials_within_limit": true,
+  "watertight": true,
+  "no_degenerate_triangles": true,
+  "normals_unit_length": true,
+  "uvs_in_0_1": true,
+  "skin_influences_le_4": true,
+  "feet_on_ground_origin": true,
+  "extent_sane": true
+ },
+ "notes": [
+  "no UVs: fine for flat/vertex-colour/Neon styles, but a textured material needs a 0-1 UV set",
+  "Not checked: Studio import, collision, scale feel, in-game look."
+ ],
+ "triangles": 2228,
+ "materials": 3,
+ "closed_components": 306,
+ "open_edges": 0,
+ "bbox_min": [
+  -6.994,
+  0.02,
+  -0.96
+ ],
+ "bbox_max": [
+  0.8,
+  1.305,
+  1.064
+ ],
+ "extent": [
+  7.794,
+  1.285,
+  2.024
+ ],
+ "max_influences": 0,
+ "pass": true
+}

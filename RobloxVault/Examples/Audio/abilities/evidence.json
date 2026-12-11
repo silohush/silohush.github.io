@@ -1,0 +1,46 @@
+{
+ "files": [
+  {
+   "file": "magic_whoosh_01.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.9,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -6.0,
+   "head_silence_ms": 34.9,
+   "tail_silence_ms": 31.7,
+   "lufs_integrated": -17.7,
+   "true_peak_dbtp": -5.7,
+   "rms_db": -21.95,
+   "pass": true,
+   "listened": false
+  },
+  {
+   "file": "magic_whoosh_02.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 0.9,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "oneshot_level_sane": true
+   },
+   "peak_db": -6.0,
+   "head_silence_ms": 32.2,
+   "tail_silence_ms": 35.8,
+   "lufs_integrated": -17.8,
+   "true_peak_dbtp": -5.8,
+   "rms_db": -22.04,
+   "pass": true,
+   "listened": false
+  }
+ ],
+ "max_onset_correlation": 0.043,
+ "variants_distinct": true
+}

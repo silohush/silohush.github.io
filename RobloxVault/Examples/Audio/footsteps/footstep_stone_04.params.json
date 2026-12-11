@@ -1,0 +1,12 @@
+{
+ "recipe": "footstep_stone",
+ "seed": 3003,
+ "sample_rate": 48000,
+ "params": {
+  "pitch": 82.52465510254592,
+  "grit_lo": 461.8363266842591,
+  "grit_hi": 2575.3791752855086,
+  "peak_db": -5.4302454353199
+ },
+ "numpy": "2.5.3"
+}

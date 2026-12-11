@@ -1,0 +1,28 @@
+{
+ "files": [
+  {
+   "file": "wind_loop_01.wav",
+   "sample_rate": 48000,
+   "channels": 1,
+   "seconds": 7.5,
+   "checks": {
+    "no_clipping": true,
+    "no_dc_offset": true,
+    "tight_head": true,
+    "loudness_in_range": true,
+    "loop_seam_clean": true,
+    "loop_level_continuous": true
+   },
+   "peak_db": -9.0,
+   "head_silence_ms": 0.0,
+   "tail_silence_ms": 0.0,
+   "lufs_integrated": -25.0,
+   "true_peak_dbtp": -9.0,
+   "rms_db": -24.75,
+   "loop_seam_jump": 0.00623,
+   "loop_edge_rms_ratio": 1.061,
+   "pass": true,
+   "listened": false
+  }
+ ]
+}

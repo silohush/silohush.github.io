@@ -1,0 +1,11 @@
+{
+ "recipe": "impact_heavy",
+ "seed": 5002,
+ "sample_rate": 48000,
+ "params": {
+  "pitch": 67.96610289525292,
+  "crack": 0.8865475992135837,
+  "rumble": 0.4275273250766341
+ },
+ "numpy": "2.5.3"
+}

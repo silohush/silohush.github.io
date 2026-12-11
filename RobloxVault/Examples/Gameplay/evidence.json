@@ -1,0 +1,92 @@
+{
+ "Examples/Gameplay/DataSession/SessionData_test.lua": [
+  {
+   "name": "new player gets defaults and a lock",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "defaults are copied, not shared",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "migrates v1 -> v3",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "retries transient failures and succeeds",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "gives up after 5 attempts with a reason",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "second server is refused while lock is fresh",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "second server takes over a stale lock",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "save then release clears the lock and persists data",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "save refuses to overwrite after the lock was taken over",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "migrate is idempotent",
+   "ok": true,
+   "err": ""
+  }
+ ],
+ "Examples/Gameplay/SecureRemote/PurchaseRemote_test.lua": [
+  {
+   "name": "valid purchase deducts server-priced cost",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "client cannot send a price",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "rejects malformed counts",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "rejects wrong types and unknown items",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "insufficient funds never goes negative",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "rate limit blocks spam then refills",
+   "ok": true,
+   "err": ""
+  },
+  {
+   "name": "limits are per user",
+   "ok": true,
+   "err": ""
+  }
+ ],
+ "_runtime": "lupa/Lua 5.x (not Luau, not Roblox)"
+}
