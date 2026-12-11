@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/OverlapParams.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/security/security-tactics.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [combat, melee, hitbox, validation]
+tags: [combat, melee, hitbox, validation, brain/gameplay]
 ---
 # Pattern - Melee hitbox server validated
 
@@ -156,4 +156,4 @@ end)
 ## Verify in Studio
 Not run in Studio. `MeleeRules` was run in standalone Luau (not Roblox) with a stand-in Vector3: in-range front hit accepted, behind rejected, out of budget rejected, height rejected, ping capped at 0.3 s. In Studio, test two clients with simulated latency (Studio network settings) and confirm hits register at the edge of reach and a fired remote with a far target does nothing.
 
-Related: [[Reference - Spatial queries and collision groups]], [[Checklist - Anti-exploit sanity checks by system]], [[Pattern - Typed remote layer with validation and rate limits]]
+Related: [[Reference - Spatial queries and collision groups]], Checklist - Anti-exploit sanity checks by system (planned), [[Pattern - Typed remote layer with validation and rate limits]]

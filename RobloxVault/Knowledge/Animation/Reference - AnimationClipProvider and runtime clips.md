@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationClipProvider.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AssetService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AnimationClipFromVideoStatus.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/MarkerCurve.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/KeyframeSequenceProvider.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [animationclipprovider, clip, markers, video, runtime]
+tags: [animationclipprovider, clip, markers, video, runtime, brain/animation]
 ---
 # Reference - AnimationClipProvider and runtime clips
 

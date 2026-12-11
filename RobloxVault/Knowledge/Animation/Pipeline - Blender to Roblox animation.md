@@ -4,7 +4,7 @@ evidence: docs-read
 title: Pipeline - Blender to Roblox animation
 type: pattern
 domain: animation
-tags: [blender, fbx, export, rig, pipeline, draft, brain/cerebellum]
+tags: [blender, fbx, export, rig, pipeline, draft, brain/animation]
 difficulty: advanced
 roblox_verified: 2026-12
 tested_in_studio: false

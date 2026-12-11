@@ -97,16 +97,16 @@ def luau(c):
         r_ = k.get("root", (0, 0, 0)); L.append(f"\t{{t = {k['t']}, root = {{{r_[0]}, {r_[1]}, {r_[2]}}}, marker = {json.dumps(k.get('marker')) if k.get('marker') else 'nil'}, pose = {{{pose}}}}},")
     L += ["}", "local seq = Instance.new('KeyframeSequence'); seq.Name = '" + c["name"] + f"'; seq.Loop = {'true' if c.get('loop') else 'false'}; seq.Priority = Enum.AnimationPriority.{c.get('priority', 'Action')}",
           "for _, k in KEYS do", "\tlocal kf = Instance.new('Keyframe'); kf.Time = k.t", "\tlocal poses = {}",
-          "\tlocal rootPose = Instance.new('Pose'); rootPose.Name = 'HumanoidRootPart'; rootPose.Weight = 0; kf:AddPose(rootPose)",
+          "\tlocal rootPose = Instance.new('Pose'); rootPose.Name = 'HumanoidRootPart'; kf:AddPose(rootPose)",
           "\tfor _, name in ORDER do", "\t\tlocal p = Instance.new('Pose'); p.Name = name; local r = k.pose[name] or {0, 0, 0}",
           "\t\tlocal cf = CFrame.Angles(math.rad(r[1]), math.rad(r[2]), math.rad(r[3]))", "\t\tif name == 'LowerTorso' then cf = CFrame.new(k.root[1], k.root[2], k.root[3]) * cf end",
-          "\t\tp.CFrame = cf; p.EasingStyle = Enum.PoseEasingStyle.Cubic; p.EasingDirection = Enum.PoseEasingDirection.InOut; poses[name] = p",
+          "\t\tp.CFrame = cf; p.EasingStyle = Enum.PoseEasingStyle.CubicV2; p.EasingDirection = Enum.PoseEasingDirection.InOut; poses[name] = p",
           "\t\tif TREE[name] then poses[TREE[name]]:AddSubPose(p) else rootPose:AddSubPose(p) end", "\tend",
           "\tif k.marker then local m = Instance.new('KeyframeMarker'); m.Name = k.marker; kf:AddMarker(m) end", "\tseq:AddKeyframe(kf)", "end",
           "seq.Parent = rig  -- keep it: right-click > save, or open it in the Animation Editor to polish and publish",
-          "local id = game:GetService('KeyframeSequenceProvider'):RegisterKeyframeSequence(seq)  -- temporary id, works only in this Studio session",
+          "local id = game:GetService('AnimationClipProvider'):RegisterAnimationClip(seq)  -- temporary id, works only in Studio (KeyframeSequenceProvider:RegisterKeyframeSequence is the older, deprecated route)",
           "local anim = Instance.new('Animation'); anim.AnimationId = id", "local animator = rig:FindFirstChildOfClass('Humanoid'):FindFirstChildOfClass('Animator') or (function() local a = Instance.new('Animator'); a.Parent = rig:FindFirstChildOfClass('Humanoid'); return a end)()",
-          "local track = animator:LoadAnimation(anim); track:Play(); print('playing', seq.Name, 'length', track.Length)"]
+          "local track = animator:LoadAnimation(anim); track:Play(); print('playing', seq.Name)\n-- In Edit mode nothing advances by itself: step it, then reset joints by hand (set each Motor6D.Transform to CFrame.identity). During a Play test the loop below is not needed.\nfor _ = 1, 60 do animator:StepAnimations(1 / 30) end\nprint('length', track.Length)"]
     return "\n".join(L) + "\n"
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiButton.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiObject.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/GuiState.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/InputSink.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/buttons.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [buttons, activated, input, guistate, cross-platform]
+tags: [buttons, activated, input, guistate, cross-platform, brain/ui]
 ---
 # Reference - Buttons and GuiButton input
 

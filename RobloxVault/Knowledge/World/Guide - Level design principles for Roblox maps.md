@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/tutorials/curriculums/environmental-art/greybox-your-environment.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterPlayer.yaml]
-tags: [level-design, landmarks, sightlines, pacing, layout]
+tags: [level-design, landmarks, sightlines, pacing, layout, brain/world]
 ---
 # Guide - Level design principles for Roblox maps
 
@@ -43,4 +43,4 @@ tags: [level-design, landmarks, sightlines, pacing, layout]
 ## Verify in Studio
 Not playtested. Time each leg with a stopwatch, record where testers hesitate longer than 3 s, and confirm landmark visibility from character eye height with the default camera.
 
-Related: [[Reference - Scale and metrics in studs]], [[Guide - Guiding the player without UI]], [[World building basics]], [[Workflow - Map blockout]]
+Related: [[Reference - Scale and metrics in studs]], Guide - Guiding the player without UI (planned), [[World building basics]], [[Workflow - Map blockout]]

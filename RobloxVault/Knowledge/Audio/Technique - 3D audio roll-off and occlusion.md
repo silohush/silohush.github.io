@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/RollOffMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/DistanceAttenuationMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AudioEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SoundService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, spatial, rolloff, occlusion, doppler]
+tags: [audio, spatial, rolloff, occlusion, doppler, brain/audio]
 ---
 # Technique - 3D audio roll-off and occlusion
 

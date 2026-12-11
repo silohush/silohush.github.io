@@ -4,7 +4,7 @@ evidence: docs-read
 title: Recipe - Paired attacker and victim with hit marker
 type: pattern
 domain: animation
-tags: [combat, paired, markers, hit-reaction, draft, brain/cerebellum]
+tags: [combat, paired, markers, hit-reaction, draft, brain/animation]
 difficulty: advanced
 roblox_verified: 2026-12
 tested_in_studio: false

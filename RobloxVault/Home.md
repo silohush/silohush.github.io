@@ -3,7 +3,7 @@ title: Home
 type: home
 region: core
 status: living
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Roblox Vault
 

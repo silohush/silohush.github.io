@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SoundGroup.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SoundEffect.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/CompressorSoundEffect.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/EqualizerSoundEffect.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/sound/groups.md, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, soundgroup, effects, mixing, reference]
+tags: [audio, soundgroup, effects, mixing, reference, brain/audio]
 ---
 # Reference - SoundGroup and classic SoundEffects
 

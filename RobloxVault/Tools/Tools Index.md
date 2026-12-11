@@ -4,7 +4,7 @@ type: index
 region: core
 status: indexed
 verified: 2026-12-11
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Tools Index
 

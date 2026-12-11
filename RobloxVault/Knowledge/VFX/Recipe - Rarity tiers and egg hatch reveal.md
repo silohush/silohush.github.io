@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Model.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/accessibility.md]
-tags: [vfx, rarity, egg, reveal, timeline]
+tags: [vfx, rarity, egg, reveal, timeline, brain/vfx]
 ---
 # Recipe - Rarity tiers and egg hatch reveal
 

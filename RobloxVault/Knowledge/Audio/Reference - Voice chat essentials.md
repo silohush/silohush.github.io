@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/chat/voice-chat.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/VoiceChatService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AudioDeviceInput.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AudioApiRollout.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, voice, reference, audio-api]
+tags: [audio, voice, reference, audio-api, brain/audio]
 ---
 # Reference - Voice chat essentials
 
@@ -103,4 +103,4 @@ print("voice available:", hasVoice)
 ## Verify in Studio
 Not run. Needs a published place and two voice-eligible accounts. Check: inputs appear under each `Player`, team switching updates who is heard, and the status call's result on an unverified account.
 
-Related: [[Reference - Modular Audio API]], [[Reference - SoundService]], [[Checklist - Audio performance and accessibility]]
+Related: [[Reference - Modular Audio API]], [[Reference - SoundService]], Checklist - Audio performance and accessibility (planned)

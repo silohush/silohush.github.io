@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RBXScriptSignal.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RBXScriptConnection.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/events/deferred.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Instance.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [luau, events, connections, cleanup, lifecycle]
+tags: [luau, events, connections, cleanup, lifecycle, brain/luau]
 ---
 # Pattern - Events connections and a cleaner module
 

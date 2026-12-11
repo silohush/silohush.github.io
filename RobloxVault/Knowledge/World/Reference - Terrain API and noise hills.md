@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Terrain.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Region3.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/terrain.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/math.yaml]
-tags: [terrain, voxels, noise, water, generation]
+tags: [terrain, voxels, noise, water, generation, brain/world]
 ---
 # Reference - Terrain API and noise hills
 

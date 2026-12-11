@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/blender.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/importer.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/EditableMesh.yaml, https://docs.blender.org/api/current/bpy.types.AttributeGroupMesh.html, https://docs.blender.org/api/current/bpy.types.ByteColorAttributeValue.html, https://docs.blender.org/api/current/bpy.ops.geometry.html, https://docs.blender.org/api/current/bpy.ops.paint.html, https://docs.blender.org/api/current/bpy.ops.object.html, https://docs.blender.org/api/current/bpy.ops.export_scene.html, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [blender, vertex-colour, attributes, import, bake]
+tags: [blender, vertex-colour, attributes, import, bake, brain/blender]
 ---
 # Guide - Vertex colours from Blender to Roblox
 
@@ -61,4 +61,4 @@ def paint_faces(obj: bpy.types.Object, face_rgb: dict[int, tuple[float, float, f
 ## Verify in Studio
 Unrun, and the import behaviour is the main unknown. Test a cube with six corner-domain face colours as FBX and GLB: do colours appear, do they multiply with `MeshPart.Color`, do they survive a SurfaceAppearance, and do hex values match?
 
-Related: [[Guide - UV unwrapping and palette textures for Roblox]], [[Reference - Studio 3D Importer settings]], [[Reference - EditableMesh and EditableImage]]
+Related: [[Guide - UV unwrapping and palette textures for Roblox]], [[Reference - Studio 3D Importer settings]], Reference - EditableMesh and EditableImage (planned)

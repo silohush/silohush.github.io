@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bmesh.ops.html, https://docs.blender.org/api/current/bpy.types.Mesh.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md]
-tags: [blender, environment, foliage, low-poly, kit]
+tags: [blender, environment, foliage, low-poly, kit, brain/blender]
 ---
 # Recipe - Low-poly tree, rock and foliage kit
 
@@ -75,4 +75,4 @@ Clamping Z can make several bottom vertices coplanar; that is intended. If two v
 ## Verify in Studio
 Unrun. Scatter 300 instances, open Render Stats (Shift+F2) and compare draw calls against 300 unique meshes; confirm rocks sit into terrain and trees do not block the camera with invisible collision.
 
-Related: [[Guide - Modular environment kits for Roblox]], [[Guide - Mesh LOD and render performance in Roblox]], [[Guide - Low-poly prop modelling workflow in Blender]]
+Related: [[Guide - Modular environment kits for Roblox]], Guide - Mesh LOD and render performance in Roblox (planned), [[Guide - Low-poly prop modelling workflow in Blender]]

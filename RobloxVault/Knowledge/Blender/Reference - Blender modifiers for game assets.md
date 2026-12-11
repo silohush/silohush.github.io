@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bpy.types.BevelModifier.html, https://docs.blender.org/api/current/bpy.types.MirrorModifier.html, https://docs.blender.org/api/current/bpy.types.SolidifyModifier.html, https://docs.blender.org/api/current/bpy.types.ArrayModifier.html, https://docs.blender.org/api/current/bpy.types.DecimateModifier.html, https://docs.blender.org/api/current/bpy.types.TriangulateModifier.html, https://docs.blender.org/api/current/bpy.types.WeightedNormalModifier.html, https://docs.blender.org/api/current/bpy.types.SubsurfModifier.html, https://docs.blender.org/api/current/bpy.types.BooleanModifier.html, https://docs.blender.org/api/current/bpy.types.RemeshModifier.html, https://docs.blender.org/api/current/bpy.types.ObjectModifiers.html, https://docs.blender.org/manual/en/latest/modeling/modifiers/introduction.html, https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/decimate.html, https://docs.blender.org/manual/en/latest/modeling/modifiers/normals/weighted_normal.html]
-tags: [blender, modifiers, bevel, mirror, bpy]
+tags: [blender, modifiers, bevel, mirror, bpy, brain/blender]
 ---
 # Reference - Blender modifiers for game assets
 
@@ -84,4 +84,4 @@ def apply_all(obj: bpy.types.Object) -> None:
 ## Verify in Studio
 Unrun. Compare a bevelled crate with and without Weighted Normal after import to confirm custom normals survive the chosen export format.
 
-Related: [[Guide - Low-poly prop modelling workflow in Blender]], [[Guide - Blender shading, normals and faceted looks]], [[Reference - Blender Python essentials for automation]]
+Related: [[Guide - Low-poly prop modelling workflow in Blender]], [[Guide - Blender shading, normals and faceted looks]], Reference - Blender Python essentials for automation (planned)

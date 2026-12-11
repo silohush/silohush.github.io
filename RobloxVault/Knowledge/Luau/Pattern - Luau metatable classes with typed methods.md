@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://luau.org/types/object-oriented-programs/, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/luau/metatables.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/luau/type-checking.md, https://luau.org/compatibility/]
-tags: [luau, metatables, oop, types]
+tags: [luau, metatables, oop, types, brain/luau]
 ---
 # Pattern - Luau metatable classes with typed methods
 

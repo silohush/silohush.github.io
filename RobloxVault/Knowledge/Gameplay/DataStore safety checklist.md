@@ -4,7 +4,7 @@ type: checklist
 region: gameplay
 status: assumption
 verified: 2026-12-11
-tags: [datastore, persistence, brain/frontal]
+tags: [datastore, persistence, brain/gameplay]
 ---
 # DataStore safety checklist
 

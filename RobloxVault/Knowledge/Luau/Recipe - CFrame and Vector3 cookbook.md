@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/CFrame.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Vector3.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/workspace/cframes.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [luau, cframe, vector3, transforms, math]
+tags: [luau, cframe, vector3, transforms, math, brain/luau]
 ---
 # Recipe - CFrame and Vector3 cookbook
 

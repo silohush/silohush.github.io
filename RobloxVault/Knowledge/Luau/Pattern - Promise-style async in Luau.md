@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/task.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/coroutine.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/globals/LuaGlobals.yaml]
-tags: [luau, async, promise, timeout, cancel]
+tags: [luau, async, promise, timeout, cancel, brain/luau]
 ---
 # Pattern - Promise-style async in Luau
 

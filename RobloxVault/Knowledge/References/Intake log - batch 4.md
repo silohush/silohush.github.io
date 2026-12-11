@@ -4,7 +4,7 @@ type: index
 region: references
 status: observed
 verified: 2026-12-11
-tags: [brain/temporal]
+tags: [brain/memory]
 ---
 # Reference intake log - batch 4
 

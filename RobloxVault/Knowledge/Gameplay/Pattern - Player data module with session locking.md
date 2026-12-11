@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud-services/data-stores/player-data-purchasing.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud-services/data-stores/best-practices.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud-services/data-stores/error-codes-and-limits.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GlobalDataStore.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/DataModel.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [datastore, session-lock, persistence, migration]
+tags: [datastore, session-lock, persistence, migration, brain/gameplay]
 ---
 # Pattern - Player data module with session locking
 
@@ -267,4 +267,4 @@ PlayerData.start()
 ## Verify in Studio
 Not run in Studio. The two pure transforms were run in standalone Luau: fresh load, foreign fresh lock refused, expired lock taken over, v1 record migrated to v3, save refused after another job took the lock, release clears the lock. Still to check in Studio with API access on: join, change a value, leave, rejoin; start a two-player test and confirm `BindToClose` saves both within 30 s; confirm the kick message appears when a record is hand-edited to a foreign lock.
 
-Related: [[DataStore safety checklist]], [[Reference - DataStore limits and budgets]], [[Pattern - Soft shutdown and server updates]], [[Reference - Developer products and ProcessReceipt]]
+Related: [[DataStore safety checklist]], [[Reference - DataStore limits and budgets]], Pattern - Soft shutdown and server updates (planned), [[Reference - Developer products and ProcessReceipt]]

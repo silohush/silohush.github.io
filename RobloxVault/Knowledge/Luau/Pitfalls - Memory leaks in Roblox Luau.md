@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/identify.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/developer-console.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/debug.yaml]
-tags: [luau, memory, leaks, connections, cleanup]
+tags: [luau, memory, leaks, connections, cleanup, brain/luau]
 ---
 # Pitfalls - Memory leaks in Roblox Luau
 
@@ -137,4 +137,4 @@ end
 ## Verify in Studio
 Not run in Studio. On first use: join and leave with two test clients several times and confirm `sessions` is empty, `InstanceCount` returns to its baseline, and `LuaHeap` does not ratchet upward.
 
-Related: [[Pattern - Events connections and a cleaner module]], [[Checklist - Luau performance idioms]], [[Guide - Debugging Luau in Studio]], [[Pattern - CollectionService tag components]]
+Related: [[Pattern - Events connections and a cleaner module]], [[Checklist - Luau performance idioms]], Guide - Debugging Luau in Studio (planned), [[Pattern - CollectionService tag components]]

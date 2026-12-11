@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Motor6D.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationController.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Bone.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Keyframe.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/physics/assemblies.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/rigging.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/rig-a-simple-mesh.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/importer.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/editor.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/characters/adaptive-animation.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [rig, motor6d, bones, skinned-mesh, animationcontroller]
+tags: [rig, motor6d, bones, skinned-mesh, animationcontroller, brain/animation]
 ---
 # Guide - Custom rigs, AnimationController and skinned meshes
 

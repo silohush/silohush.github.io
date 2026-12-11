@@ -6,7 +6,7 @@ suite: core
 brief_type: animation
 title_label: Six-legged crab animation set
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Six-legged crab animation set
 

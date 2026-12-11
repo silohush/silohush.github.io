@@ -4,7 +4,7 @@ evidence: docs-read
 title: ParticleEmitter - property reference
 type: reference
 domain: vfx
-tags: [particleemitter, vfx, flipbook, reference, roblox-docs, brain/occipital]
+tags: [particleemitter, vfx, flipbook, reference, roblox-docs, brain/vfx]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

@@ -4,7 +4,7 @@ evidence: docs-read
 title: Technique - Character aura (particle emitters)
 type: pattern
 domain: vfx
-tags: [aura, particleemitter, lockedtopart, character, draft, brain/occipital]
+tags: [aura, particleemitter, lockedtopart, character, draft, brain/vfx]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

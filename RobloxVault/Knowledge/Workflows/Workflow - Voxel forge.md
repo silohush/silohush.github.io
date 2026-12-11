@@ -4,7 +4,7 @@ type: workflow
 region: 3d
 status: implemented, checked off-engine
 verified: 2026-12-11
-tags: [workflow, 3d, brain/parietal]
+tags: [workflow, 3d, brain/blender]
 ---
 # Workflow - Voxel forge
 

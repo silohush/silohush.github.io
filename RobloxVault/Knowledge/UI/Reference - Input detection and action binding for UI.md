@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UserInputService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/PreferredInput.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ContextActionService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ContextActionPriority.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/InputContext.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/InputAction.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/InputBinding.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/InputActionLabel.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/input/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/input/input-action-system.md]
-tags: [input, preferredinput, contextactionservice, input-action-system, hints]
+tags: [input, preferredinput, contextactionservice, input-action-system, hints, brain/ui]
 ---
 # Reference - Input detection and action binding for UI
 

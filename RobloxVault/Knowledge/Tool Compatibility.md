@@ -4,7 +4,7 @@ type: compatibility
 region: tools
 status: measured
 verified: 2026-12-11
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Tool Compatibility (measured 2026-12-11)
 

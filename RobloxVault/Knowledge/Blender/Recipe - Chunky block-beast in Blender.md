@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bmesh.ops.html, https://docs.blender.org/api/current/bmesh.types.html, https://docs.blender.org/api/current/bpy.types.Mesh.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md]
-tags: [blender, creature, chunky, bevel, recipe]
+tags: [blender, creature, chunky, bevel, recipe, brain/blender]
 ---
 # Recipe - Chunky block-beast in Blender
 
@@ -32,7 +32,7 @@ tags: [blender, creature, chunky, bevel, recipe]
 Budget for a 2,400 triangle beast: body boxes 500, head and jaw 450, legs 500, armour 450, bolts 250, teeth 150, glow 30, reserve 70.
 
 **Concept-to-model comparison.** The style note's rule is that any silhouette difference is a defect.
-1. Decide the three cameras once and keep them: front, side, three-quarter right, orthographic, same ortho scale, same image size, plain dark background. Use the script in [[Recipe - Headless three-view turnaround render]].
+1. Decide the three cameras once and keep them: front, side, three-quarter right, orthographic, same ortho scale, same image size, plain dark background. Use the script in Recipe - Headless three-view turnaround render (planned).
 2. Crop the concept sheet into the same three views at the same pixel height.
 3. Place each pair side by side, then overlay at 50 percent opacity. Check in this order: outline, proportion of head to body, position of the largest details, colour blocks.
 4. Fix the model, rerender with the same script, repeat. Keep the image pairs in the project folder as evidence.

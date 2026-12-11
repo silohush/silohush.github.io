@@ -4,7 +4,7 @@ evidence: docs-read
 title: Pattern - Composition-first menu design
 type: pattern
 domain: ui
-tags: [menu, composition, design-process, luminance, selection, draft, brain/occipital]
+tags: [menu, composition, design-process, luminance, selection, draft, brain/ui]
 difficulty: advanced
 roblox_verified: 2026-12
 tested_in_studio: false

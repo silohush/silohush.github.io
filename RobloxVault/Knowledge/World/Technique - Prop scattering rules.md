@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RaycastParams.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Random.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Model.yaml]
-tags: [scatter, props, poisson, placement, procedural]
+tags: [scatter, props, poisson, placement, procedural, brain/world]
 ---
 # Technique - Prop scattering rules
 

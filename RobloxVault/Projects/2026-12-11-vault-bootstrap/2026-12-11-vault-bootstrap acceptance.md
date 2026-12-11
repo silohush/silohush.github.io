@@ -2,7 +2,7 @@
 title: "2026-12-11-vault-bootstrap acceptance"
 type: project
 region: projects
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Acceptance checklist (written before building)
 

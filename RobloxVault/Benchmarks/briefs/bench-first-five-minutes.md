@@ -6,7 +6,7 @@ suite: core
 brief_type: gameplay
 title_label: First five minutes
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # First five minutes
 

@@ -4,7 +4,7 @@ type: hub
 region: styles
 status: generated
 verified: 2026-12-11
-tags: [hub, styles]
+tags: [hub, styles, brain/styles]
 ---
 # Hub - Styles
 

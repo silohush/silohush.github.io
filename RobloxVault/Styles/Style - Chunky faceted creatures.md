@@ -4,7 +4,7 @@ type: style
 region: styles
 status: observed-from-references
 verified: 2026-12-11
-tags: [style, low-poly, creatures, brain/occipital]
+tags: [style, low-poly, creatures, brain/styles]
 ---
 # Style - Chunky faceted creatures
 

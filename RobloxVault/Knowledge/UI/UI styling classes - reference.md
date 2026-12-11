@@ -4,7 +4,7 @@ evidence: docs-read
 title: UI styling classes - reference
 type: reference
 domain: ui
-tags: [uigradient, uistroke, uicorner, imagelabel, 9-slice, uilistlayout, uigridlayout, canvasgroup, roblox-docs, brain/occipital]
+tags: [uigradient, uistroke, uicorner, imagelabel, 9-slice, uilistlayout, uigridlayout, canvasgroup, roblox-docs, brain/ui]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

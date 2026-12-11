@@ -4,7 +4,7 @@ type: style
 region: styles
 status: implemented
 verified: 2026-12-11
-tags: [style, voxel, pets, brain/occipital]
+tags: [style, voxel, pets, brain/styles]
 ---
 # Style - Voxel stud creatures
 

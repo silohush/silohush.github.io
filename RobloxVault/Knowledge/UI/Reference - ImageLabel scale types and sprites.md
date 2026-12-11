@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ImageLabel.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ScaleType.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ResamplerMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/9-slice.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/labels.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/texture-specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/assets/index.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [imagelabel, 9-slice, spritesheet, icons, scaletype]
+tags: [imagelabel, 9-slice, spritesheet, icons, scaletype, brain/ui]
 ---
 # Reference - ImageLabel scale types and sprites
 
@@ -73,4 +73,4 @@ return Images
 ## Verify in Studio
 Not run. Confirm the actual stored resolution of an uploaded 2048 px UI image and whether bleed is still needed for images uploaded through the current Asset Manager.
 
-Related: [[UI styling classes - reference]], [[Reference - UI performance]], [[Reference - Five UI style kits]]
+Related: [[UI styling classes - reference]], Reference - UI performance (planned), Reference - Five UI style kits (planned)

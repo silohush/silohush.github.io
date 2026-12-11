@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/events/remote.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/events/bindable.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RemoteEvent.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UnreliableRemoteEvent.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RemoteFunction.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BindableEvent.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BindableFunction.yaml]
-tags: [remotes, networking, events, limits]
+tags: [remotes, networking, events, limits, brain/gameplay]
 ---
 # Reference - Remote and bindable events
 
@@ -100,4 +100,4 @@ requestDig:FireServer(42)
 ## Verify in Studio
 Not run in Studio. On first use: send a payload over 1000 bytes on an `UnreliableRemoteEvent` and confirm the Output warning; send a mixed table and inspect what arrives.
 
-Related: [[Pattern - Typed remote layer with validation and rate limits]], [[Secure remotes checklist]], [[Checklist - Anti-exploit sanity checks by system]]
+Related: [[Pattern - Typed remote layer with validation and rate limits]], [[Secure remotes checklist]], Checklist - Anti-exploit sanity checks by system (planned)

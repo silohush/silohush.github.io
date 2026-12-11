@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/MessagingService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud-services/cross-server-messaging.md]
-tags: [messaging, cross-server, limits, announcements]
+tags: [messaging, cross-server, limits, announcements, brain/gameplay]
 ---
 # Reference - MessagingService and cross-server announcements
 
@@ -127,4 +127,4 @@ return publish
 ## Verify in Studio
 Not run. In a published test place with two servers: publish from one, confirm arrival on both within a few seconds and that a 1.5 kB payload is rejected.
 
-Related: [[Reference - MemoryStoreService structures and limits]], [[Pattern - Soft shutdown and server updates]], [[Reference - Remote and bindable events]]
+Related: [[Reference - MemoryStoreService structures and limits]], Pattern - Soft shutdown and server updates (planned), [[Reference - Remote and bindable events]]

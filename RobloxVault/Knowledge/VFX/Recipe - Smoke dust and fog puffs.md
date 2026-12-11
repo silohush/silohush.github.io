@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/effects/particle-emitters.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/environment/global-wind.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md]
-tags: [vfx, smoke, dust, fog, particles]
+tags: [vfx, smoke, dust, fog, particles, brain/vfx]
 ---
 # Recipe - Smoke dust and fog puffs
 
@@ -96,7 +96,7 @@ Footsteps: call `Smoke.puff` from the foot-plant animation marker with the floor
 
 ## Pitfalls
 - The default emitter (Rate 20, Lifetime 5 to 10) is about 200 live particles. Never leave a smoke emitter on defaults.
-- Fog made of particles disappears when the particle budget is hit on low devices. Use [[Reference - Atmosphere Sky and Clouds]] for the scene-wide haze and particles only for local patches.
+- Fog made of particles disappears when the particle budget is hit on low devices. Use Reference - Atmosphere Sky and Clouds (planned) for the scene-wide haze and particles only for local patches.
 - Fog patches that overlap each other in view multiply overdraw; space volumes so at most two are in front of the camera.
 - A puff per footstep per player on the server is wasted replication. Trigger from animation markers on each client.
 - `WindAffectsDrag` with `Drag = 0` does nothing.
@@ -104,4 +104,4 @@ Footsteps: call `Smoke.puff` from the foot-plant animation marker with the floor
 ## Verify in Studio
 Not run. Look at each preset at noon and at night, on bright and dark floors. Walk the camera through the fog volume and watch for hard intersection lines and for frame time at Editor Quality Level 1.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Fire torch and brazier]], [[Recipe - Ambient environment particles]], [[Reference - Atmosphere Sky and Clouds]], [[Particle performance rules]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Fire torch and brazier]], [[Recipe - Ambient environment particles]], Reference - Atmosphere Sky and Clouds (planned), [[Particle performance rules]]

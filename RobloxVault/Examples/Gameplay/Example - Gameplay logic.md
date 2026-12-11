@@ -4,7 +4,7 @@ type: example
 region: gameplay
 status: logic tested off-engine
 verified: 2026-12-11
-tags: [brain/frontal]
+tags: [brain/gameplay]
 ---
 # Example - Gameplay logic
 

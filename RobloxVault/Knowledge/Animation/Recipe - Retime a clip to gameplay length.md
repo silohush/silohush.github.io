@@ -4,7 +4,7 @@ evidence: docs-read
 title: Recipe - Retime a clip to gameplay length
 type: recipe
 domain: animation
-tags: [retime, speed, adjustspeed, markers, combat, draft, brain/cerebellum]
+tags: [retime, speed, adjustspeed, markers, combat, draft, brain/animation]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

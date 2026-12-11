@@ -2,7 +2,7 @@
 title: Benchmark Summary
 type: results
 region: benchmarks
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Benchmark Summary
 

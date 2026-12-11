@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UIGradient.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/GradientType.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/GradientTileMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/includes/ui/default-ui.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [hud, health-bar, cooldown, currency, objectives]
+tags: [hud, health-bar, cooldown, currency, objectives, brain/ui]
 ---
 # Recipe - HUD health currency cooldown and objectives
 
@@ -118,11 +118,11 @@ Objective tracker: a Frame with `AutomaticSize = Y`, UIListLayout (vertical, 4 p
 ## Pitfalls
 - The conical `Scale` wedge is derived from the property docs and has not been seen running. Fallback that always works: a bottom-anchored overlay Frame whose `Size.Y.Scale` is the remaining fraction, inside a CanvasGroup with a UICorner, plus a seconds label.
 - Cooldown timing must come from the server (send end time, compare with `Workspace:GetServerTimeNow()`), never from the client's own click.
-- Updating every label every frame defeats the ScreenGui cache. Update on events; throttle timers to 10 Hz. See [[Reference - UI performance]].
+- Updating every label every frame defeats the ScreenGui cache. Update on events; throttle timers to 10 Hz. See Reference - UI performance (planned).
 - Count-up on large jumps can lag behind the real value; always end on the exact number (the motion module does).
 - Red health alone fails colour-blind players: add a number or icon.
 
 ## Verify in Studio
 Not run. First check the conical gradient wedge (direction, start angle, hard edge), then ghost timing under rapid hits.
 
-Related: [[Pattern - UI motion library]], [[Guide - Mobile-first UI rules]], [[Reference - Core GUI control and PlayerGui replication]], [[Guide - Typography and number formatting]]
+Related: [[Pattern - UI motion library]], [[Guide - Mobile-first UI rules]], Reference - Core GUI control and PlayerGui replication (planned), Guide - Typography and number formatting (planned)

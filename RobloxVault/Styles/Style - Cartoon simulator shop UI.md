@@ -4,7 +4,7 @@ type: style
 region: styles
 status: implemented
 verified: 2026-12-11
-tags: [style, ui, shop, brain/occipital]
+tags: [style, ui, shop, brain/styles]
 ---
 # Style - Cartoon simulator shop UI
 

@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/sound/groups.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/CompressorSoundEffect.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AudioCompressor.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Wire.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, ducking, sidechain, compressor, mixing]
+tags: [audio, ducking, sidechain, compressor, mixing, brain/audio]
 ---
 # Technique - Ducking and sidechain
 

@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/Material.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, footsteps, pattern, humanoid, client]
+tags: [audio, footsteps, pattern, humanoid, client, brain/audio]
 ---
 # Pattern - Footsteps by floor material
 

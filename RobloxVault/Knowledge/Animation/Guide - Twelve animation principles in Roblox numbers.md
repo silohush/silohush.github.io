@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/editor.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/PoseEasingStyle.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/PoseEasingDirection.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [principles, timing, easing, anticipation, overshoot]
+tags: [principles, timing, easing, anticipation, overshoot, brain/animation]
 ---
 # Guide - Twelve animation principles in Roblox numbers
 
@@ -52,4 +52,4 @@ Overshoot and settle: pass the target by 5 to 15 percent (3 to 8 degrees on a 45
 ## Verify in Studio
 Not run. Build one slash with and without anticipation, hold and overshoot and compare at 20 studs camera distance; adjust the table for the project's style and record the chosen values in the project notes.
 
-Related: [[Checklist - Animation quality review]], [[Recipe - Melee attack timing]], [[Workflow - R15 pose animation]], [[Animation Editor and publishing - reference]]
+Related: Checklist - Animation quality review (planned), [[Recipe - Melee attack timing]], [[Workflow - R15 pose animation]], [[Animation Editor and publishing - reference]]

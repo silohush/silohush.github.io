@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/overview.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ChangeHistoryService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ScriptEditorService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Stats.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [command-bar, studio, automation, selection]
+tags: [command-bar, studio, automation, selection, brain/studio]
 ---
 # Recipe - Command bar one-shot scripts
 

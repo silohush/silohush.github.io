@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://luau.org/performance/, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/luau/native-code-gen.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RunService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/RenderPriority.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/table.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Instance.yaml]
-tags: [luau, performance, runservice, native, optimization]
+tags: [luau, performance, runservice, native, optimization, brain/luau]
 ---
 # Checklist - Luau performance idioms
 
@@ -149,4 +149,4 @@ debug.profileend()
 ## Verify in Studio
 Not run in Studio. The coin example was only syntax-checked; confirm `Workspace:BulkMoveTo` behaviour and measure with the MicroProfiler (Ctrl+F6 in Studio, recall) before and after `--!native`.
 
-Related: [[Pitfalls - Memory leaks in Roblox Luau]], [[Guide - Parallel Luau with Actors]], [[Guide - Debugging Luau in Studio]], [[Particle performance rules]]
+Related: [[Pitfalls - Memory leaks in Roblox Luau]], Guide - Parallel Luau with Actors (planned), Guide - Debugging Luau in Studio (planned), [[Particle performance rules]]

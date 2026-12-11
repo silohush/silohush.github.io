@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bpy.ops.export_scene.html, https://docs.blender.org/manual/en/latest/files/import_export/fbx_legacy.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/export-requirements.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/blender.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/avatar/character-bodies/export.md]
-tags: [blender, fbx, export, bpy]
+tags: [blender, fbx, export, bpy, brain/blender]
 ---
 # Reference - Blender FBX export settings for Roblox
 

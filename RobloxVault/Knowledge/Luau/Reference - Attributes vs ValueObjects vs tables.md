@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Instance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/attributes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/properties.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/module.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [luau, attributes, state, replication, data]
+tags: [luau, attributes, state, replication, data, brain/luau]
 ---
 # Reference - Attributes vs ValueObjects vs tables
 
@@ -115,4 +115,4 @@ CollectionService:GetInstanceAddedSignal("Door"):Connect(watchDoor)
 ## Verify in Studio
 Not run in Studio. On first use confirm: setting an attribute to a table errors, the client handler fires when the server flips `IsOpen`, and a client-side `SetAttribute` is not visible to the server.
 
-Related: [[Pattern - CollectionService tag components]], [[Guide - Client server boundary basics]], [[Reference - Instance lifecycle and lookup]]
+Related: [[Pattern - CollectionService tag components]], Guide - Client server boundary basics (planned), [[Reference - Instance lifecycle and lookup]]

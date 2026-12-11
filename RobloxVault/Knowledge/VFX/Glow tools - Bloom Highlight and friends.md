@@ -4,7 +4,7 @@ evidence: docs-read
 title: Glow tools - Bloom, Highlight, LightEmission, vertex colour
 type: reference
 domain: vfx
-tags: [glow, bloom, highlight, forcefield, vertexcolor, crystal, brain/occipital]
+tags: [glow, bloom, highlight, forcefield, vertexcolor, crystal, brain/vfx]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/OrderedDataStore.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GlobalDataStore.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud-services/data-stores/error-codes-and-limits.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud-services/data-stores/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/players/leaderboards.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UserService.yaml]
-tags: [datastore, leaderboard, ordered, caching]
+tags: [datastore, leaderboard, ordered, caching, brain/gameplay]
 ---
 # Reference - OrderedDataStore and global leaderboard
 

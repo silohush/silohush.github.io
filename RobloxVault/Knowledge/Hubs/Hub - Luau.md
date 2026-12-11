@@ -4,11 +4,11 @@ type: hub
 region: luau
 status: generated
 verified: 2026-12-11
-tags: [hub, luau]
+tags: [hub, luau, brain/luau]
 ---
 # Hub - Luau
 
-The language and scripting craft: types, modules, tasks, events, memory, performance. **18 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+The language and scripting craft: types, modules, tasks, events, memory, performance. **20 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `/make` routes script work through `gameplay-build`.
@@ -42,5 +42,11 @@ The language and scripting craft: types, modules, tasks, events, memory, perform
 
 ## Techniques
 - [[Technique - buffer and string.pack for compact payloads]] `docs-read` - a remote fires many times per second (projectiles, hit reports, position snapshots) or a payload must stay under the 1,000 byte `UnreliableRemoteEv
+
+## Checklists
+- [[Checklist - Luau performance idioms]] `docs-read` - writing code that runs every frame, per entity, or over thousands of elements. Measure first; most scripts never need any of this.
+
+## Pitfalls
+- [[Pitfalls - Memory leaks in Roblox Luau]] `docs-read` - writing anything per player, per character, per round or per spawned object on a server that stays up for days, or when LuaHeap keeps climbing.
 
 Back to [[Hubs Index]] and [[Home]].

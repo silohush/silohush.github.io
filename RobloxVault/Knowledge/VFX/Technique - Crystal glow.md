@@ -4,7 +4,7 @@ evidence: docs-read
 title: Technique - Crystal glow
 type: pattern
 domain: vfx
-tags: [crystal, gem, glow, vfx, draft, brain/occipital]
+tags: [crystal, gem, glow, vfx, draft, brain/vfx]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

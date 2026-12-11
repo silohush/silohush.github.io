@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bpy.types.Mesh.html, https://docs.blender.org/api/current/bpy.types.BlendDataObjects.html, https://docs.blender.org/api/current/mathutils.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md]
-tags: [blender, creature, skeleton, low-poly, recipe]
+tags: [blender, creature, skeleton, low-poly, recipe, brain/blender]
 ---
 # Recipe - Flat-shaded bone creature in Blender
 

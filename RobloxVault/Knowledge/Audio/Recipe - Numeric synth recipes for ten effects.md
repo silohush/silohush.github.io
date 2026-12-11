@@ -5,7 +5,7 @@ region: audio
 status: assumption
 verified: 2026-12-11
 sources: [Tools/audio_synth.py, Tools/audio_check.py]
-tags: [audio, synthesis, numpy, recipe, sfx]
+tags: [audio, synthesis, numpy, recipe, sfx, brain/audio]
 ---
 # Recipe - Numeric synth recipes for ten effects
 
@@ -151,7 +151,7 @@ RECIPES.update({
 - `magic_cast` starts at 30 percent level on purpose so the head-silence check passes and the cast does not feel late.
 - `fire_burst` is quiet in RMS (about -26 dB) because sparse crackle sets the peak. Lower the crackle gain before raising the whole file.
 - Surface variants of the footstep: stone is the tool's `footstep_stone`; for wood narrow the grit to 300 to 1500 Hz and raise the thud to 180 Hz; for metal add two sine partials near 900 and 2300 Hz with 80 ms decay.
-- Size variants of the roar: see [[Recipe - Creature voice pack]].
+- Size variants of the roar: see Recipe - Creature voice pack (planned).
 
 ## Verify in Studio
 Not imported, not played, not listened to. Static evidence only, as listed in Key facts. Listen before use and record the result with the asset.

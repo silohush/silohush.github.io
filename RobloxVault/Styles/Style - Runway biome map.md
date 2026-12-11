@@ -4,7 +4,7 @@ type: style
 region: styles
 status: implemented
 verified: 2026-12-11
-tags: [style, map, runway, brain/occipital]
+tags: [style, map, runway, brain/styles]
 ---
 # Style - Runway biome map
 

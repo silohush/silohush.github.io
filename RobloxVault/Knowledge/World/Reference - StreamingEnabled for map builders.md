@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/workspace/streaming/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/workspace/streaming/slim.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ModelStreamingMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ModelLevelOfDetail.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/StreamOutBehavior.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/StreamingIntegrityMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml]
-tags: [streaming, lod, models, chunking, performance]
+tags: [streaming, lod, models, chunking, performance, brain/world]
 ---
 # Reference - StreamingEnabled for map builders
 
@@ -68,4 +68,4 @@ return teleport
 ## Verify in Studio
 Not run. Walk the map with the streaming panel open on a phone-sized client; check pop-in at chunk borders, that landmarks show imposters beyond the radius, and that teleports land on loaded ground.
 
-Related: [[Reference - Map performance budgets]], [[Guide - Workspace organisation and naming]], [[Guide - Map loading and swapping at runtime]], [[Guide - Skyline backdrop and world edges]]
+Related: [[Reference - Map performance budgets]], Guide - Workspace organisation and naming (planned), Guide - Map loading and swapping at runtime (planned), [[Guide - Skyline backdrop and world edges]]

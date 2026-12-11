@@ -4,7 +4,7 @@ type: checklist
 region: gameplay
 status: assumption
 verified: 2026-12-11
-tags: [security, remotes, brain/frontal]
+tags: [security, remotes, brain/gameplay]
 ---
 # Secure remotes checklist
 

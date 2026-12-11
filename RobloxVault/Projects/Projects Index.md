@@ -3,7 +3,7 @@ title: Projects Index
 type: index
 region: core
 status: indexed
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Projects Index
 

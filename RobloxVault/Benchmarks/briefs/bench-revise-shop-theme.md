@@ -6,7 +6,7 @@ suite: core
 brief_type: revision
 title_label: Retheme an existing shop
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Retheme an existing shop
 

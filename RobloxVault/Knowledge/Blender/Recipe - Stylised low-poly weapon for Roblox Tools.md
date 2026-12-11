@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/players/tools.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)", https://docs.blender.org/api/current/bpy.ops.object.html, https://docs.blender.org/api/current/bpy.types.Scene.html]
-tags: [blender, weapon, tool, pivot, low-poly]
+tags: [blender, weapon, tool, pivot, low-poly, brain/blender]
 ---
 # Recipe - Stylised low-poly weapon for Roblox Tools
 
@@ -63,4 +63,4 @@ tool.Grip = CFrame.new(0, 0, 0) * CFrame.Angles(math.rad(-90), 0, 0)
 ## Verify in Studio
 Unrun. Equip on an R15 character: grip sits in the palm, blade direction correct in idle and during a swing, nothing clips the forearm, triangle count recorded from the MeshPart.
 
-Related: [[Guide - Low-poly prop modelling workflow in Blender]], [[Reference - Blender to Roblox units, scale and axes]], [[Reference - Triangle and texture budgets by asset class]]
+Related: [[Guide - Low-poly prop modelling workflow in Blender]], [[Reference - Blender to Roblox units, scale and axes]], Reference - Triangle and texture budgets by asset class (planned)

@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/paid-random-items.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PolicyService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiService.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [egg-hatch, reveal, rng, odds, policy]
+tags: [egg-hatch, reveal, rng, odds, policy, brain/ui]
 ---
 # Recipe - Egg hatch and reward reveal screen
 
@@ -136,4 +136,4 @@ end
 ## Verify in Studio
 Not run. Check the tween reverse timing for the wobble, skip during each beat, and that percentages printed by `oddsLines` total 100.00.
 
-Related: [[Recipe - Shop screen and purchase flow]], [[Pattern - UI motion library]], [[Guide - Colour tokens themes and rarity ladder]], [[Reference - ViewportFrame and 3D item previews]]
+Related: [[Recipe - Shop screen and purchase flow]], [[Pattern - UI motion library]], Guide - Colour tokens themes and rarity ladder (planned), [[Reference - ViewportFrame and 3D item previews]]

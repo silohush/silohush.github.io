@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/manual/en/latest/render/cycles/baking.html, https://docs.blender.org/api/current/bpy.ops.object.html, https://docs.blender.org/api/current/bpy.types.BakeSettings.html, https://docs.blender.org/api/current/bpy.types.BlendDataImages.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SurfaceAppearance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/texture-specifications.md]
-tags: [blender, baking, normal-map, ao, cycles]
+tags: [blender, baking, normal-map, ao, cycles, brain/blender]
 ---
 # Guide - Baking AO and normal maps in Blender
 

@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/importer.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/blender.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/avatar/rigid-accessories/export.md, https://docs.blender.org/api/current/bpy.ops.export_scene.html, https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html]
-tags: [blender, gltf, glb, export, bpy]
+tags: [blender, gltf, glb, export, bpy, brain/blender]
 ---
 # Reference - Blender glTF and GLB export for Roblox
 

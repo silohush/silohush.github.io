@@ -3,7 +3,7 @@ title: Lessons
 type: ledger
 region: process
 status: living
-tags: [brain/temporal]
+tags: [brain/memory]
 ---
 # Lessons
 

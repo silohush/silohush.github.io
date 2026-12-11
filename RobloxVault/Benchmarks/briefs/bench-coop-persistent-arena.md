@@ -6,7 +6,7 @@ suite: core
 brief_type: gameplay
 title_label: Co-op arena with saved progression
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Co-op arena with saved progression
 

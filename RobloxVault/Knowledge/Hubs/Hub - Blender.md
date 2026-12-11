@@ -4,11 +4,11 @@ type: hub
 region: 3d
 status: generated
 verified: 2026-12-11
-tags: [hub, blender]
+tags: [hub, blender, brain/blender]
 ---
 # Hub - Blender
 
-Modelling, UVs, rigs, export, import, budgets, voxel and procedural meshes. **25 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Modelling, UVs, rigs, export, import, budgets, voxel and procedural meshes. **27 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `model-3d`.
@@ -33,15 +33,17 @@ Modelling, UVs, rigs, export, import, budgets, voxel and procedural meshes. **25
 ## Guides
 - [[Guide - Baking AO and normal maps in Blender]] `docs-read` - transferring detail from a high-poly model to a low-poly game mesh, or baking shading into a colour map or vertex colours.
 - [[Guide - Blender shading, normals and faceted looks]] `docs-read` - a model must look faceted (shard, chunky, voxel styles), or smooth with crisp edges, and when estimating what that costs in vertices.
+- [[Guide - Fast weight painting for Roblox rigs]] `docs-read` - a bound mesh deforms badly, or weights need cleaning to meet Roblox's four-influence rule before export.
 - [[Guide - Low-poly prop modelling workflow in Blender]] `docs-read` - building a game prop (crate, lamp, sign, chest, barrel) by hand or planning the same steps for a script.
 - [[Guide - Modular environment kits for Roblox]] `docs-read` - building walls, floors, roofs, trims and props in Blender that must snap together cleanly in Studio.
+- [[Guide - Rigging in Blender for Roblox skinned meshes]] `docs-read` - a creature, character or prop needs an armature in Blender that imports into Studio as a skinned MeshPart with `Bone` instances.
 - [[Guide - UV unwrapping and palette textures for Roblox]] `docs-read` - a mesh needs a texture, or a flat-colour style should use one tiny shared texture instead of many materials.
 - [[Guide - Vertex colours from Blender to Roblox]] `docs-read` - colouring a low-poly mesh without a texture, or adding baked shading to one.
 
 ## Recipes
-- [[Recipe - Chunky block-beast in Blender]] `docs-read` - modelling a toy-like creature from bevelled boxes and wedges with bolted armour, as in [[Style - Chunky faceted creatures]].
-- [[Recipe - Faceted shard creature in Blender]] `docs-read` - building a pet, mount or boss in the layered crystal-plate look described in [[Style - Faceted shard creatures]].
-- [[Recipe - Flat-shaded bone creature in Blender]] `docs-read` - modelling a skeleton warrior, bone dragon or ribcage beast in the flat-shaded two-tone look (the bone dragon variant in [[Style - Chunky faceted cr
+- [[Recipe - Chunky block-beast in Blender]] `docs-read` - modelling a toy-like creature from bevelled boxes and wedges with bolted armour, as in Style - Chunky faceted creatures.
+- [[Recipe - Faceted shard creature in Blender]] `docs-read` - building a pet, mount or boss in the layered crystal-plate look described in Style - Faceted shard creatures.
+- [[Recipe - Flat-shaded bone creature in Blender]] `docs-read` - modelling a skeleton warrior, bone dragon or ribcage beast in the flat-shaded two-tone look (the bone dragon variant in Style - Chunky faceted crea
 - [[Recipe - Low-poly tree, rock and foliage kit]] `docs-read` - a map needs natural dressing (trees, rocks, bushes, grass tufts) that is cheap to render and does not look copy-pasted.
 - [[Recipe - Stylised low-poly weapon for Roblox Tools]] `docs-read` - modelling a sword, axe, staff or blaster in Blender that a Roblox character will hold through a `Tool`.
 

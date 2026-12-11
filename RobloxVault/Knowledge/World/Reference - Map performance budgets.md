@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/identify.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/design.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/microprofiler/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/scene-analysis.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Stats.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/solid-modeling.md]
-tags: [performance, budgets, mobile, drawcalls, profiling]
+tags: [performance, budgets, mobile, drawcalls, profiling, brain/world]
 ---
 # Reference - Map performance budgets
 
@@ -84,4 +84,4 @@ Remove the `IsStudio` guard to log on a device through the F9 console.
 ## Verify in Studio
 None of the budget numbers are measured. First project to use them: record draw calls, triangles, frame time and memory on one named phone in the densest view and write the real limits back here.
 
-Related: [[Reference - StreamingEnabled for map builders]], [[Reference - Part properties for building]], [[Particle performance rules]], [[Roblox mesh, rig and texture limits - reference]], [[Checklist - Map QA]]
+Related: [[Reference - StreamingEnabled for map builders]], [[Reference - Part properties for building]], [[Particle performance rules]], [[Roblox mesh, rig and texture limits - reference]], Checklist - Map QA (planned)

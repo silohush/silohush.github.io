@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/MeshPart.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TriangleMeshPart.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PartOperation.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/CollisionFidelity.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/meshes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/solid-modeling.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [meshpart, collision, renderfidelity, union, parts]
+tags: [meshpart, collision, renderfidelity, union, parts, brain/blender]
 ---
 # Reference - MeshPart properties and Part vs MeshPart vs Union
 
@@ -78,4 +78,4 @@ end
 ## Verify in Studio
 Unrun. Toggle Collision fidelity in the viewport Visualization Options and compare Box, Hull and Default on one arch-shaped mesh; check the Luau above with a real asset ID.
 
-Related: [[Reference - Studio 3D Importer settings]], [[Guide - Mesh LOD and render performance in Roblox]], [[Reference - SurfaceAppearance PBR maps and texture limits]]
+Related: [[Reference - Studio 3D Importer settings]], Guide - Mesh LOD and render performance in Roblox (planned), [[Reference - SurfaceAppearance PBR maps and texture limits]]

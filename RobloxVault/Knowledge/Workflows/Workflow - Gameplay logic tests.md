@@ -4,7 +4,7 @@ type: workflow
 region: gameplay
 status: implemented, logic tested off-engine
 verified: 2026-12-11
-tags: [workflow, gameplay, brain/frontal]
+tags: [workflow, gameplay, brain/gameplay]
 ---
 # Workflow - Gameplay logic tests
 

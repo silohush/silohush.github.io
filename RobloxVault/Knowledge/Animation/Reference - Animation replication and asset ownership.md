@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Animator.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Animation.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationController.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/assets/privacy.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/editor.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/using.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/physics/network-ownership.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [replication, animator, ownership, permissions, npc]
+tags: [replication, animator, ownership, permissions, npc, brain/animation]
 ---
 # Reference - Animation replication and asset ownership
 
@@ -67,4 +67,4 @@ track:Play()
 ## Verify in Studio
 Not run. Use a 2-player local server test: play from the client and confirm the second client sees it; create an Animator locally and confirm the second client does not; test an animation owned by another account to see the exact error text.
 
-Related: [[AnimationTrack and Animator - reference]], [[Reference - Animation events and track signals]], [[Reference - Animation performance and memory]], [[Animation Editor and publishing - reference]]
+Related: [[AnimationTrack and Animator - reference]], [[Reference - Animation events and track signals]], Reference - Animation performance and memory (planned), [[Animation Editor and publishing - reference]]

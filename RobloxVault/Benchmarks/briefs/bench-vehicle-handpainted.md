@@ -6,7 +6,7 @@ suite: core
 brief_type: 3d
 title_label: Original hand-painted vehicle
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Original hand-painted vehicle
 

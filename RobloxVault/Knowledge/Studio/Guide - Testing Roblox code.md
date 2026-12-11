@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/testez/master/README.md, https://raw.githubusercontent.com/Roblox/testez/master/docs/getting-started/writing-tests.md, https://raw.githubusercontent.com/Roblox/testez/master/docs/api-reference.md, https://raw.githubusercontent.com/jsdotlua/jest-lua/main/README.md, https://raw.githubusercontent.com/jsdotlua/jest-lua/main/docs/docs/GettingStarted.md, https://raw.githubusercontent.com/rojo-rbx/run-in-roblox/master/README.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/testing-modes.md, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [testing, testez, jest, lune, ci]
+tags: [testing, testez, jest, lune, ci, brain/studio]
 ---
 # Guide - Testing Roblox code
 

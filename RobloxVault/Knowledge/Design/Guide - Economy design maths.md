@@ -5,7 +5,7 @@ region: design
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/game-design/balance-virtual-economies.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnalyticsService.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [design, economy, balance, formulas, simulation]
+tags: [design, economy, balance, formulas, simulation, brain/design]
 ---
 # Guide - Economy design maths
 
@@ -105,4 +105,4 @@ Run it again with `multiplier = 2` (a 2x pass) and with `multiplier = 0.5` (a ca
 ## Verify in Studio
 Nothing here was run in Studio. The table was computed from the formulas; the simulation code has not been executed in a Roblox environment.
 
-Related: [[Guide - Progression and pacing]], [[Guide - Monetisation design within Roblox rules]], [[Guide - Difficulty and balance]], [[Pattern - Themed shop template]]
+Related: [[Guide - Progression and pacing]], Guide - Monetisation design within Roblox rules (planned), Guide - Difficulty and balance (planned), [[Pattern - Themed shop template]]

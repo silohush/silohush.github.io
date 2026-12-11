@@ -4,7 +4,7 @@ evidence: docs-read
 title: Technique - Pulsing glow
 type: recipe
 domain: vfx
-tags: [pulse, tween, glow, highlight, draft, brain/occipital]
+tags: [pulse, tween, glow, highlight, draft, brain/vfx]
 difficulty: beginner
 roblox_verified: 2026-12
 tested_in_studio: false

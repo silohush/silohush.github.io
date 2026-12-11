@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/plugins.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Plugin.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PluginToolbar.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/DockWidgetPluginGui.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/DockWidgetPluginGuiInfo.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [plugin, studio, tooling, automation]
+tags: [plugin, studio, tooling, automation, brain/studio]
 ---
 # Reference - Studio plugins from code
 

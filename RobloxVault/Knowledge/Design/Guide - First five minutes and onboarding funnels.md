@@ -5,7 +5,7 @@ region: design
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/game-design/onboarding.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/game-design/onboarding-techniques.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/analytics/funnel-events.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnalyticsService.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [onboarding, ftue, funnel, analytics, retention]
+tags: [onboarding, ftue, funnel, analytics, retention, brain/design]
 ---
 # Guide - First five minutes and onboarding funnels
 
@@ -105,4 +105,4 @@ Call `Onboarding.reach(player, "FirstPurchase")` from the server code that perfo
 ## Verify in Studio
 Nothing here has been run. In the live game, confirm steps appear in the Creator Dashboard funnel view (data can take time to show) and that a rejoining player does not create a second step 1.
 
-Related: [[bench-first-five-minutes]], [[Guide - Metrics that matter on Roblox]], [[Guide - Core loop design and one-page concept]], [[Recipe - Lobby and spawn design]]
+Related: [[bench-first-five-minutes]], Guide - Metrics that matter on Roblox (planned), [[Guide - Core loop design and one-page concept]], [[Recipe - Lobby and spawn design]]

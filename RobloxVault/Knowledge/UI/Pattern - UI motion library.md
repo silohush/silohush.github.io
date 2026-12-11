@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/animation.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/size-modifiers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/accessibility.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiService.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [motion, tween, uiscale, juice, reduced-motion]
+tags: [motion, tween, uiscale, juice, reduced-motion, brain/ui]
 ---
 # Pattern - UI motion library
 
@@ -194,4 +194,4 @@ return Motion
 ## Verify in Studio
 Not run. Check the feel of each timing on a 60 Hz phone, that `TweenInfo.new(0)` completes on the next frame, and that Reduce Motion in the Roblox menu flips `ReducedMotionEnabled` live.
 
-Related: [[TweenService and easing - reference]], [[Pattern - UI controller architecture]], [[Guide - UI accessibility and localisation]], [[Reference - Buttons and GuiButton input]]
+Related: [[TweenService and easing - reference]], [[Pattern - UI controller architecture]], Guide - UI accessibility and localisation (planned), [[Reference - Buttons and GuiButton input]]

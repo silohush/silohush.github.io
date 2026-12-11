@@ -4,7 +4,7 @@ type: hub
 region: studio
 status: generated
 verified: 2026-12-11
-tags: [hub, studio]
+tags: [hub, studio, brain/studio]
 ---
 # Hub - Studio
 

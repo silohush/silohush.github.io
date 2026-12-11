@@ -4,7 +4,7 @@ type: hub
 region: world
 status: generated
 verified: 2026-12-11
-tags: [hub, world]
+tags: [hub, world, brain/world]
 ---
 # Hub - World Building
 

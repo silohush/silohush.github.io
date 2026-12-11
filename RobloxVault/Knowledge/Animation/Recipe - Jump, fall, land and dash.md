@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/HumanoidStateType.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/LinearVelocity.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [jump, fall, land, dash, airborne]
+tags: [jump, fall, land, dash, airborne, brain/animation]
 ---
 # Recipe - Jump, fall, land and dash
 
@@ -115,4 +115,4 @@ end
 ## Verify in Studio
 Not run. Print state changes during a jump to confirm the order; time the air phase; test stairs and slopes for flicker; confirm the fall speed read in `PreSimulation` is the value just before impact.
 
-Related: [[Recipe - Biped walk and run cycles]], [[Pattern - Animation controller module]], [[Reference - Animation priority, weight and blending]], [[Guide - Twelve animation principles in Roblox numbers]]
+Related: [[Recipe - Biped walk and run cycles]], Pattern - Animation controller module (planned), [[Reference - Animation priority, weight and blending]], [[Guide - Twelve animation principles in Roblox numbers]]

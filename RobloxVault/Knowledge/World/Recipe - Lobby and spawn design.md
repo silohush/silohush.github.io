@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SpawnLocation.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ForceField.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Players.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Team.yaml]
-tags: [lobby, spawn, spawnlocation, forcefield, first-view]
+tags: [lobby, spawn, spawnlocation, forcefield, first-view, brain/world]
 ---
 # Recipe - Lobby and spawn design
 
@@ -80,4 +80,4 @@ return Spawns
 ## Verify in Studio
 Not run. Check what the camera shows in the first second on a phone aspect ratio, that every pad is clear, and that spawn selection behaves as expected with lobby spawns disabled.
 
-Related: [[Recipe - Arena and PvP map layout]], [[Guide - Map loading and swapping at runtime]], [[Guide - Guiding the player without UI]], [[Recipe - Simulator map structure]]
+Related: [[Recipe - Arena and PvP map layout]], Guide - Map loading and swapping at runtime (planned), Guide - Guiding the player without UI (planned), [[Recipe - Simulator map structure]]

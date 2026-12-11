@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/developer-products.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/passes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/MarketplaceService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ProductPurchaseDecision.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [shop, purchase, marketplace, robux, cards]
+tags: [shop, purchase, marketplace, robux, cards, brain/ui]
 ---
 # Recipe - Shop screen and purchase flow
 

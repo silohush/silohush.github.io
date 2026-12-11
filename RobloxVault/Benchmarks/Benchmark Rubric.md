@@ -4,7 +4,7 @@ type: rubric
 region: benchmarks
 status: implemented
 verified: 2026-12-11
-tags: [benchmark, rubric, brain/frontal]
+tags: [benchmark, rubric, brain/process]
 ---
 # Benchmark Rubric
 

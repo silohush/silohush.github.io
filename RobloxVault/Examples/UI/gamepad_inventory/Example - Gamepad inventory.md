@@ -4,7 +4,7 @@ type: example
 region: ui
 status: checked on wireframes
 verified: 2026-12-11
-tags: [brain/occipital]
+tags: [brain/ui]
 ---
 # Example - Gamepad inventory
 

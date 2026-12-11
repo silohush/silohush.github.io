@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/tutorials/curriculums/environmental-art/greybox-your-environment.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SpawnLocation.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/design.md]
-tags: [arena, pvp, lanes, cover, symmetry]
+tags: [arena, pvp, lanes, cover, symmetry, brain/world]
 ---
 # Recipe - Arena and PvP map layout
 

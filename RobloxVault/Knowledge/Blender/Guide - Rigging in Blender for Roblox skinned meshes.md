@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/rigging.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/rig-a-simple-mesh.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/avatar/character-bodies/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/importer.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)", https://docs.blender.org/api/current/bpy.types.ArmatureEditBones.html, https://docs.blender.org/api/current/bpy.types.EditBone.html, https://docs.blender.org/api/current/bpy.types.ArmatureModifier.html, https://docs.blender.org/api/current/bpy.ops.object.html]
-tags: [blender, rigging, armature, skinning, bones]
+tags: [blender, rigging, armature, skinning, bones, brain/blender]
 ---
 # Guide - Rigging in Blender for Roblox skinned meshes
 
@@ -78,4 +78,4 @@ Rigid pieces can be joined into one mesh after binding; the vertex groups keep e
 ## Verify in Studio
 Unrun. After import, expand the MeshPart and count the `Bone` instances, rotate one with the Animation Editor, and confirm the root sits at the model pivot.
 
-Related: [[Guide - Fast weight painting for Roblox rigs]], [[Guide - Blender animation export to Roblox]], [[Pipeline - Blender to Roblox animation]]
+Related: [[Guide - Fast weight painting for Roblox rigs]], Guide - Blender animation export to Roblox (planned), [[Pipeline - Blender to Roblox animation]]

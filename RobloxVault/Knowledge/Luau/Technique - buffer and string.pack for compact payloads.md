@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/buffer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/string.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UnreliableRemoteEvent.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/events/remote.md]
-tags: [luau, buffer, networking, serialization]
+tags: [luau, buffer, networking, serialization, brain/luau]
 ---
 # Technique - buffer and string.pack for compact payloads
 
@@ -119,4 +119,4 @@ local kind, flags, damageTimes10, x, y, z = string.unpack(FORMAT, packed)
 ## Verify in Studio
 `encode`/`decode`, the wrap-on-overflow behaviour, the bounds errors, `writebits` and the `string.pack` sizes were executed in the standalone Luau CLI (with `Vector3` stubbed). Not run in Studio. On first use, fire one packet across a real remote and confirm `typeof(payload) == "buffer"` on the server.
 
-Related: [[Secure remotes checklist]], [[Reference - Luau strings patterns and formatting]], [[Guide - Client server boundary basics]]
+Related: [[Secure remotes checklist]], [[Reference - Luau strings patterns and formatting]], Guide - Client server boundary basics (planned)

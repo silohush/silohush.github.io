@@ -2,7 +2,7 @@
 title: "2026-12-11-vault-bootstrap verification"
 type: project
 region: projects
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Verification report
 

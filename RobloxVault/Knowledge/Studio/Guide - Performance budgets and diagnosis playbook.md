@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/identify.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/design.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/test-on-hardware.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/monitor.md]
-tags: [performance, budgets, mobile, diagnosis]
+tags: [performance, budgets, mobile, diagnosis, brain/studio]
 ---
 # Guide - Performance budgets and diagnosis playbook
 

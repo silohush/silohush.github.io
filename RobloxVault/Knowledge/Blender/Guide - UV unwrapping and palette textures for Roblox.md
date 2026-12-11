@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bpy.ops.uv.html, https://docs.blender.org/api/current/bpy.types.MeshUVLoopLayer.html, https://docs.blender.org/api/current/bpy.types.UVLoopLayers.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/texture-specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/textures-decals.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md]
-tags: [blender, uv, texture, palette, atlas]
+tags: [blender, uv, texture, palette, atlas, brain/blender]
 ---
 # Guide - UV unwrapping and palette textures for Roblox
 

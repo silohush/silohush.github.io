@@ -5,7 +5,7 @@ region: audio
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, combat, recipe, layering, timing]
+tags: [audio, combat, recipe, layering, timing, brain/audio]
 ---
 # Recipe - Combat sound layering
 
@@ -14,7 +14,7 @@ tags: [audio, combat, recipe, layering, timing]
 ## Key facts
 - API used (checked): `AnimationTrack:GetMarkerReachedSignal(name)` for the swing and hit moments; the rest is [[Pattern - Sound manager module]].
 - Timing and level numbers below are design starting values from general practice, not measured in Roblox.
-- t = 0 is the hit marker, the frame the weapon touches. Sound is triggered on that frame, never later; see [[Guide - Pairing sound with haptics and VFX]].
+- t = 0 is the hit marker, the frame the weapon touches. Sound is triggered on that frame, never later; see Guide - Pairing sound with haptics and VFX (planned).
 - Each layer has one job and its own variants, so a re-roll of one layer makes a new combination: 4 whooshes x 5 bodies x 3 sweeteners = 60 distinct hits from 12 files.
 
 ## Values

@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/appearance-modifiers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UIStroke.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UIGradient.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UICorner.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [uistroke, uigradient, uicorner, outline, styling]
+tags: [uistroke, uigradient, uicorner, outline, styling, brain/ui]
 ---
 # Reference - UIStroke UIGradient UICorner details
 
@@ -118,4 +118,4 @@ end
 ## Verify in Studio
 Not run. Confirm the text-tint behaviour of gradients, that per-corner radii are live in the current release, and the look of `ScaledSize` strokes.
 
-Related: [[UI styling classes - reference]], [[Recipe - Gradient role tags]], [[Reference - CanvasGroup and clipping limits]], [[Reference - Five UI style kits]]
+Related: [[UI styling classes - reference]], [[Recipe - Gradient role tags]], [[Reference - CanvasGroup and clipping limits]], Reference - Five UI style kits (planned)

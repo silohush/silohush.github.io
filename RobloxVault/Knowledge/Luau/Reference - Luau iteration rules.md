@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://luau.org/syntax/, https://luau.org/performance/, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/globals/LuaGlobals.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/luau/control-structures.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [luau, iteration, loops, tables]
+tags: [luau, iteration, loops, tables, brain/luau]
 ---
 # Reference - Luau iteration rules
 

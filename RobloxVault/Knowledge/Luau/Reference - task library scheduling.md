@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/task.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/globals/RobloxGlobals.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/events/deferred.md]
-tags: [luau, task, scheduler, threads]
+tags: [luau, task, scheduler, threads, brain/luau]
 ---
 # Reference - task library scheduling
 
@@ -105,4 +105,4 @@ markDirty() -- coalesced into one recompute
 ## Verify in Studio
 Not run in Studio. Check on first use: `task.wait()` return values near your frame time, and that cancelling the AFK timer on `PlayerRemoving` leaves no error in Output.
 
-Related: [[Reference - Luau coroutines]], [[Guide - Parallel Luau with Actors]], [[Pattern - Events connections and a cleaner module]]
+Related: [[Reference - Luau coroutines]], Guide - Parallel Luau with Actors (planned), [[Pattern - Events connections and a cleaner module]]

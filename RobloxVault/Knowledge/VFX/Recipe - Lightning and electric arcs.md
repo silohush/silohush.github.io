@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Attachment.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Random.yaml]
-tags: [vfx, lightning, beam, electric, procedural]
+tags: [vfx, lightning, beam, electric, procedural, brain/vfx]
 ---
 # Recipe - Lightning and electric arcs
 
@@ -159,4 +159,4 @@ Add impact sparks at the end point with [[Recipe - Impact stack]] and a screen f
 ## Verify in Studio
 Not run. Check that ends stay pinned, that the shape changes about 6 times in 0.25 s without looking like a sine wave, bloom strength at Brightness 3, and beam count in the Explorer returns to zero after a strike.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Beam and Trail - property reference]], [[Recipe - Laser beam]], [[Technique - Camera shake and hit-stop]], [[Guide - Glow done right]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Beam and Trail - property reference]], [[Recipe - Laser beam]], [[Technique - Camera shake and hit-stop]], Guide - Glow done right (planned)

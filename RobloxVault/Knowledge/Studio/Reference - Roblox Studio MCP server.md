@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/mcp.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/mcp-open-cloud.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/assistant/mcp.md, https://raw.githubusercontent.com/Roblox/studio-rust-mcp-server/main/README.md]
-tags: [mcp, studio, agent, tooling]
+tags: [mcp, studio, agent, tooling, brain/studio]
 ---
 # Reference - Roblox Studio MCP server
 

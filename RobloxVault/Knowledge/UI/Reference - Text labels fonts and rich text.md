@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TextLabel.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Font.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/Font.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TextService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GetTextBoundsParams.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UITextSizeConstraint.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/rich-text.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/text-filtering.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/animation.md]
-tags: [text, textlabel, fontface, richtext, filtering]
+tags: [text, textlabel, fontface, richtext, filtering, brain/ui]
 ---
 # Reference - Text labels fonts and rich text
 
@@ -61,16 +61,16 @@ end
 
 ## Corrections for Tools/ui_build.py
 - `o.Font = Enum.Font.FredokaOne` uses the legacy enum and hardcodes one font. Emit `o.FontFace = Font.fromName(<style font>)` from the spec or style.
-- `TextScaled = true` is emitted with no `UITextSizeConstraint`; add min and max from the type scale in [[Guide - Typography and number formatting]].
+- `TextScaled = true` is emitted with no `UITextSizeConstraint`; add min and max from the type scale in Guide - Typography and number formatting (planned).
 - Text outline is emitted as `TextStrokeTransparency = 0`; the docs warn against UIGradient on objects with a text stroke, and it is a thin fixed outline. Emit a child `UIStroke` instead, see [[Reference - UIStroke UIGradient UICorner details]].
 
 ## Pitfalls
 - Filtering per keystroke yields and is wrong; filter after submit, server side, and re-filter stored text when it is shown again.
 - `GetTextSize` cannot measure fonts outside `Enum.Font`.
 - Rich text user input: escape `<` and `&` or players inject tags.
-- Updating `Text` every frame re-shapes glyphs; see [[Reference - UI performance]].
+- Updating `Text` every frame re-shapes glyphs; see Reference - UI performance (planned).
 
 ## Verify in Studio
 Not run. Check that `utf8.graphemes(label.ContentText)` counts match what `MaxVisibleGraphemes` expects for emoji and rich text.
 
-Related: [[Guide - Typography and number formatting]], [[Guide - UI accessibility and localisation]], [[Secure remotes checklist]]
+Related: Guide - Typography and number formatting (planned), Guide - UI accessibility and localisation (planned), [[Secure remotes checklist]]

@@ -5,7 +5,7 @@ region: animation
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Bone.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [quadruped, gait, creature, snake, footfall]
+tags: [quadruped, gait, creature, snake, footfall, brain/animation]
 ---
 # Recipe - Quadruped gaits and slither
 

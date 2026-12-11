@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/CanvasGroup.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiObject.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UICorner.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/frames.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [canvasgroup, clipping, uicorner, fade, masks]
+tags: [canvasgroup, clipping, uicorner, fade, masks, brain/ui]
 ---
 # Reference - CanvasGroup and clipping limits
 
@@ -101,4 +101,4 @@ end
 ## Verify in Studio
 Not run. Check rounded clipping, the quality-level-1 behaviour on a phone, and whether a child's outer stroke is cut at the group edge.
 
-Related: [[Pattern - UI motion library]], [[Reference - UIStroke UIGradient UICorner details]], [[Reference - UI performance]], [[UI styling classes - reference]]
+Related: [[Pattern - UI motion library]], [[Reference - UIStroke UIGradient UICorner details]], Reference - UI performance (planned), [[UI styling classes - reference]]

@@ -4,7 +4,7 @@ type: workflow
 region: audio
 status: implemented, checks run, not listened, not imported
 verified: 2026-12-11
-tags: [workflow, audio, brain/temporal]
+tags: [workflow, audio, brain/audio]
 ---
 # Workflow - Audio synthesis
 

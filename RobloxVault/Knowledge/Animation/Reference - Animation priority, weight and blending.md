@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AnimationPriority.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Animator.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationClip.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [priority, blending, weight, fade, animationtrack]
+tags: [priority, blending, weight, fade, animationtrack, brain/animation]
 ---
 # Reference - Animation priority, weight and blending
 
@@ -75,4 +75,4 @@ Start both loops once with `walk:Play(0, MIN)` and `run:Play(0, MIN)` and never 
 ## Verify in Studio
 Not run. Check: idle shows through when Movement weights are near 0; weight exactly 0 versus 0.001; the 256 track warning; whether the phase stays locked after many speed changes (if not, resync `run.TimePosition`).
 
-Related: [[AnimationTrack and Animator - reference]], [[Pattern - Animation controller module]], [[Recipe - Tool and weapon holds]], [[Reference - Animation graphs and track parameters]]
+Related: [[AnimationTrack and Animator - reference]], Pattern - Animation controller module (planned), [[Recipe - Tool and weapon holds]], Reference - Animation graphs and track parameters (planned)

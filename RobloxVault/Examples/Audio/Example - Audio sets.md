@@ -4,7 +4,7 @@ type: example
 region: audio
 status: checked off-engine
 verified: 2026-12-11
-tags: [brain/temporal]
+tags: [brain/audio]
 ---
 # Example - Audio sets
 

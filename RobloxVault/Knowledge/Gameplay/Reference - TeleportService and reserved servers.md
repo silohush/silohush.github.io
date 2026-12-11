@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TeleportService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TeleportOptions.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TeleportAsyncResult.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/teleport.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/teleport-private-servers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml]
-tags: [teleport, reserved-server, places, security]
+tags: [teleport, reserved-server, places, security, brain/gameplay]
 ---
 # Reference - TeleportService and reserved servers
 
@@ -122,4 +122,4 @@ end)
 ## Verify in Studio
 Not run. In a published two-place test: confirm the reserved server is created on first use of an id, a second teleport with the same id joins it, and `GetJoinData().TeleportData` arrives.
 
-Related: [[Pattern - Soft shutdown and server updates]], [[Reference - MemoryStoreService structures and limits]], [[Pattern - Round state machine with replicated timer]]
+Related: Pattern - Soft shutdown and server updates (planned), [[Reference - MemoryStoreService structures and limits]], [[Pattern - Round state machine with replicated timer]]

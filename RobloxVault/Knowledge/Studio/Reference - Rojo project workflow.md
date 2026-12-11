@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://rojo.space/docs/v7/sync-details/, https://rojo.space/docs/v7/project-format/, https://raw.githubusercontent.com/rojo-rbx/rojo/master/README.md, https://raw.githubusercontent.com/rojo-rbx/rojo/master/CHANGELOG.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/rojo/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/rojo/partially-managed.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/rojo/syncback.md]
-tags: [rojo, tooling, sync, files]
+tags: [rojo, tooling, sync, files, brain/studio]
 ---
 # Reference - Rojo project workflow
 

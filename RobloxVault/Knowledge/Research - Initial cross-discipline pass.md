@@ -4,7 +4,7 @@ type: research
 region: process
 status: draft
 verified: 2026-12-11
-tags: [research, priorities, brain/temporal]
+tags: [research, priorities, brain/memory]
 ---
 # Research - Initial cross-discipline pass
 

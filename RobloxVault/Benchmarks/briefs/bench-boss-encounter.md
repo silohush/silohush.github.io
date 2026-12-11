@@ -6,7 +6,7 @@ suite: core
 brief_type: combined
 title_label: Boss encounter
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Boss encounter
 

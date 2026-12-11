@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Sound.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SoundGroup.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ContentProvider.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, pattern, pooling, sfx, module]
+tags: [audio, pattern, pooling, sfx, module, brain/audio]
 ---
 # Pattern - Sound manager module
 
@@ -244,4 +244,4 @@ Usage from a LocalScript: `SoundManager.preload()` once inside `task.spawn`, the
 ## Verify in Studio
 Not run in Studio. Static checks only: the code compiles with `luau-compile` and passes `Tools/api.py check`. First run: confirm stealing under rapid fire, that `playOn` follows a moving part, and that the voice count stays under the cap in the Developer Console memory and sound stats.
 
-Related: [[Technique - Sound variation without more assets]], [[Checklist - Audio performance and accessibility]], [[Reference - Sound instance]], [[Sound design checklist]]
+Related: [[Technique - Sound variation without more assets]], Checklist - Audio performance and accessibility (planned), [[Reference - Sound instance]], [[Sound design checklist]]

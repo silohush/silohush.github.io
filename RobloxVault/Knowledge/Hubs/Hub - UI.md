@@ -4,11 +4,11 @@ type: hub
 region: ui
 status: generated
 verified: 2026-12-11
-tags: [hub, ui]
+tags: [hub, ui, brain/ui]
 ---
 # Hub - UI
 
-Layout, input, motion, screens, styles, accessibility. **28 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Layout, input, motion, screens, styles, accessibility. **30 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `ui-build`.
@@ -22,6 +22,7 @@ Layout, input, motion, screens, styles, accessibility. **28 notes.** Written by 
 ## References
 - [[Reference - BillboardGui and SurfaceGui]] `docs-read` - UI must live in the 3D world: nameplates, damage numbers, markers, signs, in-world screens.
 - [[Reference - Buttons and GuiButton input]] `docs-read` - wiring any TextButton or ImageButton, or deciding which element eats a click.
+- [[Reference - CanvasGroup and clipping limits]] `docs-read` - fading a whole panel, cutting children to a rounded shape, or working out why something is not clipped.
 - [[Reference - Gamepad and keyboard UI navigation]] `docs-read` - a menu must work with a controller or keyboard only (console, handhelds, TV remotes).
 - [[Reference - ImageLabel scale types and sprites]] `docs-read` - showing icons, panel art, sprite sheets or pixel art in ImageLabel or ImageButton.
 - [[Reference - Input detection and action binding for UI]] `docs-read` - UI must change with the device (hints, layout, touch buttons) or a key must open, close or drive a menu.
@@ -29,6 +30,7 @@ Layout, input, motion, screens, styles, accessibility. **28 notes.** Written by 
 - [[Reference - Text labels fonts and rich text]] `docs-read` - setting up any TextLabel, TextButton or TextBox, measuring text, or showing text a player typed.
 - [[Reference - UDim2 scale offset and responsive layout]] `docs-read` - deciding Position, Size and AnchorPoint for any element, or making one layout work from a 390 px tall phone to a TV.
 - [[Reference - UI layout objects and constraints]] `docs-read` - arranging siblings in rows, grids, tables or pages, or clamping size and shape.
+- [[Reference - UIStroke UIGradient UICorner details]] `docs-read` - styling panels, buttons and text with outlines, gradients and rounded corners. Extends UI styling classes - reference with exact defaults and limit
 - [[Reference - ViewportFrame and 3D item previews]] `docs-read` - showing a 3D model inside 2D UI: item icons, pet previews, character portraits, a spinning reward.
 - [[UI styling classes - reference]] `docs-read`
 

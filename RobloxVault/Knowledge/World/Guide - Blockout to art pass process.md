@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/tutorials/curriculums/environmental-art/greybox-your-environment.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/tutorials/curriculums/environmental-art/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/design.md]
-tags: [blockout, greybox, process, art-pass, playtest]
+tags: [blockout, greybox, process, art-pass, playtest, brain/world]
 ---
 # Guide - Blockout to art pass process
 
@@ -25,7 +25,7 @@ tags: [blockout, greybox, process, art-pass, playtest]
 | 3 Lighting pass | Lighting, Atmosphere, fog, key lights at goals, colour blocking with flat colours | Readability on a phone at lowest graphics, landmark visibility at 150 studs | Palette, time of day, fog distances |
 | 4 Art pass | Replace blocks with kit modules and props, keep collision equal or simpler than the blockout | Part count, draw calls, triangles against budget | Kit, materials |
 | 5 Set dressing | Hero props, clusters, ground scatter, VFX, audio | Lanes still clear, no new stuck spots, frame time | Density per zone |
-| 6 Polish and QA | Edges, seams, z-fighting, streaming, mobile | [[Checklist - Map QA]] passes | Ship |
+| 6 Polish and QA | Edges, seams, z-fighting, streaming, mobile | Checklist - Map QA (planned) passes | Ship |
 
 Playtest metrics to record in stages 1 and 2 (starting value targets):
 - First-time completion of the main route without help: 80% of testers.

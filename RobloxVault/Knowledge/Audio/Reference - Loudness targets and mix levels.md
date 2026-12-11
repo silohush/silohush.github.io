@@ -5,7 +5,7 @@ region: audio
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/sound/objects.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/sound/groups.md, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, mixing, loudness, reference, mobile]
+tags: [audio, mixing, loudness, reference, mobile, brain/audio]
 ---
 # Reference - Loudness targets and mix levels
 
@@ -55,7 +55,7 @@ Phone speakers and small earbuds:
 - Little output below roughly 200 to 300 Hz. A sub-only impact is silent there: every important sound needs content between 1 and 4 kHz (the smack on a hit, the click on a footstep).
 - Many phones play mono or near-mono. Check the mix summed to mono; do not rely on panning alone to say where something is.
 - Small speakers distort when pushed. Keep music 2 to 3 dB lower than feels right on headphones.
-- Players often play muted. Nothing essential may exist only as sound ([[Checklist - Audio performance and accessibility]]).
+- Players often play muted. Nothing essential may exist only as sound (Checklist - Audio performance and accessibility (planned)).
 
 ## Code
 ModuleScript helper, shared.

@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/using.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/editor.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/HumanoidDescription.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AnimationPriority.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/graph-editor.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [animate-script, locomotion, humanoiddescription, defaults]
+tags: [animate-script, locomotion, humanoiddescription, defaults, brain/animation]
 ---
 # Guide - Default Animate script and replacing default animations
 
@@ -95,4 +95,4 @@ Option C, replace the script: copy `Animate` from a running character into `Star
 ## Verify in Studio
 Not run. Print the children of a live character's `Animate` to confirm the names above and find the remaining states (sit, tool, emotes); confirm Option C by placing an empty LocalScript named `Animate`.
 
-Related: [[Animation Editor and publishing - reference]], [[Pattern - Animation controller module]], [[Reference - Animation priority, weight and blending]], [[Reference - Animation replication and asset ownership]]
+Related: [[Animation Editor and publishing - reference]], Pattern - Animation controller module (planned), [[Reference - Animation priority, weight and blending]], [[Reference - Animation replication and asset ownership]]

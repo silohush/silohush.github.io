@@ -4,7 +4,7 @@ type: project
 region: projects
 status: active
 date: 2026-12-11
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Brief
 

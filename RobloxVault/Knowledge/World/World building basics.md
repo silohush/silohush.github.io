@@ -4,7 +4,7 @@ type: guide
 region: world
 status: assumption
 verified: 2026-12-11
-tags: [maps, blockout, level-design, brain/parietal]
+tags: [maps, blockout, level-design, brain/world]
 ---
 # World building basics
 

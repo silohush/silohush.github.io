@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/CurveAnimation.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/EulerRotationCurve.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Vector3Curve.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/FloatCurve.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RotationCurve.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/MarkerCurve.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/FloatCurveKey.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RotationCurveKey.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/KeyInterpolationMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/curve-editor.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [curveanimation, floatcurve, curves, tangents]
+tags: [curveanimation, floatcurve, curves, tangents, brain/animation]
 ---
 # Reference - CurveAnimation and curve instances
 
@@ -65,4 +65,4 @@ print("temporary id", id, "keys", x.Length)
 ## Verify in Studio
 Not run. Confirm: Euler key values are radians; a clip whose top folder is `UpperTorso` plays on an R15 rig; unset tangents on Cubic keys give a smooth ease.
 
-Related: [[Reference - KeyframeSequence, Keyframe and Pose API]], [[Reference - AnimationClipProvider and runtime clips]], [[Reference - Facial animation and FaceControls]], [[Animation Editor and publishing - reference]]
+Related: [[Reference - KeyframeSequence, Keyframe and Pose API]], [[Reference - AnimationClipProvider and runtime clips]], Reference - Facial animation and FaceControls (planned), [[Animation Editor and publishing - reference]]

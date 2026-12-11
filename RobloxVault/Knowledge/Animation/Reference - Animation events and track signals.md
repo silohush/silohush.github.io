@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/KeyframeMarker.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Keyframe.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/events.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [markers, events, hit-frame, combat, animationtrack]
+tags: [markers, events, hit-frame, combat, animationtrack, brain/animation]
 ---
 # Reference - Animation events and track signals
 

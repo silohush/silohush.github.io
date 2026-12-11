@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/on-screen-containers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PlayerGui.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/LayerCollector.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [architecture, controller, state, menu-stack, remotes]
+tags: [architecture, controller, state, menu-stack, remotes, brain/ui]
 ---
 # Pattern - UI controller architecture
 
@@ -203,4 +203,4 @@ end)
 ## Verify in Studio
 Not run. Check load order: the bootstrap can run before StarterGui has finished cloning, hence `WaitForChild` in `Init`.
 
-Related: [[Pattern - UI motion library]], [[Secure remotes checklist]], [[Reference - Core GUI control and PlayerGui replication]], [[Recipe - Shop screen and purchase flow]]
+Related: [[Pattern - UI motion library]], [[Secure remotes checklist]], Reference - Core GUI control and PlayerGui replication (planned), [[Recipe - Shop screen and purchase flow]]

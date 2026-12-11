@@ -5,7 +5,7 @@ region: animation
 status: recall
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/export-requirements.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/blender.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/importer.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/editor.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/characters/adaptive-animation.md]
-tags: [blender, fbx, import, pipeline]
+tags: [blender, fbx, import, pipeline, brain/animation]
 ---
 # Guide - Importing animation from Blender and FBX
 
@@ -18,7 +18,7 @@ Checked in the docs:
 - Blender FBX export: Transform > Apply Scalings = **FBX Unit Scale**; Armature > **Add Leaf Bones** off; **Bake Animation** on only when the file carries keyframes.
 - Blender scene: Unit System **None** keeps 1 Blender unit = 1 stud.
 - The Animation Editor timeline runs at 30 frames per second; saving stores a `KeyframeSequence` in ServerStorage with a reference in the rig's `AnimSaves`; exporting publishes the asset and gives the id.
-- Face animation cannot be imported from a file (see [[Reference - Facial animation and FaceControls]]).
+- Face animation cannot be imported from a file (see Reference - Facial animation and FaceControls (planned)).
 - A custom humanoid skeleton can play R15 clips after an Adaptive Animation remap.
 
 From memory, not found on the pages read (recall, unchecked):
@@ -44,7 +44,7 @@ Frame to time: `seconds = frame / 30`. A 24-frame walk loop is 0.8 s.
 - Control bones (IK targets, poles) exported without baking: limbs stay in rest pose.
 - Root bone keyed with world translation: clips do not move the character in Roblox by themselves (recall, unchecked); keep locomotion in place and let the Humanoid move.
 - A baked clip has no eases to edit. Keep the Blender file as the editable source and re-import instead of fixing keys in Studio.
-- Dense baked keys cost memory; see [[Reference - Animation performance and memory]].
+- Dense baked keys cost memory; see Reference - Animation performance and memory (planned).
 - The R15 block rig in Blender must use the Roblox part names (LeftUpperArm and so on, see [[Reference - R15 rig map and joint axes]]).
 
 ## Verify in Studio

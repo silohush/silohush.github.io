@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Attachment.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Trail.yaml]
-tags: [vfx, pet, halo, orbit, budget]
+tags: [vfx, pet, halo, orbit, budget, brain/vfx]
 ---
 # Recipe - Pet halo
 
@@ -142,4 +142,4 @@ return PetHalo
 ## Verify in Studio
 Not run. Check the dots visibly circle (not just spin in place: the dots must sit near the texture rim), the cross-fade has no visible pop, particle count with 30 pets, and frame time at Editor Quality Level 1.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Rarity tiers and egg hatch reveal]], [[Technique - Character aura]], [[Particle performance rules]], [[Checklist - VFX readability and budget review]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Rarity tiers and egg hatch reveal]], [[Technique - Character aura]], [[Particle performance rules]], Checklist - VFX readability and budget review (planned)

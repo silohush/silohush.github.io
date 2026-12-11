@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/position-and-size.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/input/mobile.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/includes/ui/default-ui.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/includes/ui/screen-insets.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/adaptive-design.md]
-tags: [mobile, touch, thumb-zone, safe-area, hud]
+tags: [mobile, touch, thumb-zone, safe-area, hud, brain/ui]
 ---
 # Guide - Mobile-first UI rules
 
@@ -92,4 +92,4 @@ end
 ## Verify in Studio
 Not run. Measure the jump button and thumbstick frame in the Device Simulator on a phone and a tablet and replace the recall values above.
 
-Related: [[Reference - ScreenGui properties and safe-area insets]], [[Recipe - HUD health currency cooldown and objectives]], [[Checklist - UI QA across devices]], [[Workflow - UI spec check]]
+Related: [[Reference - ScreenGui properties and safe-area insets]], [[Recipe - HUD health currency cooldown and objectives]], Checklist - UI QA across devices (planned), [[Workflow - UI spec check]]

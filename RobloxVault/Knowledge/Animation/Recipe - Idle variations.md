@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AnimationPriority.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/using.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/editor.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [idle, breathing, loop, variation]
+tags: [idle, breathing, loop, variation, brain/animation]
 ---
 # Recipe - Idle variations
 
@@ -83,7 +83,7 @@ base.DidLoop:Connect(function()
 	pick():Play(0.3)
 end)
 ```
-The variations sit at Movement priority here only because this script has no walk track; in a full controller keep the walk and run at Movement and stop the variations as soon as locomotion weight rises (see [[Pattern - Animation controller module]]).
+The variations sit at Movement priority here only because this script has no walk track; in a full controller keep the walk and run at Movement and stop the variations as soon as locomotion weight rises (see Pattern - Animation controller module (planned)).
 
 ## Pitfalls
 - Every NPC running the same loop in phase looks robotic: start each with `track.TimePosition = rng:NextNumber(0, track.Length)` after `Play` (Length must be above 0) and vary speed by 0.9 to 1.1.

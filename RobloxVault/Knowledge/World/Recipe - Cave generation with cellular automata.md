@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Random.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml]
-tags: [cave, cellular-automata, procedural, flood-fill, blockout]
+tags: [cave, cellular-automata, procedural, flood-fill, blockout, brain/world]
 ---
 # Recipe - Cave generation with cellular automata
 

@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Random.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/paid-random-items.md]
-tags: [loot, random, luck, pity, odds]
+tags: [loot, random, luck, pity, odds, brain/gameplay]
 ---
 # Pattern - Weighted random with luck and pity
 
@@ -178,4 +178,4 @@ On the pity roll (count 99): Dragon 99%, Phoenix 1%.
 ## Verify in Studio
 Not run in Studio. Run in standalone Luau (not Roblox) with the generator above: with pity on, the longest streak without rarity 4 or higher over 200,000 rolls was 99; with pity off, the 200,000-roll frequencies sat within 2% (relative) of the computed odds for every entry; the odds table above was produced by `Loot.odds`. A first version of the test used the multiplier 1103515245, which overflows 2^53 in Luau doubles and skewed the frequencies by up to 9%; a test generator must keep its products below 2^53. In Studio confirm `Random.new():NextNumber()` feeds the same function and that the saved pity survives a rejoin.
 
-Related: [[Reference - Paid random items and PolicyService]], [[Pattern - Player data module with session locking]], [[Checklist - Anti-exploit sanity checks by system]]
+Related: [[Reference - Paid random items and PolicyService]], [[Pattern - Player data module with session locking]], Checklist - Anti-exploit sanity checks by system (planned)

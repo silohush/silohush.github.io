@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bpy.ops.object.html, https://docs.blender.org/api/current/bpy.types.Mesh.html, https://docs.blender.org/api/current/bpy.types.MeshPolygon.html, https://docs.blender.org/api/current/bpy.ops.mesh.html, https://docs.blender.org/manual/en/latest/modeling/modifiers/normals/smooth_by_angle.html, https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/normals.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/EditableMesh.yaml]
-tags: [blender, normals, shading, flat, faceted]
+tags: [blender, normals, shading, flat, faceted, brain/blender]
 ---
 # Guide - Blender shading, normals and faceted looks
 

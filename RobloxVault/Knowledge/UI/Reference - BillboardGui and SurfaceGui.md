@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/in-experience-containers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BillboardGui.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SurfaceGui.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [billboardgui, surfacegui, nameplate, damage-numbers, world-ui]
+tags: [billboardgui, surfacegui, nameplate, damage-numbers, world-ui, brain/ui]
 ---
 # Reference - BillboardGui and SurfaceGui
 
@@ -140,4 +140,4 @@ return WorldUi
 ## Verify in Studio
 Not run. Check the three defaults that disagree between docs and dump, and whether the stroke fade is needed or follows TextTransparency.
 
-Related: [[Reference - Text labels fonts and rich text]], [[Reference - UI performance]], [[Reference - ScreenGui properties and safe-area insets]], [[Guide - UI accessibility and localisation]]
+Related: [[Reference - Text labels fonts and rich text]], Reference - UI performance (planned), [[Reference - ScreenGui properties and safe-area insets]], Guide - UI accessibility and localisation (planned)

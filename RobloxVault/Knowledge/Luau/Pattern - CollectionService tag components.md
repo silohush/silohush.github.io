@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/CollectionService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Instance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/locations.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [luau, collectionservice, tags, components, architecture]
+tags: [luau, collectionservice, tags, components, architecture, brain/luau]
 ---
 # Pattern - CollectionService tag components
 
@@ -215,4 +215,4 @@ end
 ## Verify in Studio
 `TagBinder` was executed in the standalone Luau CLI against fake instances and a fake CollectionService: existing tagged instances, later tags, a template moved into and out of scope, a constructor that errors, one that returns nil, an instance untagged while its constructor yields, and the stop function all behaved as described; it passes strict analysis in both solvers. `Lava` and the real CollectionService signals have not been run in Studio.
 
-Related: [[Pattern - Events connections and a cleaner module]], [[Reference - Attributes vs ValueObjects vs tables]], [[Pattern - Single-entry bootstrap architecture]], [[Pitfalls - Memory leaks in Roblox Luau]]
+Related: [[Pattern - Events connections and a cleaner module]], [[Reference - Attributes vs ValueObjects vs tables]], Pattern - Single-entry bootstrap architecture (planned), [[Pitfalls - Memory leaks in Roblox Luau]]

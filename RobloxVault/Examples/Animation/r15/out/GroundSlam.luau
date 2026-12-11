@@ -14,19 +14,22 @@ local seq = Instance.new('KeyframeSequence'); seq.Name = 'GroundSlam'; seq.Loop 
 for _, k in KEYS do
 	local kf = Instance.new('Keyframe'); kf.Time = k.t
 	local poses = {}
-	local rootPose = Instance.new('Pose'); rootPose.Name = 'HumanoidRootPart'; rootPose.Weight = 0; kf:AddPose(rootPose)
+	local rootPose = Instance.new('Pose'); rootPose.Name = 'HumanoidRootPart'; kf:AddPose(rootPose)
 	for _, name in ORDER do
 		local p = Instance.new('Pose'); p.Name = name; local r = k.pose[name] or {0, 0, 0}
 		local cf = CFrame.Angles(math.rad(r[1]), math.rad(r[2]), math.rad(r[3]))
 		if name == 'LowerTorso' then cf = CFrame.new(k.root[1], k.root[2], k.root[3]) * cf end
-		p.CFrame = cf; p.EasingStyle = Enum.PoseEasingStyle.Cubic; p.EasingDirection = Enum.PoseEasingDirection.InOut; poses[name] = p
+		p.CFrame = cf; p.EasingStyle = Enum.PoseEasingStyle.CubicV2; p.EasingDirection = Enum.PoseEasingDirection.InOut; poses[name] = p
 		if TREE[name] then poses[TREE[name]]:AddSubPose(p) else rootPose:AddSubPose(p) end
 	end
 	if k.marker then local m = Instance.new('KeyframeMarker'); m.Name = k.marker; kf:AddMarker(m) end
 	seq:AddKeyframe(kf)
 end
 seq.Parent = rig  -- keep it: right-click > save, or open it in the Animation Editor to polish and publish
-local id = game:GetService('KeyframeSequenceProvider'):RegisterKeyframeSequence(seq)  -- temporary id, works only in this Studio session
+local id = game:GetService('AnimationClipProvider'):RegisterAnimationClip(seq)  -- temporary id, works only in Studio (KeyframeSequenceProvider:RegisterKeyframeSequence is the older, deprecated route)
 local anim = Instance.new('Animation'); anim.AnimationId = id
-local animator = rig:FindFirstChildOfClass('Humanoid'):FindFirstChildOfClass('Animator') or Instance.new('Animator', rig:FindFirstChildOfClass('Humanoid'))
-local track = animator:LoadAnimation(anim); track:Play(); print('playing', seq.Name, 'length', track.Length)
+local animator = rig:FindFirstChildOfClass('Humanoid'):FindFirstChildOfClass('Animator') or (function() local a = Instance.new('Animator'); a.Parent = rig:FindFirstChildOfClass('Humanoid'); return a end)()
+local track = animator:LoadAnimation(anim); track:Play(); print('playing', seq.Name)
+-- In Edit mode nothing advances by itself: step it, then reset joints by hand (set each Motor6D.Transform to CFrame.identity). During a Play test the loop below is not needed.
+for _ = 1, 60 do animator:StepAnimations(1 / 30) end
+print('length', track.Length)

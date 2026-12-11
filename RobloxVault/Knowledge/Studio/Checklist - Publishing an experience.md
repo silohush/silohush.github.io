@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/publish-games-and-places.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/includes/place-size-limit.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/configure-games.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/experience-icons.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/thumbnails.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/promotion/content-ratings.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/kids-and-select.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/private-servers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/avatar-settings.md]
-tags: [publishing, release, checklist, settings]
+tags: [publishing, release, checklist, settings, brain/studio]
 ---
 # Checklist - Publishing an experience
 
@@ -48,7 +48,7 @@ tags: [publishing, release, checklist, settings]
 - [ ] Maturity questionnaire answered for the most extreme content in the game.
 - [ ] Audience: minimum age and regions set on purpose. Supported devices chosen and each one tested (device setting location: recall).
 - [ ] Private servers: allowed or not, price decided.
-- [ ] Icon, at least 3 thumbnails, title and description ready ([[Guide - Discovery assets icon, thumbnails, title and description]]).
+- [ ] Icon, at least 3 thumbnails, title and description ready (Guide - Discovery assets icon, thumbnails, title and description (planned)).
 - [ ] Localisation: automatic text capture on if you want translations.
 - [ ] Collaborator list trimmed to people who need Edit.
 

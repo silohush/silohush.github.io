@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Sound.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SoundGroup.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, music, pattern, crossfade, settings]
+tags: [audio, music, pattern, crossfade, settings, brain/audio]
 ---
 # Pattern - Music system
 

@@ -4,7 +4,7 @@ evidence: docs-read
 title: Pattern - One shop layout, many themes
 type: pattern
 domain: ui
-tags: [shop, theme, template, events, tokens, draft, brain/occipital]
+tags: [shop, theme, template, events, tokens, draft, brain/ui]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

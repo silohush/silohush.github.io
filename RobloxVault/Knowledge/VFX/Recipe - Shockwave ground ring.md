@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/effects/particle-emitters.md]
-tags: [vfx, shockwave, ring, ground, aoe]
+tags: [vfx, shockwave, ring, ground, aoe, brain/vfx]
 ---
 # Recipe - Shockwave ground ring
 
@@ -93,7 +93,7 @@ end
 return Shockwave
 ```
 
-Mesh variant: when the ring edge must match a damage radius exactly or must wrap uneven ground, use a flat ring MeshPart and tween `Size` and `Transparency` as in [[Technique - Mesh-based VFX]]. Meshes cost a draw call each but no overdraw surprises from particle limits.
+Mesh variant: when the ring edge must match a damage radius exactly or must wrap uneven ground, use a flat ring MeshPart and tween `Size` and `Transparency` as in Technique - Mesh-based VFX (planned). Meshes cost a draw call each but no overdraw surprises from particle limits.
 
 ## Pitfalls
 - If dust sprays in a vertical fan instead of along the ground, the SpreadAngle component is the other one: use `Vector2.new(360, 0)`.
@@ -104,4 +104,4 @@ Mesh variant: when the ring edge must match a damage radius exactly or must wrap
 ## Verify in Studio
 Not run. Check the ring lies flat on a floor and on a 30 degree ramp, that the final ring edge sits at `radius`, and which SpreadAngle component produces the horizontal circle.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Impact stack]], [[Technique - Attack telegraphs]], [[Recipe - Explosion]], [[Recipe - Waterfall]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Impact stack]], Technique - Attack telegraphs (planned), [[Recipe - Explosion]], [[Recipe - Waterfall]]

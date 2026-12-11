@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/passes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/subscriptions.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/MarketplaceService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Players.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [monetization, game-pass, subscription, ownership]
+tags: [monetization, game-pass, subscription, ownership, brain/gameplay]
 ---
 # Reference - Game passes and subscriptions
 
@@ -111,4 +111,4 @@ end)
 ## Verify in Studio
 Not run. `GetPassOwnershipAsync` is present in the 0.750 API dump with the signature above; its dictionary fields come from the passes guide. On first use print the returned table for an owner, a trial user and a non-owner.
 
-Related: [[Reference - Developer products and ProcessReceipt]], [[Reference - Paid random items and PolicyService]], [[Reference - Humanoid essentials]]
+Related: [[Reference - Developer products and ProcessReceipt]], [[Reference - Paid random items and PolicyService]], Reference - Humanoid essentials (planned)

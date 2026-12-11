@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/KeyframeMarker.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/events.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [combat, melee, timing, markers, combo]
+tags: [combat, melee, timing, markers, combo, brain/animation]
 ---
 # Recipe - Melee attack timing
 

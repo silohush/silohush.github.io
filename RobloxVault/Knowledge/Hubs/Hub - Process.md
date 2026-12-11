@@ -4,7 +4,7 @@ type: hub
 region: benchmarks
 status: generated
 verified: 2026-12-11
-tags: [hub, process]
+tags: [hub, process, brain/process]
 ---
 # Hub - Process
 

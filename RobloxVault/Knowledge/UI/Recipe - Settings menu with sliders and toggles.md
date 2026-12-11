@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/ui-drag-detectors.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/UIDragDetector.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SoundGroup.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/accessibility.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [settings, slider, toggle, uidragdetector, gamepad]
+tags: [settings, slider, toggle, uidragdetector, gamepad, brain/ui]
 ---
 # Recipe - Settings menu with sliders and toggles
 
@@ -134,4 +134,4 @@ end)
 ## Verify in Studio
 Not run. Confirm the handle centre really spans rail 0 to 1 with `BoundingUI = track` (bounding behaviour `Automatic`), and how the detector reacts to gamepad selection before relying on it.
 
-Related: [[Pattern - Drag and drop and tooltips]], [[Guide - UI accessibility and localisation]], [[Reference - Gamepad and keyboard UI navigation]], [[Sound design checklist]]
+Related: Pattern - Drag and drop and tooltips (planned), Guide - UI accessibility and localisation (planned), [[Reference - Gamepad and keyboard UI navigation]], [[Sound design checklist]]

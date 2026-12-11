@@ -4,7 +4,7 @@ type: workflow
 region: studio
 status: implemented
 verified: 2026-12-11
-tags: [workflow, studio, luau]
+tags: [workflow, studio, luau, brain/studio]
 ---
 # Workflow - API lookup and Luau name check
 

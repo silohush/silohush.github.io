@@ -4,7 +4,7 @@ type: example
 region: animation
 status: checked on synthetic data
 verified: 2026-12-11
-tags: [brain/cerebellum]
+tags: [brain/animation]
 ---
 # Example - Walk cycles
 

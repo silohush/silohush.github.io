@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/IKControl.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/IKControlType.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/IKControlConstraintSupport.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/animation/inverse-kinematics.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [ik, ikcontrol, foot-planting, look-at]
+tags: [ik, ikcontrol, foot-planting, look-at, brain/animation]
 ---
 # Reference - IKControl
 

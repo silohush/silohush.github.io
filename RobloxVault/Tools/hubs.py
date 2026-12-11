@@ -61,6 +61,7 @@ def scan():
             body = re.sub(r"```.*?```", "", t, flags=re.S)
             links = {os.path.basename(x.strip()) for x in re.findall(r"\[\[([^\]|#]+)", body)}
             use = re.search(r"\*\*Use when:\*\*\s*(.+)", t)
+            if use: use = re.match(r"(.*)", re.sub(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]", r"\1", use.group(1)))
             notes[stem] = {"path": p, "rel": rel, "region": region, "type": typ, "status": fm_get(fm, "status") or fm_get(fm, "evidence"), "group": group, "links": links,
                            "title": stem, "use": use.group(1).strip() if use else "", "tags": fm_get(fm, "tags"), "text": t}
     return notes
@@ -101,7 +102,7 @@ def main():
          "One hub per discipline. Each hub lists every note of that discipline. Written by `Tools/hubs.py`.", "", "| Hub | Notes | Scope |", "|---|---|---|"]
     for g, (title, col, _, regions, scope, start) in GROUPS.items():
         if g != "core": L.append(f"| [[Hub - {title}]] | {counts[title]} | {scope} |")
-    L += ["", "Find a note by words: `python3 Tools/find.py \"camera shake\"`.", "", "Back to [[Home]]."]
+    L += ["", "Backlog of unwritten topics: [[Planned notes]].", "", "Find a note by words: `python3 Tools/find.py \"camera shake\"`.", "", "Back to [[Home]]."]
     open(os.path.join(out, "Hubs Index.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     print(json.dumps({"hubs": counts, "total_notes": len(notes)}))
 

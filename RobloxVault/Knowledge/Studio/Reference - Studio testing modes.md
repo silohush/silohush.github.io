@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/testing-modes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/includes/studio/playtest-modes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/device-simulator.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/controller-emulator.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/network-simulator.md, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [testing, playtest, studio, emulator, network]
+tags: [testing, playtest, studio, emulator, network, brain/studio]
 ---
 # Reference - Studio testing modes
 
@@ -59,4 +59,4 @@ Custom ranges: latency and jitter 0 to 1000 ms, loss 0 to 0.50%. Changes are sta
 ## Verify in Studio
 Nothing here has been run. Menu labels differ between Studio versions; confirm the names and shortcuts in the Test tab on first use.
 
-Related: [[Guide - Testing Roblox code]], [[Reference - Developer Console and performance tools]], [[Guide - Playtesting protocol, bug triage and scope control]]
+Related: [[Guide - Testing Roblox code]], [[Reference - Developer Console and performance tools]], Guide - Playtesting protocol, bug triage and scope control (planned)

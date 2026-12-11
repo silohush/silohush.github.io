@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RaycastParams.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/OverlapParams.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RaycastResult.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/workspace/raycasting.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/workspace/collisions.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PhysicsService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml]
-tags: [raycast, overlap, hitbox, collision-groups]
+tags: [raycast, overlap, hitbox, collision-groups, brain/gameplay]
 ---
 # Reference - Spatial queries and collision groups
 
@@ -89,4 +89,4 @@ end
 ## Verify in Studio
 Not run in Studio. Confirm the 15,000 and 1,024 stud limits by casting just under and over them (the docs say an over-limit shape cast throws), and that an exclusion beats an inclusion for the same instance.
 
-Related: [[Pattern - Melee hitbox server validated]], [[Pattern - Projectile with server authority]], [[Reference - Network ownership]]
+Related: [[Pattern - Melee hitbox server validated]], [[Pattern - Projectile with server authority]], Reference - Network ownership (planned)

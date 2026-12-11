@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Lighting.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Atmosphere.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/design.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/RenderFidelity.yaml]
-tags: [skyline, backdrop, boundaries, fog, kill-plane]
+tags: [skyline, backdrop, boundaries, fog, kill-plane, brain/world]
 ---
 # Guide - Skyline backdrop and world edges
 
@@ -75,4 +75,4 @@ end
 ## Verify in Studio
 Not run. Stand at each map edge and look outward at lowest and highest graphics; try to climb or stack over every boundary; fall off the map and time the reset.
 
-Related: [[Reference - StreamingEnabled for map builders]], [[Recipe - Lane and runway maps]], [[Checklist - Map QA]], [[Reference - Part properties for building]]
+Related: [[Reference - StreamingEnabled for map builders]], [[Recipe - Lane and runway maps]], Checklist - Map QA (planned), [[Reference - Part properties for building]]

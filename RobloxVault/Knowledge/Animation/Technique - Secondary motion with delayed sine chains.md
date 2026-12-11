@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Bone.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Motor6D.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Animator.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RunService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [secondary-motion, tail, wings, sine, creature]
+tags: [secondary-motion, tail, wings, sine, creature, brain/animation]
 ---
 # Technique - Secondary motion with delayed sine chains
 
@@ -115,4 +115,4 @@ end)
 ## Verify in Studio
 Not run. Check on a real skinned mesh: axis choice per bone orientation (imported bones rarely align with world axes), whether the Animator resets unkeyed bones each frame (decides `additive`), and cost with 20 creatures on a phone profile.
 
-Related: [[Technique - Procedural joint animation in code]], [[Recipe - Quadruped gaits and slither]], [[Guide - Custom rigs, AnimationController and skinned meshes]], [[Reference - Animation performance and memory]]
+Related: [[Technique - Procedural joint animation in code]], [[Recipe - Quadruped gaits and slither]], [[Guide - Custom rigs, AnimationController and skinned meshes]], Reference - Animation performance and memory (planned)

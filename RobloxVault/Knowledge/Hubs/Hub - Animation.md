@@ -4,11 +4,11 @@ type: hub
 region: animation
 status: generated
 verified: 2026-12-11
-tags: [hub, animation]
+tags: [hub, animation, brain/animation]
 ---
 # Hub - Animation
 
-Rigs, clips, timing, blending, procedural motion, cutscenes. **29 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Rigs, clips, timing, blending, procedural motion, cutscenes. **31 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `animate`.
@@ -25,6 +25,7 @@ Rigs, clips, timing, blending, procedural motion, cutscenes. **29 notes.** Writt
 - [[Reference - Animation events and track signals]] `docs-read` - code must run on an exact frame of a clip (hit, footstep, VFX) or when a clip ends.
 - [[Reference - Animation priority, weight and blending]] `docs-read` - two or more tracks play at once (locomotion blends, upper-body overrides, crossfades).
 - [[Reference - Animation replication and asset ownership]] `docs-read` - deciding which side loads and plays a track, or an animation plays in Studio but not in the live game.
+- [[Reference - AnimationClipProvider and runtime clips]] `docs-read` - code must read a published clip's keyframes or markers, preview an unpublished clip in Studio, or turn a player's video into a clip.
 - [[Reference - CurveAnimation and curve instances]] `docs-read` - a clip needs per-axis curves with tangents, only some joints, or facial channels; or when reading a clip the Curve Editor produced.
 - [[Reference - IKControl]] `docs-read` - a hand, foot or head must reach or face a world point without a dedicated clip.
 - [[Reference - KeyframeSequence, Keyframe and Pose API]] `docs-read` - building a clip from code (the vault's `Tools/anim_pose.py` output), or reading a downloaded clip.
@@ -33,6 +34,7 @@ Rigs, clips, timing, blending, procedural motion, cutscenes. **29 notes.** Writt
 ## Guides
 - [[Guide - Custom rigs, AnimationController and skinned meshes]] `docs-read` - a creature, prop, door, turret or non-R15 character needs to play animation clips.
 - [[Guide - Default Animate script and replacing default animations]] `docs-read` - changing walk, run, idle, jump, fall, climb or swim on player characters without writing a controller.
+- [[Guide - Importing animation from Blender and FBX]] `recall` - a clip is keyed in Blender (or Maya) and must end up as a published Roblox animation asset.
 - [[Guide - Twelve animation principles in Roblox numbers]] `docs-read` - turning "make it feel better" into frame counts and degrees for an R15 or creature clip.
 
 ## Patterns (code)

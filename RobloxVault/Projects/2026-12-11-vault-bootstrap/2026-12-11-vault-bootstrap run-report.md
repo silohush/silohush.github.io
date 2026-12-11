@@ -3,7 +3,7 @@ title: "2026-12-11-vault-bootstrap run-report"
 type: project
 region: projects
 status: done
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Run report: vault bootstrap
 

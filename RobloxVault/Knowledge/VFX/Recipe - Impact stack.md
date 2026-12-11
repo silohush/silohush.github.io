@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Decal.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Light.yaml]
-tags: [vfx, impact, hit, particles, layering]
+tags: [vfx, impact, hit, particles, layering, brain/vfx]
 ---
 # Recipe - Impact stack
 
@@ -130,4 +130,4 @@ Scale the whole stack by multiplying every Size value and Speed range by the sam
 ## Verify in Studio
 Not run. Fire it on a white floor and a black floor; the core must be visible on both. Fire 10 per second and watch particle count and frame time in the MicroProfiler.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Shockwave ground ring]], [[Technique - Camera shake and hit-stop]], [[Checklist - VFX readability and budget review]], [[Particle performance rules]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Shockwave ground ring]], [[Technique - Camera shake and hit-stop]], Checklist - VFX readability and budget review (planned), [[Particle performance rules]]

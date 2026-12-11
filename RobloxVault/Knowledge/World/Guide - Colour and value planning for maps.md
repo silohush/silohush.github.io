@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Color3.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Team.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SpawnLocation.yaml]
-tags: [colour, value, contrast, palette, accessibility]
+tags: [colour, value, contrast, palette, accessibility, brain/world]
 ---
 # Guide - Colour and value planning for maps
 
@@ -73,4 +73,4 @@ Example (computed): frost lane `#e9f1fb` against tile `#3f5fae` gives 5.3; again
 ## Verify in Studio
 Not run. Take a phone-resolution screenshot per zone, convert to greyscale, and confirm path, interactives and hazards are still distinct.
 
-Related: [[Recipe - Biome kits]], [[Reference - Materials MaterialVariant and part colour]], [[Guide - Guiding the player without UI]]
+Related: [[Recipe - Biome kits]], [[Reference - Materials MaterialVariant and part colour]], Guide - Guiding the player without UI (planned)

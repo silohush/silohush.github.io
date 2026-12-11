@@ -4,7 +4,7 @@ evidence: docs-read
 title: Style - Faceted shard creatures
 type: style
 domain: modeling
-tags: [creatures, pets, bosses, low-poly, shard, turnaround, blender, brain/parietal]
+tags: [creatures, pets, bosses, low-poly, shard, turnaround, blender, brain/blender]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

@@ -4,7 +4,7 @@ type: sources
 region: process
 status: living
 verified: 2026-12-11
-tags: [sources, provenance, brain/temporal]
+tags: [sources, provenance, brain/memory]
 ---
 # Sources
 

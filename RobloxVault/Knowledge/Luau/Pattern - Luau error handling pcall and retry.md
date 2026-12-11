@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/globals/LuaGlobals.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/debug.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/coroutine.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [luau, errors, pcall, retry]
+tags: [luau, errors, pcall, retry, brain/luau]
 ---
 # Pattern - Luau error handling pcall and retry
 
@@ -124,4 +124,4 @@ setVolume(0.5)
 ## Verify in Studio
 `Retry` was executed under the standalone Luau CLI with a fake `task.wait` (succeeded on the third try after waits of about 1 s and 2 s; gave up after `attempts`; stopped early when `shouldRetry` returned false) and passes strict analysis in both solvers. The DataStore usage has not been run in Studio; enable Studio API access before testing it.
 
-Related: [[DataStore safety checklist]], [[Guide - Debugging Luau in Studio]], [[Pattern - Promise-style async in Luau]], [[Reference - task library scheduling]]
+Related: [[DataStore safety checklist]], Guide - Debugging Luau in Studio (planned), [[Pattern - Promise-style async in Luau]], [[Reference - task library scheduling]]

@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Model.yaml]
-tags: [tycoon, plot, layout, conveyor, buttons]
+tags: [tycoon, plot, layout, conveyor, buttons, brain/world]
 ---
 # Recipe - Tycoon plot layout
 
@@ -13,7 +13,7 @@ tags: [tycoon, plot, layout, conveyor, buttons]
 
 ## Key facts
 - A plot is one Model cloned per slot. Build it once around its pivot, then place copies with `Model:PivotTo`. Mirroring is done by rotating 180° about Y, not by negative scale.
-- A conveyor is an anchored Part with `AssemblyLinearVelocity` set; the part stays still and pushes what rests on it (see [[Guide - Interactive map elements]]).
+- A conveyor is an anchored Part with `AssemblyLinearVelocity` set; the part stays still and pushes what rests on it (see Guide - Interactive map elements (planned)).
 - Dropped items are unanchored physics parts: every one costs simulation and replication. Cap live drops per plot.
 - All sizes below are (starting value).
 
@@ -75,4 +75,4 @@ folder.Parent = Workspace
 ## Verify in Studio
 Not built. Check the three-purchase sightline from the door, drop behaviour on the belt at the chosen speed, and equal door-to-plaza distances after placement.
 
-Related: [[Guide - Interactive map elements]], [[Guide - Modular building kits with Parts]], [[Recipe - Simulator map structure]], [[Technique - Fast building in code]]
+Related: Guide - Interactive map elements (planned), [[Guide - Modular building kits with Parts]], [[Recipe - Simulator map structure]], [[Technique - Fast building in code]]

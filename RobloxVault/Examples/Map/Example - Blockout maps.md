@@ -4,7 +4,7 @@ type: example
 region: world
 status: checked off-engine
 verified: 2026-12-11
-tags: [brain/parietal]
+tags: [brain/world]
 ---
 # Example - Blockout maps
 

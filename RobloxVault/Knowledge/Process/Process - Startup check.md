@@ -4,7 +4,7 @@ type: process
 region: process
 status: implemented
 verified: 2026-12-11
-tags: [setup, doctor, brain/frontal]
+tags: [setup, doctor, brain/process]
 ---
 # Process - Startup check
 

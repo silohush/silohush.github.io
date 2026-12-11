@@ -4,7 +4,7 @@ evidence: docs-read
 title: Beam and Trail - property reference
 type: reference
 domain: vfx
-tags: [beam, trail, vfx, reference, roblox-docs, brain/occipital]
+tags: [beam, trail, vfx, reference, roblox-docs, brain/vfx]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

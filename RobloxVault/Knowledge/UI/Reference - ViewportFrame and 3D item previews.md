@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/viewport-frames.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ViewportFrame.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldModel.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [viewportframe, 3d-preview, camera, inventory, icons]
+tags: [viewportframe, 3d-preview, camera, inventory, icons, brain/ui]
 ---
 # Reference - ViewportFrame and 3D item previews
 
@@ -106,4 +106,4 @@ Usage: `local h = Preview.show(panel.ItemView, ReplicatedStorage.Items.Sword); h
 ## Verify in Studio
 Not run. Check framing on tall and wide models, the spin cost with the MicroProfiler on a phone, and which effects (particles, highlights, SurfaceAppearance) actually render.
 
-Related: [[Recipe - Inventory grid with recycled cells]], [[Recipe - Egg hatch and reward reveal screen]], [[Reference - UI performance]], [[Reference - ImageLabel scale types and sprites]]
+Related: [[Recipe - Inventory grid with recycled cells]], [[Recipe - Egg hatch and reward reveal screen]], Reference - UI performance (planned), [[Reference - ImageLabel scale types and sprites]]

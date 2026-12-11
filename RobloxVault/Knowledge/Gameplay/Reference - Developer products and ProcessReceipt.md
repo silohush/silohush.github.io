@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/MarketplaceService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/developer-products.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud-services/data-stores/player-data-purchasing.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ProductPurchaseDecision.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [monetization, developer-products, receipts, idempotent]
+tags: [monetization, developer-products, receipts, idempotent, brain/gameplay]
 ---
 # Reference - Developer products and ProcessReceipt
 

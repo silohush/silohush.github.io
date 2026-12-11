@@ -4,7 +4,7 @@ type: example
 region: 3d
 status: checked off-engine
 verified: 2026-12-11
-tags: [brain/parietal]
+tags: [brain/blender]
 ---
 # Example - Voxel creature and props
 

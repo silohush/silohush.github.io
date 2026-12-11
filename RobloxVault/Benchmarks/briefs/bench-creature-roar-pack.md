@@ -6,7 +6,7 @@ suite: core
 brief_type: audio
 title_label: Layered creature roar pack
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Layered creature roar pack
 

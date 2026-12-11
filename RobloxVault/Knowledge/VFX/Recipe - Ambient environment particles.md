@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/effects/particle-emitters.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/environment/global-wind.md]
-tags: [vfx, ambient, weather, snow, budget]
+tags: [vfx, ambient, weather, snow, budget, brain/vfx]
 ---
 # Recipe - Ambient environment particles
 
@@ -132,7 +132,7 @@ end)
 
 return Ambient
 ```
-Call `Ambient.set("snow", "low")` when entering a zone, `Ambient.set(nil)` indoors. Zone changes pair with [[Pattern - Day-night cycle and zone lighting transitions]].
+Call `Ambient.set("snow", "low")` when entering a zone, `Ambient.set(nil)` indoors. Zone changes pair with Pattern - Day-night cycle and zone lighting transitions (planned).
 
 ## Pitfalls
 - The roof check only tests above the camera; snow still falls inside a building seen through a window. For interiors, switch the preset off by zone.
@@ -144,4 +144,4 @@ Call `Ambient.set("snow", "low")` when entering a zone, `Ambient.set(nil)` indoo
 ## Verify in Studio
 Not run. Check particle count per preset against the table (MicroProfiler or the Render stats), behaviour while sprinting and while standing under a roof, and that `Ambient.set` swaps presets without popping.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], [[Recipe - Lighting mood presets]], [[Particle performance rules]], [[Workflow - VFX preset check]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], Recipe - Lighting mood presets (planned), [[Particle performance rules]], [[Workflow - VFX preset check]]

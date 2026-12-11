@@ -4,7 +4,7 @@ type: template
 region: styles
 status: template
 verified: 2026-12-11
-tags: [template, style, brain/occipital]
+tags: [template, style, brain/styles]
 ---
 # Style Profile Template
 

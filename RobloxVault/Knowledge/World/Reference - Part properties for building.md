@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Part.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/PartType.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/workspace/collisions.md]
-tags: [parts, properties, collision, performance, decoration]
+tags: [parts, properties, collision, performance, decoration, brain/world]
 ---
 # Reference - Part properties for building
 
@@ -81,4 +81,4 @@ return Build
 ## Verify in Studio
 Not run. Confirm the Instance.new defaults (Anchored false, Size 4 x 1.2 x 2 is recall) and that raycast-based tools ignore decoration built with `decor = true`.
 
-Related: [[Technique - Fast building in code]], [[Reference - Map performance budgets]], [[Guide - Workspace organisation and naming]]
+Related: [[Technique - Fast building in code]], [[Reference - Map performance budgets]], Guide - Workspace organisation and naming (planned)

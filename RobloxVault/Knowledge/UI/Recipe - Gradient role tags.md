@@ -4,7 +4,7 @@ evidence: docs-read
 title: Recipe - Gradient role tags with light sweep
 type: recipe
 domain: ui
-tags: [uigradient, uistroke, chat-tags, sweep, draft, brain/occipital]
+tags: [uigradient, uistroke, chat-tags, sweep, draft, brain/ui]
 difficulty: beginner
 roblox_verified: 2026-12
 tested_in_studio: false

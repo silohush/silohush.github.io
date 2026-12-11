@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Instance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Debris.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Object.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [luau, instance, lifecycle, lookup, replication]
+tags: [luau, instance, lifecycle, lookup, replication, brain/luau]
 ---
 # Reference - Instance lifecycle and lookup
 
@@ -121,4 +121,4 @@ print(spawnEnemy(CFrame.new(0, 10, 0)))
 ## Verify in Studio
 Not run in Studio. On first use check the pooled part reappears, that `Debris` removes the spark after about 3 seconds, and that the 10 second `WaitForChild` returns `nil` when `Map` is absent.
 
-Related: [[Reference - Attributes vs ValueObjects vs tables]], [[Pattern - Events connections and a cleaner module]], [[Pitfalls - Memory leaks in Roblox Luau]], [[Guide - Client server boundary basics]]
+Related: [[Reference - Attributes vs ValueObjects vs tables]], [[Pattern - Events connections and a cleaner module]], [[Pitfalls - Memory leaks in Roblox Luau]], Guide - Client server boundary basics (planned)

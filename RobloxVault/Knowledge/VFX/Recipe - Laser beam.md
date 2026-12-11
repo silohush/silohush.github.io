@@ -4,7 +4,7 @@ evidence: docs-read
 title: Recipe - Laser beam trap
 type: recipe
 domain: vfx
-tags: [laser, beam, recipe, obby, brain/occipital]
+tags: [laser, beam, recipe, obby, brain/vfx]
 difficulty: beginner
 roblox_verified: 2026-12
 tested_in_studio: false

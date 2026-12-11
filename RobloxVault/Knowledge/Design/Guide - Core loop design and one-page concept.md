@@ -5,7 +5,7 @@ region: design
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/game-design/core-loops.md]
-tags: [design, core-loop, concept, genre]
+tags: [design, core-loop, concept, genre, brain/design]
 ---
 # Guide - Core loop design and one-page concept
 
@@ -59,7 +59,7 @@ BUILD ORDER: 10 steps, playable after step 3.
 ```
 
 ## Tests for a loop before building
-1. **Toy test**: with rewards switched off, is the verb fun for 30 seconds? If not, fix feel first ([[Guide - Combat and game feel design]]).
+1. **Toy test**: with rewards switched off, is the verb fun for 30 seconds? If not, fix feel first (Guide - Combat and game feel design (planned)).
 2. **Third repeat test**: describe repeats 1, 3 and 20. If they read the same, there is no Change beat.
 3. **Sink test**: name what stops currency piling up ([[Guide - Economy design maths]]).
 4. **Two-player test**: does a second player help, compete, or at least show off? If none, discovery through friends will be weak.
@@ -70,7 +70,7 @@ BUILD ORDER: 10 steps, playable after step 3.
 - A loop whose Spend does not feed back into Act: the shop sells things that do not change play.
 - Copying a top game's content volume. A first release needs one loop and 20 to 40 minutes of content (starting value), not 30 zones.
 - Two currencies before the first one has a sink.
-- No "what it is not" list: scope grows until nothing ships ([[Guide - Playtesting protocol, bug triage and scope control]]).
+- No "what it is not" list: scope grows until nothing ships (Guide - Playtesting protocol, bug triage and scope control (planned)).
 
 ## Verify in Studio
 Nothing here has been built or played. The time scales and counts are starting values; replace them with what a first playtest shows.

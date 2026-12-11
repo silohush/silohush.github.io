@@ -6,7 +6,7 @@ suite: core
 brief_type: combined
 title_label: Cinematic intro
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Cinematic intro
 

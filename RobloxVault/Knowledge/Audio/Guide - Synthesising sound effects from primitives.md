@@ -5,7 +5,7 @@ region: audio
 status: assumption
 verified: 2026-12-11
 sources: [Tools/audio_synth.py, Tools/audio_check.py]
-tags: [audio, synthesis, numpy, guide, sfx]
+tags: [audio, synthesis, numpy, guide, sfx, brain/audio]
 ---
 # Guide - Synthesising sound effects from primitives
 

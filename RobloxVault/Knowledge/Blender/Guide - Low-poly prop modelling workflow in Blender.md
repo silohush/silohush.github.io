@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/blender.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md, https://docs.blender.org/api/current/bpy.ops.object.html, https://docs.blender.org/api/current/bpy.ops.mesh.html, https://docs.blender.org/api/current/bpy.types.MirrorModifier.html]
-tags: [blender, modelling, low-poly, props, workflow]
+tags: [blender, modelling, low-poly, props, workflow, brain/blender]
 ---
 # Guide - Low-poly prop modelling workflow in Blender
 
@@ -60,4 +60,4 @@ def finish(obj: bpy.types.Object, pivot=(0.0, 0.0, 0.0)) -> None:
 ## Verify in Studio
 Unrun. After the first import check pivot position (select the part, look at the pivot handle), size in studs, and shading on bevelled edges.
 
-Related: [[Reference - Blender modifiers for game assets]], [[Checklist - Blender pre-export and Roblox post-import QA]], [[Reference - Triangle and texture budgets by asset class]]
+Related: [[Reference - Blender modifiers for game assets]], Checklist - Blender pre-export and Roblox post-import QA (planned), Reference - Triangle and texture budgets by asset class (planned)

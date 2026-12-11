@@ -4,7 +4,7 @@ evidence: docs-read
 title: Reference intake log - batch 2
 type: index
 domain: tools
-tags: [references, intake, ui, models, menu, pets, animation, brain/temporal]
+tags: [references, intake, ui, models, menu, pets, animation, brain/memory]
 difficulty: beginner
 roblox_verified: 2026-12
 sources: [user-supplied screenshots and clips, 2026-12-11]

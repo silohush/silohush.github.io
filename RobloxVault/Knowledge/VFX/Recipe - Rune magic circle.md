@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml]
-tags: [vfx, rune, magic, circle, surfacegui]
+tags: [vfx, rune, magic, circle, surfacegui, brain/vfx]
 ---
 # Recipe - Rune magic circle
 
@@ -139,9 +139,9 @@ Usage: `local rune = Rune.spawn(pos, Vector3.yAxis, 6, Color3.fromRGB(120, 200, 
 - Inner art that reaches the canvas corners visibly clips while rotating. Keep rotating art inside the inscribed circle.
 - A SurfaceGui canvas over 512 px on many circles wastes memory; 256 is enough below 8 studs radius.
 - The column Beam is a camera-facing card: from directly above it collapses to a line. For top-down cameras drop the column and raise mote Rate instead.
-- Brightness above about 3 with bloom on turns coloured runes white. See [[Guide - Glow done right]].
+- Brightness above about 3 with bloom on turns coloured runes white. See Guide - Glow done right (planned).
 
 ## Verify in Studio
 Not run. Check that the SurfaceGui draws on a part with Transparency 1, that both images rotate about the centre, that motes stay inside the disc, and how the circle looks at ClockTime 0 and 14.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Technique - Attack telegraphs]], [[Recipe - Heal buff aura and level-up burst]], [[TweenService and easing - reference]], [[Technique - Pulsing glow]]
+Related: [[Pattern - VfxKit emitter spec builder]], Technique - Attack telegraphs (planned), [[Recipe - Heal buff aura and level-up burst]], [[TweenService and easing - reference]], [[Technique - Pulsing glow]]

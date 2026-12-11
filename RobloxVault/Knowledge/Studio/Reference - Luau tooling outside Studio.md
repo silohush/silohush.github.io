@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/JohnnyMorganz/luau-lsp/main/README.md, https://raw.githubusercontent.com/JohnnyMorganz/StyLua/main/README.md, https://raw.githubusercontent.com/Kampfkarren/selene/main/docs/src/roblox.md, https://raw.githubusercontent.com/Kampfkarren/selene/main/docs/src/usage/configuration.md, https://raw.githubusercontent.com/UpliftGames/wally/main/README.md, https://raw.githubusercontent.com/lune-org/lune/main/README.md, https://raw.githubusercontent.com/luau-lang/luau/master/README.md, https://raw.githubusercontent.com/luau-lang/rfcs/master/docs/config-luaurc.md, https://raw.githubusercontent.com/rojo-rbx/rokit/main/README.md]
-tags: [luau, tooling, lint, format, packages]
+tags: [luau, tooling, lint, format, packages, brain/studio]
 ---
 # Reference - Luau tooling outside Studio
 

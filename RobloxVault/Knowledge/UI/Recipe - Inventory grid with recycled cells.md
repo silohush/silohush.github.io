@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/scrolling-frames.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ScrollingFrame.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/grid-table-layouts.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [inventory, scrollingframe, virtual-list, grid, performance]
+tags: [inventory, scrollingframe, virtual-list, grid, performance, brain/ui]
 ---
 # Recipe - Inventory grid with recycled cells
 
@@ -147,4 +147,4 @@ ctx.store.observe("Inventory", function(list) grid:setItems(list) end)
 ## Verify in Studio
 Not run. Fill with 5,000 fake items, fling-scroll on a phone emulator and watch for blank rows (raise the spare rows to 2 if seen); check that gamepad selection scrolls the frame.
 
-Related: [[Reference - UI layout objects and constraints]], [[Reference - UI performance]], [[Example - Gamepad inventory]], [[Reference - Gamepad and keyboard UI navigation]]
+Related: [[Reference - UI layout objects and constraints]], Reference - UI performance (planned), [[Example - Gamepad inventory]], [[Reference - Gamepad and keyboard UI navigation]]

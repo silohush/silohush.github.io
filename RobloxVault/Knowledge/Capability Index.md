@@ -4,7 +4,7 @@ type: index
 region: process
 status: living
 verified: 2026-12-11
-tags: [index, capabilities, brain/frontal]
+tags: [index, capabilities, brain/process]
 ---
 # Capability Index
 

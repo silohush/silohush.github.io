@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/collaboration.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/assets/packages.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/version-history.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/update-games.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/assets/draft-status.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PackageLink.yaml]
-tags: [collaboration, versions, packages, drafts, team-create]
+tags: [collaboration, versions, packages, drafts, team-create, brain/studio]
 ---
 # Reference - Team Create, version history and packages
 
@@ -57,4 +57,4 @@ tags: [collaboration, versions, packages, drafts, team-create]
 ## Verify in Studio
 Nothing here has been run. On first use confirm the menu names (Experience Settings is also labelled Game Settings in parts of the docs) and try a restore on a scratch place.
 
-Related: [[Checklist - Publishing an experience]], [[Guide - Live operations]], [[Reference - Rojo project workflow]]
+Related: [[Checklist - Publishing an experience]], Guide - Live operations (planned), [[Reference - Rojo project workflow]]

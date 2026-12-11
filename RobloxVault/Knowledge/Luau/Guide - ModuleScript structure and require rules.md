@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ModuleScript.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/module.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/globals/LuaGlobals.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/locations.md]
-tags: [luau, modules, require, architecture]
+tags: [luau, modules, require, architecture, brain/luau]
 ---
 # Guide - ModuleScript structure and require rules
 
@@ -105,4 +105,4 @@ end
 ## Verify in Studio
 Not run in Studio. On first use: require the module twice and confirm a top-level `print` appears once per side; build a deliberate two-module cycle to see which failure (error or hang) the current engine produces.
 
-Related: [[Pattern - Single-entry bootstrap architecture]], [[Reference - Script types and run contexts]], [[Reference - Luau type annotations and strict mode]]
+Related: Pattern - Single-entry bootstrap architecture (planned), Reference - Script types and run contexts (planned), [[Reference - Luau type annotations and strict mode]]

@@ -4,7 +4,7 @@ type: example
 region: vfx
 status: checked off-engine
 verified: 2026-12-11
-tags: [brain/occipital]
+tags: [brain/vfx]
 ---
 # Example - VFX presets
 

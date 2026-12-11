@@ -5,7 +5,7 @@ region: animation
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationConstraint.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Motor6D.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Animator.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BallSocketConstraint.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterPlayer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/LinearVelocity.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/HumanoidStateType.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/physics/network-ownership.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [hit-reaction, knockback, ragdoll, death, physics]
+tags: [hit-reaction, knockback, ragdoll, death, physics, brain/animation]
 ---
 # Recipe - Hit reactions, knockback and ragdoll hand-off
 
@@ -130,4 +130,4 @@ return Reactions
 ## Verify in Studio
 Not run. Test both rig generations: an NPC with Motor6Ds and a spawned player with AvatarJointUpgrade enabled. Check that ball sockets really exist on the upgraded rig, that limbs collide, that velocities carry over from a running clip, and that the body does not explode at the first frame.
 
-Related: [[Recipe - Melee attack timing]], [[Recipe - Paired attacker and victim with hit marker]], [[Reference - R15 rig map and joint axes]], [[Technique - Tween vs animation vs physics]]
+Related: [[Recipe - Melee attack timing]], [[Recipe - Paired attacker and victim with hit marker]], [[Reference - R15 rig map and joint axes]], Technique - Tween vs animation vs physics (planned)

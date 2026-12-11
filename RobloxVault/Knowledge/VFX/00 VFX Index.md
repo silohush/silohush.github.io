@@ -4,7 +4,7 @@ evidence: docs-read
 title: VFX index
 type: index
 domain: vfx
-tags: [index, vfx, brain/occipital]
+tags: [index, vfx, brain/vfx]
 difficulty: beginner
 roblox_verified: 2026-12
 sources: []

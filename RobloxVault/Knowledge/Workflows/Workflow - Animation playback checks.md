@@ -4,7 +4,7 @@ type: workflow
 region: animation
 status: implemented on synthetic data
 verified: 2026-12-11
-tags: [workflow, animation, brain/cerebellum]
+tags: [workflow, animation, brain/animation]
 ---
 # Workflow - Animation playback checks
 

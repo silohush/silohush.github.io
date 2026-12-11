@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud/auth/api-keys.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud/guides/usage-place-publishing.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud/guides/usage-assets.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/cloud/guides/usage-messaging.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/cloud/openapi.json]
-tags: [open-cloud, api, publishing, automation, security]
+tags: [open-cloud, api, publishing, automation, security, brain/studio]
 ---
 # Reference - Open Cloud essentials
 
@@ -67,7 +67,7 @@ curl -s -X POST "https://apis.roblox.com/cloud/v2/universes/$UNIVERSE_ID/places/
 - Publishing changed: older guides post to the `versions` endpoint. The current guide uses the Assets API `PATCH` and an operation you must poll until `done` is true.
 - A group-owned key cannot hold `universe:publish`; publishing needs a user-owned key.
 - A file-based publish does not carry instances that depend on cloud-side data (EditableImage, EditableMesh, PartOperation, SurfaceAppearance): a place built only from files can lose them.
-- Publishing does not restart servers. Old servers keep the old version until restarted ([[Guide - Live operations]]).
+- Publishing does not restart servers. Old servers keep the old version until restarted (Guide - Live operations (planned)).
 - IP-restricting a key that is used from Roblox game servers breaks it.
 - Data store writes from outside race with live servers that hold the same key in memory; change player data only for offline players or through a message the server applies.
 - Echoing commands in CI can print the key. Mask it.

@@ -4,7 +4,7 @@ type: workflow
 region: world
 status: implemented, Luau unverified
 verified: 2026-12-11
-tags: [workflow, world, brain/parietal]
+tags: [workflow, world, brain/world]
 ---
 # Workflow - Map blockout
 

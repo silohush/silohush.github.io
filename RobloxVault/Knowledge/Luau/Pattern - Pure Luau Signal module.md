@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BindableEvent.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/events/bindable.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/task.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RBXScriptSignal.yaml]
-tags: [luau, signal, events, modules]
+tags: [luau, signal, events, modules, brain/luau]
 ---
 # Pattern - Pure Luau Signal module
 
@@ -200,4 +200,4 @@ end)
 ## Verify in Studio
 Executed in the standalone Luau CLI with a fake `task` library: ordered delivery, disconnect during fire, connect during fire (delivered from the next fire), `Once`, `Wait` with multiple values, a cancelled waiting thread, nested `Fire` and `DisconnectAll` all behaved as described; strict analysis passes in both solvers. Not run in Studio: confirm there that a handler error shows a stack trace in Output and does not stop later handlers.
 
-Related: [[Pattern - Events connections and a cleaner module]], [[Pattern - Promise-style async in Luau]], [[Pattern - Single-entry bootstrap architecture]], [[Secure remotes checklist]]
+Related: [[Pattern - Events connections and a cleaner module]], [[Pattern - Promise-style async in Luau]], Pattern - Single-entry bootstrap architecture (planned), [[Secure remotes checklist]]

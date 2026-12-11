@@ -4,7 +4,7 @@ type: process
 region: process
 status: implemented
 verified: 2026-12-11
-tags: [make, loop, brain/frontal]
+tags: [make, loop, brain/process]
 ---
 # Process - Make loop
 

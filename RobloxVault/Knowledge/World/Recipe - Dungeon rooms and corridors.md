@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/Random.yaml]
-tags: [dungeon, rooms, corridors, mst, procedural]
+tags: [dungeon, rooms, corridors, mst, procedural, brain/world]
 ---
 # Recipe - Dungeon rooms and corridors
 

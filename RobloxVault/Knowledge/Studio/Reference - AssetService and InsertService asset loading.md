@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AssetService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/InsertService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/assets/in-experience-asset-creation.md, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [assets, loading, assetservice, insertservice, meshpart]
+tags: [assets, loading, assetservice, insertservice, meshpart, brain/studio]
 ---
 # Reference - AssetService and InsertService asset loading
 

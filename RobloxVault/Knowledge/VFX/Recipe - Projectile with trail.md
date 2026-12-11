@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Trail.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RunService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RaycastParams.yaml]
-tags: [vfx, projectile, trail, pooling, client]
+tags: [vfx, projectile, trail, pooling, client, brain/vfx]
 ---
 # Recipe - Projectile with trail
 
@@ -135,10 +135,10 @@ Pre-warm with a loop that builds 8 visuals and inserts them into `pool` at start
 - Unanchored projectiles with physics replicate and stutter under network ownership. Keep visuals anchored and local.
 - Speed above about 300 studs/s leaves gaps between trail samples at low frame rates; lengthen the trail Lifetime or draw a single tracer Beam instead.
 - If the server reports the real hit point later, do not replay the impact; let the local impact stand unless the difference is large.
-- The core is Neon: with bloom on, a white core blows out. Use a saturated colour. See [[Guide - Glow done right]].
+- The core is Neon: with bloom on, a white core blows out. Use a saturated colour. See Guide - Glow done right (planned).
 - Forgetting `trail:Clear()` on reuse shows the old trail for one frame at the new origin.
 
 ## Verify in Studio
 Not run. Fire 20 in a second: no streaks from the park position, trail tapers to nothing, impact appears on the surface, pool size stops growing.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Impact stack]], [[Pattern - VFX replication and pooling]], [[Beam and Trail - property reference]], [[Recipe - Laser beam]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Impact stack]], Pattern - VFX replication and pooling (planned), [[Beam and Trail - property reference]], [[Recipe - Laser beam]]

@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterPlayer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/physics/units.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/avatar/character-bodies/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/characters/pathfinding.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/tutorials/curriculums/environmental-art/greybox-your-environment.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml]
-tags: [scale, metrics, jump, character, level-design]
+tags: [scale, metrics, jump, character, level-design, brain/world]
 ---
 # Reference - Scale and metrics in studs
 
@@ -68,4 +68,4 @@ Design sizes (starting value, all of them):
 ## Verify in Studio
 Nothing here was run. Measure with a default R15 avatar: flat gap cleared, highest ledge reached, step height walked without jumping, camera behaviour under a 12-stud ceiling.
 
-Related: [[Recipe - Obby design numbers]], [[Guide - Level design principles for Roblox maps]], [[World building basics]], [[Recipe - Vertical design towers cliffs and hubs]]
+Related: [[Recipe - Obby design numbers]], [[Guide - Level design principles for Roblox maps]], [[World building basics]], Recipe - Vertical design towers cliffs and hubs (planned)

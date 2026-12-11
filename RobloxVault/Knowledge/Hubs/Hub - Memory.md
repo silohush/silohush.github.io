@@ -4,7 +4,7 @@ type: hub
 region: references
 status: generated
 verified: 2026-12-11
-tags: [hub, memory]
+tags: [hub, memory, brain/memory]
 ---
 # Hub - Memory
 

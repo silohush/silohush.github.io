@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterGui.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiButton.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/CanvasGroup.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [toast, notification, dialog, modal, confirm]
+tags: [toast, notification, dialog, modal, confirm, brain/ui]
 ---
 # Recipe - Toasts notifications and modal dialogs
 
@@ -135,4 +135,4 @@ return Notify
 ## Verify in Studio
 Not run. Check backdrop click blocking on touch, focus trap with a gamepad, and toast stacking order under a UIListLayout with `VerticalAlignment = Bottom`.
 
-Related: [[Pattern - UI motion library]], [[Reference - Buttons and GuiButton input]], [[Reference - Core GUI control and PlayerGui replication]], [[Guide - UX rules for Roblox players]]
+Related: [[Pattern - UI motion library]], [[Reference - Buttons and GuiButton input]], Reference - Core GUI control and PlayerGui replication (planned), Guide - UX rules for Roblox players (planned)

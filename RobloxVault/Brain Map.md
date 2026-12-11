@@ -3,7 +3,7 @@ title: Brain Map
 type: map
 region: core
 status: living
-tags: [brain/stem]
+tags: [brain/core]
 ---
 # Brain Map
 

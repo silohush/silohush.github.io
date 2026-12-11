@@ -4,7 +4,7 @@ evidence: docs-read
 title: AnimationTrack and Animator - reference
 type: reference
 domain: animation
-tags: [animationtrack, animator, markers, speed, priority, roblox-docs, brain/cerebellum]
+tags: [animationtrack, animator, markers, speed, priority, roblox-docs, brain/animation]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/audio/objects.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/audio/effects.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AudioPlayer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AudioEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AudioListener.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Wire.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, audio-api, wire, reference]
+tags: [audio, audio-api, wire, reference, brain/audio]
 ---
 # Reference - Modular Audio API
 

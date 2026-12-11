@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/players/loading-screens.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ReplicatedFirst.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ContentProvider.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AssetFetchStatus.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [loading-screen, replicatedfirst, preload, main-menu, title]
+tags: [loading-screen, replicatedfirst, preload, main-menu, title, brain/ui]
 ---
 # Recipe - Loading screen and title menu
 
@@ -117,10 +117,10 @@ end
 - Preloading the whole Workspace makes loading slower than the default screen. Keep the list short.
 - A fake progress bar that reaches 100 percent and then waits reads as a freeze; end at the real last item.
 - While the title menu is open the character still exists and can be attacked: spawn it only after Play (`Players.CharacterAutoLoads = false` plus `LoadCharacter` on the server) or keep it in a safe lobby. With `CharacterAutoLoads` off, StarterGui is not copied until the character loads.
-- Hide the HUD and core GUI during the menu; restore them on Play. See [[Reference - Core GUI control and PlayerGui replication]].
+- Hide the HUD and core GUI during the menu; restore them on Play. See Reference - Core GUI control and PlayerGui replication (planned).
 - Loading tips are text the localisation system should see; avoid baking them into images.
 
 ## Verify in Studio
 Not run. Studio loads local assets almost instantly; test with a published place on a phone, and with network throttling, to see real timing.
 
-Related: [[Reference - Core GUI control and PlayerGui replication]], [[Pattern - UI controller architecture]], [[Pattern - UI motion library]], [[Reference - UI performance]]
+Related: Reference - Core GUI control and PlayerGui replication (planned), [[Pattern - UI controller architecture]], [[Pattern - UI motion library]], Reference - UI performance (planned)

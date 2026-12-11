@@ -5,7 +5,7 @@ region: design
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/game-design/onboarding.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnalyticsService.yaml]
-tags: [design, progression, pacing, prestige, unlocks]
+tags: [design, progression, pacing, prestige, unlocks, brain/design]
 ---
 # Guide - Progression and pacing
 
@@ -98,4 +98,4 @@ Checks for a prestige design:
 ## Verify in Studio
 Nothing here has been run or playtested. Time a fresh player through the first hour and replace this table with the measured minutes.
 
-Related: [[Guide - Economy design maths]], [[Guide - Core loop design and one-page concept]], [[Guide - Retention systems and their costs]], [[Guide - Difficulty and balance]]
+Related: [[Guide - Economy design maths]], [[Guide - Core loop design and one-page concept]], Guide - Retention systems and their costs (planned), Guide - Difficulty and balance (planned)

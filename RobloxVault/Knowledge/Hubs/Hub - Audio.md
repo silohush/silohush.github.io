@@ -4,11 +4,11 @@ type: hub
 region: audio
 status: generated
 verified: 2026-12-11
-tags: [hub, audio]
+tags: [hub, audio, brain/audio]
 ---
 # Hub - Audio
 
-Sound instances, mixing, music systems, synthesis recipes. **23 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Sound instances, mixing, music systems, synthesis recipes. **24 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `audio-build`.
@@ -25,6 +25,7 @@ Sound instances, mixing, music systems, synthesis recipes. **23 notes.** Written
 - [[Reference - Sound instance]] `docs-read` - you create, place or script a classic `Sound` and need the exact property, event and parenting rules.
 - [[Reference - SoundGroup and classic SoundEffects]] `docs-read` - you build the mix tree for classic `Sound`s or add reverb, EQ, echo or a compressor to a sound or a whole category.
 - [[Reference - SoundService]] `docs-read` - you set global audio behaviour: who hears a client-played sound, where the listener is, reverb, Doppler, and the defaults for the Audio API.
+- [[Reference - Voice chat essentials]] `docs-read` - a design involves player voice: proximity chat, team channels, voice-reactive UI, or deciding whether a feature may depend on voice at all.
 
 ## Guides
 - [[Guide - Authoring seamless loops]] `docs-read` - you make a looping ambience, engine, fire or music file and it must repeat without a click, gap or level bump.

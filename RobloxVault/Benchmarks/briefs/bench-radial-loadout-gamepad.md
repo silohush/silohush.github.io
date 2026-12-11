@@ -6,7 +6,7 @@ suite: core
 brief_type: ui
 title_label: Gamepad-first radial ability loadout
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Gamepad-first radial ability loadout
 

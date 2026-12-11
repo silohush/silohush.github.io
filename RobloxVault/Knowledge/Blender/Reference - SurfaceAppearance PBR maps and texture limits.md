@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SurfaceAppearance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AlphaMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/surface-appearance.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/texture-specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/textures-decals.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AssetService.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [surfaceappearance, pbr, texture, memory, limits]
+tags: [surfaceappearance, pbr, texture, memory, limits, brain/blender]
 ---
 # Reference - SurfaceAppearance PBR maps and texture limits
 
@@ -62,4 +62,4 @@ Memory: GPU cost depends on pixel count, not file size; 1024 uses four times the
 ## Verify in Studio
 Unrun. Upload one 4096, one 2048 and one 1024 colour map of a test grid, apply each, and record in this note what resolution is actually displayed on desktop and on a phone.
 
-Related: [[Roblox mesh, rig and texture limits - reference]], [[Guide - Baking AO and normal maps in Blender]], [[Reference - Triangle and texture budgets by asset class]]
+Related: [[Roblox mesh, rig and texture limits - reference]], [[Guide - Baking AO and normal maps in Blender]], Reference - Triangle and texture budgets by asset class (planned)

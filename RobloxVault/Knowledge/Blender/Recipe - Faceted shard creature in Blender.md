@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/api/current/bpy.types.Mesh.html, https://docs.blender.org/api/current/mathutils.html, https://docs.blender.org/api/current/bpy.types.BlendDataObjects.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/surface-appearance.md]
-tags: [blender, creature, shard, low-poly, recipe]
+tags: [blender, creature, shard, low-poly, recipe, brain/blender]
 ---
 # Recipe - Faceted shard creature in Blender
 
@@ -79,6 +79,6 @@ def build_shards(name: str, placements) -> bpy.types.Object:
 - If the creature is skinned, a shard weighted to two bones stretches like rubber.
 
 ## Verify in Studio
-Unrun. Import, apply Neon to `Glow`, and compare front, side and three-quarter screenshots against the reference at thumbnail size ([[Recipe - Headless three-view turnaround render]]). Record real triangle counts here.
+Unrun. Import, apply Neon to `Glow`, and compare front, side and three-quarter screenshots against the reference at thumbnail size (Recipe - Headless three-view turnaround render (planned)). Record real triangle counts here.
 
-Related: [[Style - Faceted shard creatures]], [[Example - Shard creatures]], [[Reference - Triangle and texture budgets by asset class]]
+Related: [[Style - Faceted shard creatures]], [[Example - Shard creatures]], Reference - Triangle and texture budgets by asset class (planned)

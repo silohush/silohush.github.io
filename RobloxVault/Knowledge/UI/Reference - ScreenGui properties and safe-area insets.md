@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ScreenGui.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/LayerCollector.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ScreenInsets.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/SafeAreaCompatibility.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/on-screen-containers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/includes/ui/screen-insets.md]
-tags: [screengui, safe-area, insets, topbar, displayorder]
+tags: [screengui, safe-area, insets, topbar, displayorder, brain/ui]
 ---
 # Reference - ScreenGui properties and safe-area insets
 
@@ -70,4 +70,4 @@ return Layers
 ## Verify in Studio
 Not run. Print `GuiService:GetGuiInset()` and `GetInsetArea` for each enum on a notched phone profile and on console.
 
-Related: [[Reference - Core GUI control and PlayerGui replication]], [[Guide - Mobile-first UI rules]], [[Workflow - UI build]], [[Workflow - UI spec check]]
+Related: Reference - Core GUI control and PlayerGui replication (planned), [[Guide - Mobile-first UI rules]], [[Workflow - UI build]], [[Workflow - UI spec check]]

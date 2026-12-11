@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/importer.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/meshes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/blender.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [studio, importer, mesh, settings]
+tags: [studio, importer, mesh, settings, brain/blender]
 ---
 # Reference - Studio 3D Importer settings
 
@@ -68,4 +68,4 @@ Presets: Studio Default, Last Imported, plus saved ones (Save as new, Set as def
 ## Verify in Studio
 Unrun. Confirm on first use that the option names and defaults above match the installed Studio build, and note any that moved.
 
-Related: [[Reference - Blender to Roblox units, scale and axes]], [[Reference - MeshPart properties and Part vs MeshPart vs Union]], [[Checklist - Blender pre-export and Roblox post-import QA]]
+Related: [[Reference - Blender to Roblox units, scale and axes]], [[Reference - MeshPart properties and Part vs MeshPart vs Union]], Checklist - Blender pre-export and Roblox post-import QA (planned)

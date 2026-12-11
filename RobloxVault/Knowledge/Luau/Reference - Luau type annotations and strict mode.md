@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://luau.org/types/, https://luau.org/types/basic-types/, https://luau.org/types/generics/, https://luau.org/types/object-oriented-programs/, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/luau/type-checking.md]
-tags: [luau, types, strict, modules]
+tags: [luau, types, strict, modules, brain/luau]
 ---
 # Reference - Luau type annotations and strict mode
 
@@ -118,4 +118,4 @@ applySettings(DEFAULTS)
 ## Verify in Studio
 Both blocks pass `luau-analyze --mode=strict` in the standalone Luau tools with the Roblox globals stubbed out; they have not been opened in Studio. On first use, check the Script Analysis window is clean and hover `result.value` to confirm the narrowing.
 
-Related: [[Pattern - Luau metatable classes with typed methods]], [[Guide - ModuleScript structure and require rules]], [[Guide - Luau style guide]], [[Secure remotes checklist]]
+Related: [[Pattern - Luau metatable classes with typed methods]], [[Guide - ModuleScript structure and require rules]], Guide - Luau style guide (planned), [[Secure remotes checklist]]

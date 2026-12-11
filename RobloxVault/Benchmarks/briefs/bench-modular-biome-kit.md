@@ -6,7 +6,7 @@ suite: core
 brief_type: 3d
 title_label: Modular biome kit from a new reference
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Modular biome kit from a new reference
 

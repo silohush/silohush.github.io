@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterPlayer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SpawnLocation.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ForceField.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Humanoid.yaml]
-tags: [obby, jumps, checkpoints, difficulty, platformer]
+tags: [obby, jumps, checkpoints, difficulty, platformer, brain/world]
 ---
 # Recipe - Obby design numbers
 
@@ -82,4 +82,4 @@ Players.RespawnTime = 1.5
 ## Verify in Studio
 Not run. Jump every gap in the table with a default R15 avatar on a phone and record pass rates; confirm the real maximum clearable gap (centre travel plus foot overhang) before using the Expert row.
 
-Related: [[Reference - Scale and metrics in studs]], [[Guide - Interactive map elements]], [[Recipe - Lobby and spawn design]], [[Checklist - Map QA]]
+Related: [[Reference - Scale and metrics in studs]], Guide - Interactive map elements (planned), [[Recipe - Lobby and spawn design]], Checklist - Map QA (planned)

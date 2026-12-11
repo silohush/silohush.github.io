@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/BulkMoveMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Model.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PVInstance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WeldConstraint.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Instance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/CollectionService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md]
-tags: [building, luau, batching, clone, pivot]
+tags: [building, luau, batching, clone, pivot, brain/world]
 ---
 # Technique - Fast building in code
 
@@ -95,7 +95,7 @@ Assemblies that must move as one (a platform with rails, a door with a handle): 
 - Parenting each part directly to Workspace in a loop: thousands of replication packets and `DescendantAdded` events.
 - `task.wait()` inside a builder lets players see and touch a half-built map. Build under ServerStorage or an unparented container and parent chunks last.
 - Tweening or setting CFrame on a Model's parts one by one desyncs them; move the root or use `PivotTo`.
-- Moving an anchored part by CFrame does not carry players standing on it (see [[Guide - Interactive map elements]]).
+- Moving an anchored part by CFrame does not carry players standing on it (see Guide - Interactive map elements (planned)).
 - `BulkMoveTo` with `FireCFrameChanged` skips `Position` and `Orientation` changed signals; scripts listening to those will not react.
 - Clones keep the template's tags and attributes. Clear or overwrite per-instance data such as owner ids.
 - One Model with 10,000 direct children is slow to select and stream; chunk at 200 to 500 parts.
@@ -103,4 +103,4 @@ Assemblies that must move as one (a platform with rails, a door with a handle): 
 ## Verify in Studio
 Not run. Time a 5,000-block build with and without chunking, watch the F9 network tab during the build, and confirm tagged parts are found by `CollectionService:GetTagged`.
 
-Related: [[Reference - Part properties for building]], [[Guide - Map loading and swapping at runtime]], [[Technique - Prop scattering rules]], [[Guide - Workspace organisation and naming]]
+Related: [[Reference - Part properties for building]], Guide - Map loading and swapping at runtime (planned), [[Technique - Prop scattering rules]], Guide - Workspace organisation and naming (planned)

@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/paid-random-items.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PolicyService.yaml]
-tags: [monetization, policy, loot, odds, compliance]
+tags: [monetization, policy, loot, odds, compliance, brain/gameplay]
 ---
 # Reference - Paid random items and PolicyService
 

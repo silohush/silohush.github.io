@@ -4,7 +4,7 @@ type: workflow
 region: ui
 status: implemented on wireframes
 verified: 2026-12-11
-tags: [workflow, ui, brain/occipital]
+tags: [workflow, ui, brain/ui]
 ---
 # Workflow - UI spec check
 

@@ -6,7 +6,7 @@ suite: core
 brief_type: vfx
 title_label: Low-end mobile sandstorm
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Low-end mobile sandstorm
 

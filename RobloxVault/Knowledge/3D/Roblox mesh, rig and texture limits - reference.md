@@ -4,7 +4,7 @@ evidence: docs-read
 title: Roblox mesh, rig and texture limits - reference
 type: reference
 domain: modeling
-tags: [mesh, triangles, skinning, texture, surfaceappearance, limits, export, brain/parietal]
+tags: [mesh, triangles, skinning, texture, surfaceappearance, limits, export, brain/blender]
 difficulty: beginner
 roblox_verified: 2026-12
 tested_in_studio: false

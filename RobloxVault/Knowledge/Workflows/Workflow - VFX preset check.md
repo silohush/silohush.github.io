@@ -4,7 +4,7 @@ type: workflow
 region: vfx
 status: implemented, Luau unverified
 verified: 2026-12-11
-tags: [workflow, vfx, brain/occipital]
+tags: [workflow, vfx, brain/vfx]
 ---
 # Workflow - VFX preset check
 

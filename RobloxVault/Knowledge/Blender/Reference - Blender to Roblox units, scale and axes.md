@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/blender.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/importer.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/physics/units.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/avatar/character-bodies/specifications.md, https://docs.blender.org/api/current/bpy.types.UnitSettings.html, https://docs.blender.org/api/current/bpy.ops.export_scene.html, https://docs.blender.org/manual/en/latest/files/import_export/fbx_legacy.html, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [blender, scale, axes, units, import]
+tags: [blender, scale, axes, units, import, brain/blender]
 ---
 # Reference - Blender to Roblox units, scale and axes
 
@@ -46,4 +46,4 @@ Use the default `-Z Forward, Y Up` for rigs so the file matches the character sp
 ## Verify in Studio
 Nothing here has been run. First import: a 4 x 2 x 1 unit box with an arrow extruded on the -Y face and a bump on +X. Confirm Size reads 4, 1, 2 (X, Y, Z) with Scale Unit Stud, record which way the arrow points (Front face = -Z) for both `-Z` and `Z` forward, and write the result into this note.
 
-Related: [[Reference - Blender FBX export settings for Roblox]], [[Reference - Studio 3D Importer settings]], [[Pitfalls - Blender to Roblox import failures]]
+Related: [[Reference - Blender FBX export settings for Roblox]], [[Reference - Studio 3D Importer settings]], Pitfalls - Blender to Roblox import failures (planned)

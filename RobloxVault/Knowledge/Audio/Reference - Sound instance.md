@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Sound.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/RollOffMode.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/sound/objects.md, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, sound, reference, rolloff]
+tags: [audio, sound, reference, rolloff, brain/audio]
 ---
 # Reference - Sound instance
 

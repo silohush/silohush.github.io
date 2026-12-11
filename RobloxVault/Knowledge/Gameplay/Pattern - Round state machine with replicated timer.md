@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Instance.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [rounds, state-machine, timer, attributes]
+tags: [rounds, state-machine, timer, attributes, brain/gameplay]
 ---
 # Pattern - Round state machine with replicated timer
 
@@ -155,4 +155,4 @@ end
 ## Verify in Studio
 Not run in Studio. The `next` function was run in standalone Luau (not Roblox) through every transition, including the under-populated Loading fallback. In Studio, start a 2-player local server test, join a third client during Playing and confirm it shows the right phase and remaining time and is not counted as alive.
 
-Related: [[Reference - Humanoid essentials]], [[Reference - Remote and bindable events]], [[Pattern - Soft shutdown and server updates]]
+Related: Reference - Humanoid essentials (planned), [[Reference - Remote and bindable events]], Pattern - Soft shutdown and server updates (planned)

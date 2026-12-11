@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/developer-console.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/optimization/memory-usage.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/optimization/scriptprofiler.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/microprofiler/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/microprofiler/use-microprofiler.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/identify.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Stats.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [performance, profiler, memory, console, stats]
+tags: [performance, profiler, memory, console, stats, brain/studio]
 ---
 # Reference - Developer Console and performance tools
 

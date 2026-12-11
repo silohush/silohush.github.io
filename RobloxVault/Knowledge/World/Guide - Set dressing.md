@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/performance-optimization/improve.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml]
-tags: [set-dressing, props, composition, storytelling, density]
+tags: [set-dressing, props, composition, storytelling, density, brain/world]
 ---
 # Guide - Set dressing
 
@@ -62,4 +62,4 @@ tags: [set-dressing, props, composition, storytelling, density]
 ## Verify in Studio
 Not applied to a map yet. After dressing, compare route times against the blockout, check the open-floor share from a top-down screenshot, and measure draw calls in the densest view.
 
-Related: [[Technique - Prop scattering rules]], [[Guide - Blockout to art pass process]], [[Guide - Guiding the player without UI]], [[Recipe - Biome kits]]
+Related: [[Technique - Prop scattering rules]], [[Guide - Blockout to art pass process]], Guide - Guiding the player without UI (planned), [[Recipe - Biome kits]]

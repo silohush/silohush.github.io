@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/UDim2.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiObject.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AutomaticSize.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/position-and-size.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/ui/size-modifiers.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/cross-platform.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiService.yaml]
-tags: [udim2, layout, responsive, anchorpoint, viewport]
+tags: [udim2, layout, responsive, anchorpoint, viewport, brain/ui]
 ---
 # Reference - UDim2 scale offset and responsive layout
 

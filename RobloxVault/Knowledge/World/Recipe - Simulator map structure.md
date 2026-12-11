@@ -5,7 +5,7 @@ region: world
 status: assumption
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/StarterPlayer.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/workspace/streaming/index.md]
-tags: [simulator, hub, zones, layout, progression]
+tags: [simulator, hub, zones, layout, progression, brain/world]
 ---
 # Recipe - Simulator map structure
 
@@ -80,4 +80,4 @@ CollectionService:GetInstanceAddedSignal("ZoneGate"):Connect(onGate)
 ## Verify in Studio
 Not built or played. Time the loop, check gate price text at 60 studs on a phone, and confirm the next zone's landmark is visible from the hub.
 
-Related: [[Recipe - Lobby and spawn design]], [[Recipe - Biome kits]], [[Guide - Interactive map elements]], [[Guide - Workspace organisation and naming]]
+Related: [[Recipe - Lobby and spawn design]], [[Recipe - Biome kits]], Guide - Interactive map elements (planned), Guide - Workspace organisation and naming (planned)

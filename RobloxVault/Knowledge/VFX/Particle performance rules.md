@@ -4,7 +4,7 @@ evidence: docs-read
 title: Particle performance rules
 type: checklist
 domain: vfx
-tags: [performance, particles, mobile, vfx, brain/occipital]
+tags: [performance, particles, mobile, vfx, brain/vfx]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

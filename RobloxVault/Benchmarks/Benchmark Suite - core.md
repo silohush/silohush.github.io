@@ -4,7 +4,7 @@ type: suite
 region: benchmarks
 status: implemented
 verified: 2026-12-11
-tags: [benchmark, brain/frontal]
+tags: [benchmark, brain/process]
 ---
 # Benchmark Suite - core
 

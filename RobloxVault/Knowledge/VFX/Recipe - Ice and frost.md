@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/Material.yaml]
-tags: [vfx, ice, frost, crystal, tween]
+tags: [vfx, ice, frost, crystal, tween, brain/vfx]
 ---
 # Recipe - Ice and frost
 
@@ -111,7 +111,7 @@ end
 
 return Ice
 ```
-Freeze status on a character: one Highlight with FillColor 150,215,255, FillTransparency 0.55, OutlineColor white, plus a looping mist emitter (Rate 4) on the root part. See [[Reference - Highlight]].
+Freeze status on a character: one Highlight with FillColor 150,215,255, FillTransparency 0.55, OutlineColor white, plus a looping mist emitter (Rate 4) on the root part. See Reference - Highlight (planned).
 
 ## Pitfalls
 - Crystals are visual. If they must block movement, the server owns a separate invisible collider; do not make client-only parts collidable.
@@ -123,4 +123,4 @@ Freeze status on a character: one Highlight with FillColor 150,215,255, FillTran
 ## Verify in Studio
 Not run. Check the spike base stays on the ground during growth, lean direction points outward, the look on snow (216,226,234) and dark stone, and that the second shard burst fires at 1.7 s.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Technique - Mesh-based VFX]], [[Technique - Crystal glow]], [[Workflow - VFX preset check]], [[Technique - Attack telegraphs]]
+Related: [[Pattern - VfxKit emitter spec builder]], Technique - Mesh-based VFX (planned), [[Technique - Crystal glow]], [[Workflow - VFX preset check]], Technique - Attack telegraphs (planned)

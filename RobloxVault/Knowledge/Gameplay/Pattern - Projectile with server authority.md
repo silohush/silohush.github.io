@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/RaycastParams.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RunService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [combat, projectile, raycast, lag-compensation]
+tags: [combat, projectile, raycast, lag-compensation, brain/gameplay]
 ---
 # Pattern - Projectile with server authority
 
@@ -150,4 +150,4 @@ end)
 ## Verify in Studio
 Not run in Studio. `Ballistics` was run in standalone Luau (not Roblox) with a stand-in Vector3: 240 steps of 1/60 s and 7 uneven steps both matched `positionAt` to within 1e-6 studs. In Studio, confirm the visual and the server hit agree on a long arc and with simulated latency.
 
-Related: [[Reference - Spatial queries and collision groups]], [[Pattern - Melee hitbox server validated]], [[Checklist - Anti-exploit sanity checks by system]]
+Related: [[Reference - Spatial queries and collision groups]], [[Pattern - Melee hitbox server validated]], Checklist - Anti-exploit sanity checks by system (planned)

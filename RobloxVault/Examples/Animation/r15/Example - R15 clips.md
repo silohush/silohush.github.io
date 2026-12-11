@@ -4,7 +4,7 @@ type: example
 region: animation
 status: checked off-engine
 verified: 2026-12-11
-tags: [brain/cerebellum]
+tags: [brain/animation]
 ---
 # Example - R15 clips
 

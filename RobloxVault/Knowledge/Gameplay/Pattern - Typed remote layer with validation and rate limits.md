@@ -5,7 +5,7 @@ region: gameplay
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/events/remote.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RemoteEvent.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/RemoteFunction.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/scripting/security/security-tactics.md]
-tags: [remotes, validation, rate-limit, security]
+tags: [remotes, validation, rate-limit, security, brain/gameplay]
 ---
 # Pattern - Typed remote layer with validation and rate limits
 
@@ -234,4 +234,4 @@ local ok, info = Net.invoke("BuyItem", "Sword", 1)
 ## Verify in Studio
 Not run in Studio. The token bucket and the checks were run in standalone Luau with a stubbed environment (burst, refill, NaN and range cases). In Studio check: the `Remotes` folder appears before the first client `require`; a spam loop of 100 calls gets through only `burst` times; a wrong-typed call returns `false, "rejected"`.
 
-Related: [[Reference - Remote and bindable events]], [[Secure remotes checklist]], [[Checklist - Anti-exploit sanity checks by system]]
+Related: [[Reference - Remote and bindable events]], [[Secure remotes checklist]], Checklist - Anti-exploit sanity checks by system (planned)

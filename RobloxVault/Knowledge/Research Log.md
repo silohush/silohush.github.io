@@ -4,7 +4,7 @@ type: log
 region: process
 status: living
 verified: 2026-12-11
-tags: [research, brain/temporal]
+tags: [research, brain/memory]
 ---
 # Research Log
 

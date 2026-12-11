@@ -4,7 +4,7 @@ evidence: docs-read
 title: Recipe - Waterfall (beams plus particles)
 type: recipe
 domain: vfx
-tags: [waterfall, beam, particleemitter, environment, recipe, brain/occipital]
+tags: [waterfall, beam, particleemitter, environment, recipe, brain/vfx]
 difficulty: intermediate
 roblox_verified: 2026-12
 tested_in_studio: false

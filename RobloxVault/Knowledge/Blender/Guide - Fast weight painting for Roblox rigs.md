@@ -5,7 +5,7 @@ region: blender
 status: docs-read
 verified: 2026-12-11
 sources: [https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/editing.html, https://docs.blender.org/api/current/bpy.ops.object.html, https://docs.blender.org/api/current/bpy.types.ToolSettings.html, https://docs.blender.org/api/current/bpy.types.MeshVertex.html, https://docs.blender.org/api/current/bpy.types.VertexGroupElement.html, https://docs.blender.org/api/current/bpy.types.VertexGroup.html, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/specifications.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/art/modeling/skin-a-simple-mesh.md]
-tags: [blender, weights, skinning, rigging]
+tags: [blender, weights, skinning, rigging, brain/blender]
 ---
 # Guide - Fast weight painting for Roblox rigs
 
@@ -73,4 +73,4 @@ def cleanup_weights(obj: bpy.types.Object) -> None:
 ## Verify in Studio
 Unrun. Import, open the Animation Editor, rotate each joint to the same stress pose and compare with Blender; any difference points at influence limits or dropped bones.
 
-Related: [[Guide - Rigging in Blender for Roblox skinned meshes]], [[Guide - Blender animation export to Roblox]], [[Checklist - Blender pre-export and Roblox post-import QA]]
+Related: [[Guide - Rigging in Blender for Roblox skinned meshes]], Guide - Blender animation export to Roblox (planned), Checklist - Blender pre-export and Roblox post-import QA (planned)

@@ -4,11 +4,11 @@ type: hub
 region: lighting
 status: generated
 verified: 2026-12-11
-tags: [hub, vfx]
+tags: [hub, vfx, brain/vfx]
 ---
 # Hub - VFX
 
-Particles, beams, trails, camera feel, lighting and post effects. **29 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Particles, beams, trails, camera feel, lighting and post effects. **31 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `vfx-build`.
@@ -45,9 +45,13 @@ Particles, beams, trails, camera feel, lighting and post effects. **29 notes.** 
 - [[Recipe - Shockwave ground ring]] `docs-read` - a slam, landing or explosion needs an expanding ring flat on the ground plus dust pushed outward.
 - [[Recipe - Smoke dust and fog puffs]] `docs-read` - footsteps, landings, chimneys, vents or low ground fog need soft, lit, non-glowing particles.
 - [[Recipe - Sword slash arc]] `docs-read` - a melee swing needs a readable arc, a blade trail and contact sparks timed to the hit frame.
-- [[Recipe - Water splash ripple drip bubbles]] `docs-read` - something enters water (splash and ripples), water drips from a ceiling or pipe, or bubbles rise underwater. Complements [[Recipe - Waterfall]].
+- [[Recipe - Water splash ripple drip bubbles]] `docs-read` - something enters water (splash and ripples), water drips from a ceiling or pipe, or bubbles rise underwater. Complements Recipe - Waterfall.
 - [[Recipe - Waterfall]] `docs-read`
 - [[Technique - Pulsing glow]] `docs-read`
+
+## Techniques
+- [[Technique - Camera shake and hit-stop]] `docs-read` - hits, explosions and reveals need weight: camera shake, a short animation freeze, a screen flash and an FOV punch, all respecting accessibility set
+- [[Technique - Flipbook particles and texture design]] `docs-read` - authoring particle textures (dot, spark, ring, smoke, shard) or an animated sprite sheet, and wiring the flipbook properties.
 
 ## Checklists
 - [[Particle performance rules]] `docs-read`

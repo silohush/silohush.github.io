@@ -5,7 +5,7 @@ region: world
 status: docs-read
 verified: 2026-12-11
 sources: [Tools/data/roblox_api.json (Studio 0.750 API dump), https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/solid-modeling.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/models.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/parts/meshes.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/pivot-tools.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/align-tool.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/studio/explorer.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GeometryService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/CollisionFidelity.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/RenderFidelity.yaml]
-tags: [studio, solid-modelling, pivot, collision, meshes]
+tags: [studio, solid-modelling, pivot, collision, meshes, brain/world]
 ---
 # Guide - Studio building toolkit and solid modelling
 

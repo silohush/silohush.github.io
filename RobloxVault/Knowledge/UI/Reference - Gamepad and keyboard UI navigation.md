@@ -5,7 +5,7 @@ region: ui
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiObject.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiBase2d.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/SelectionBehavior.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/PlayerGui.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/input/gamepad.md, "Tools/data/roblox_api.json (Studio 0.750 API dump)"]
-tags: [gamepad, navigation, selection, focus, console]
+tags: [gamepad, navigation, selection, focus, console, brain/ui]
 ---
 # Reference - Gamepad and keyboard UI navigation
 
@@ -103,4 +103,4 @@ Bind cancel separately: ButtonB closes the top menu (see [[Reference - Input det
 ## Verify in Studio
 Not run. Use the Controller Emulator: reach every control with the D-pad only, open and close each menu twice, confirm focus returns.
 
-Related: [[Reference - Buttons and GuiButton input]], [[Checklist - UI QA across devices]], [[Workflow - UI spec check]]
+Related: [[Reference - Buttons and GuiButton input]], Checklist - UI QA across devices (planned), [[Workflow - UI spec check]]

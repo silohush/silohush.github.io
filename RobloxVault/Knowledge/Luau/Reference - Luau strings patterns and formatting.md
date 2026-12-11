@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/string.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/utf8.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/luau/strings.md, https://luau.org/performance/]
-tags: [luau, strings, patterns, format, utf8]
+tags: [luau, strings, patterns, format, utf8, brain/luau]
 ---
 # Reference - Luau strings patterns and formatting
 

@@ -4,7 +4,7 @@ evidence: docs-read
 title: TweenService and easing - reference
 type: reference
 domain: animation
-tags: [tweenservice, tweeninfo, easing, playbackstate, vfx, brain/occipital]
+tags: [tweenservice, tweeninfo, easing, playbackstate, vfx, brain/vfx]
 difficulty: beginner
 roblox_verified: 2026-12
 tested_in_studio: false

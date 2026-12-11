@@ -5,7 +5,7 @@ region: studio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/promotion/content-ratings.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/publishing/kids-and-select.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/paid-random-items.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/monetization/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/promotion/social-media-links.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/production/promotion/experience-notifications.md, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [policy, safety, maturity, compliance, design]
+tags: [policy, safety, maturity, compliance, design, brain/studio]
 ---
 # Reference - Content maturity and safety rules for design
 
@@ -62,7 +62,7 @@ The attribute only drives which shop UI the client shows; the server must check 
 
 ## Design rules that follow
 - Choose the target rating first, then cut content to fit it. A horror game aiming at Mild cannot have realistic blood.
-- An egg or crate shop needs an odds screen in the first build, not after launch ([[Guide - Genre template RNG collect and upgrade]]).
+- An egg or crate shop needs an odds screen in the first build, not after launch (Guide - Genre template RNG collect and upgrade (planned)).
 - No slot machines, roulette or card betting as playable features, even with free currency.
 - Text chat alternatives, free drawing and user-made signs are user-generated content: they need text filtering (through `TextService`; recall, unchecked here) and raise the rating questions.
 - Trading systems must honour `IsPaidItemTradingAllowed`.
@@ -76,4 +76,4 @@ The attribute only drives which shop UI the client shows; the server must check 
 ## Verify in Studio
 Nothing here has been run. `GetPolicyInfoForPlayerAsync` results differ by region and account age; test with the Player Emulator's region setting.
 
-Related: [[Checklist - Publishing an experience]], [[Guide - Monetisation design within Roblox rules]], [[Guide - Retention systems and their costs]]
+Related: [[Checklist - Publishing an experience]], Guide - Monetisation design within Roblox rules (planned), Guide - Retention systems and their costs (planned)

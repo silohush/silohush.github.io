@@ -4,7 +4,7 @@ type: style
 region: styles
 status: observed-from-references
 verified: 2026-12-11
-tags: [style, voxel, snow, map, brain/occipital]
+tags: [style, voxel, snow, map, brain/styles]
 ---
 # Style - Voxel snow biome
 

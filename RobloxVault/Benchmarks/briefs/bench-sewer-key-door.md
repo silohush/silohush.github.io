@@ -6,7 +6,7 @@ suite: core
 brief_type: world
 title_label: Procedural sewer with a locked door
 status: written
-tags: [brain/frontal]
+tags: [brain/process]
 ---
 # Procedural sewer with a locked door
 

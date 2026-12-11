@@ -4,7 +4,7 @@ type: workflow
 region: process
 status: implemented, run
 verified: 2026-12-11
-tags: [workflow, process, brain/frontal]
+tags: [workflow, process, brain/process]
 ---
 # Workflow - Vault operations
 

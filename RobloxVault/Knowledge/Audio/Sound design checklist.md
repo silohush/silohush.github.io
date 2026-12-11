@@ -4,7 +4,7 @@ type: checklist
 region: audio
 status: assumption
 verified: 2026-12-11
-tags: [audio, sfx, mix, brain/temporal]
+tags: [audio, sfx, mix, brain/audio]
 ---
 # Sound design checklist
 

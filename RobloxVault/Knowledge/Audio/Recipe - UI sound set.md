@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiButton.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GuiObject.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, ui, recipe, sfx, feedback]
+tags: [audio, ui, recipe, sfx, feedback, brain/audio]
 ---
 # Recipe - UI sound set
 
@@ -109,7 +109,7 @@ end)
 - A ScreenGui with `ResetOnSpawn` recreates its buttons on respawn. `DescendantAdded` rebinds them; connections on the destroyed buttons are released with them.
 - Do not play the purchase sound on the click. A failed or cancelled purchase must not sound like success.
 - Loud, bright UI sounds are the first thing players mute. Keep the whole set under the gameplay SFX level ([[Reference - Loudness targets and mix levels]]).
-- Pair with haptics through `GuiButton.HoverHapticEffect` and `PressHapticEffect` ([[Guide - Pairing sound with haptics and VFX]]).
+- Pair with haptics through `GuiButton.HoverHapticEffect` and `PressHapticEffect` (Guide - Pairing sound with haptics and VFX (planned)).
 
 ## Verify in Studio
 Not run in Studio. Static checks only. First run: test mouse, touch and gamepad navigation, and listen to twenty fast clicks in a row for fatigue.

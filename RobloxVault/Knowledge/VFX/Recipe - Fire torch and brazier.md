@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/environment/global-wind.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/math.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Lighting.yaml]
-tags: [vfx, fire, torch, light, flicker]
+tags: [vfx, fire, torch, light, flicker, brain/vfx]
 ---
 # Recipe - Fire torch and brazier
 
@@ -123,10 +123,10 @@ end)
 - Flicker on the server replicates a property change per light per tick to every player. Run it on clients only.
 - Flicker amplitude above about 35 percent reads as a strobe and is uncomfortable; keep it subtle.
 - With StreamingEnabled, lights stream in and out; the tag signals handle that. Do not cache lights at startup only.
-- Many overlapping lights cost more than the particles. See [[Reference - Light sources and mobile light budget]].
+- Many overlapping lights cost more than the particles. See Reference - Light sources and mobile light budget (planned).
 - A flame texture with a hard edge shows popping as particles spawn. Use the transparency ramp that starts at 0.3 and soft-edged art.
 
 ## Verify in Studio
 Not run. Place 30 torches: check frame time at Editor Quality Level 1, that flames lean with `Workspace.GlobalWind` only via embers and smoke, and that flicker looks like fire, not a strobe.
 
-Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], [[Reference - Light sources and mobile light budget]], [[Recipe - Explosion]], [[Particle performance rules]]
+Related: [[Pattern - VfxKit emitter spec builder]], [[Recipe - Smoke dust and fog puffs]], Reference - Light sources and mobile light budget (planned), [[Recipe - Explosion]], [[Particle performance rules]]

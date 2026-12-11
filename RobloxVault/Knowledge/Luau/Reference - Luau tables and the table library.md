@@ -5,7 +5,7 @@ region: luau
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/table.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/luau/tables.md, https://luau.org/performance/, https://luau.org/syntax/]
-tags: [luau, tables, arrays, library]
+tags: [luau, tables, arrays, library, brain/luau]
 ---
 # Reference - Luau tables and the table library
 

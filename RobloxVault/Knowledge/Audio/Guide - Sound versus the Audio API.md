@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/audio/objects.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/sound/index.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SoundService.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AudioPlayer.yaml, Tools/data/roblox_api.json (Studio 0.750 API dump)]
-tags: [audio, audio-api, sound, migration, guide]
+tags: [audio, audio-api, sound, migration, guide, brain/audio]
 ---
 # Guide - Sound versus the Audio API
 

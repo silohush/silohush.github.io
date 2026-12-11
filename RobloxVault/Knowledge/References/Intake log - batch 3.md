@@ -4,7 +4,7 @@ evidence: docs-read
 title: Reference intake log - batch 3 (creature roster)
 type: index
 domain: modeling
-tags: [references, creatures, pets, bosses, shard-style, intake, brain/temporal]
+tags: [references, creatures, pets, bosses, shard-style, intake, brain/memory]
 difficulty: beginner
 roblox_verified: 2026-12
 sources: [user-supplied renders, 2026-12-11]

@@ -4,7 +4,7 @@ evidence: docs-read
 title: Animation Editor and publishing - reference
 type: reference
 domain: animation
-tags: [animation-editor, publishing, keyframes, looping, roblox-docs, brain/cerebellum]
+tags: [animation-editor, publishing, keyframes, looping, roblox-docs, brain/animation]
 difficulty: beginner
 roblox_verified: 2026-12
 tested_in_studio: false

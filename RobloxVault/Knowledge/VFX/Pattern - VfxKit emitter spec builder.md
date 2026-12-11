@@ -5,7 +5,7 @@ region: vfx
 status: docs-read
 verified: 2026-12-11
 sources: ["Tools/data/roblox_api.json (Studio 0.750 API dump)", https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/effects/particle-emitters.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Debris.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/NumberSequence.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/datatypes/ColorSequence.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/TweenService.yaml]
-tags: [vfx, particleemitter, module, builder]
+tags: [vfx, particleemitter, module, builder, brain/vfx]
 ---
 # Pattern - VfxKit emitter spec builder
 
@@ -174,7 +174,7 @@ return VfxKit
 Layer shape used by every recipe: `name = { count = 12, delay = 0.03, props = { Lifetime = NumberRange.new(0.2, 0.4), ... } }`. Layers without `count` are continuous: set `Rate` in props and toggle `Enabled`.
 
 ## Pitfalls
-- `oneShot` waits one frame because an `Emit` in the same frame the emitter is created can produce nothing (recall, community reports). The pooled path in [[Pattern - VFX replication and pooling]] has no such delay; use it for anything that fires often.
+- `oneShot` waits one frame because an `Emit` in the same frame the emitter is created can produce nothing (recall, community reports). The pooled path in Pattern - VFX replication and pooling (planned) has no such delay; use it for anything that fires often.
 - `life` must cover the longest `delay` plus the longest `Lifetime.Max`, or particles vanish when the attachment is destroyed.
 - The host part sits at the origin. If off-screen culling by parent bounds shows up, parent the attachment to a nearby part instead (not verified either way).
 - Never run this on the server: emitters created there replicate to every client and cost network and server time.
@@ -182,4 +182,4 @@ Layer shape used by every recipe: `name = { count = 12, delay = 0.03, props = { 
 ## Verify in Studio
 Not run. Check that a `oneShot` burst appears on the first call, that `VfxKit.scale = 0.35` visibly thins a burst, and that no `VfxHost` attachments remain after effects end.
 
-Related: [[ParticleEmitter - property reference]], [[Pattern - VFX replication and pooling]], [[Workflow - VFX preset check]], [[Particle performance rules]]
+Related: [[ParticleEmitter - property reference]], Pattern - VFX replication and pooling (planned), [[Workflow - VFX preset check]], [[Particle performance rules]]

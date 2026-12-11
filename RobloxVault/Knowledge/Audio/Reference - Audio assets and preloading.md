@@ -5,7 +5,7 @@ region: audio
 status: docs-read
 verified: 2026-12-11
 sources: [https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/audio/assets.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/projects/assets/privacy.md, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ContentProvider.yaml, https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AssetFetchStatus.yaml]
-tags: [audio, assets, upload, preload, reference]
+tags: [audio, assets, upload, preload, reference, brain/audio]
 ---
 # Reference - Audio assets and preloading
 
@@ -76,4 +76,4 @@ print(`audio preload: {done} requested, {failed} failed`)
 ## Verify in Studio
 Not run. On first use confirm: a group-owned experience can load a group-uploaded sound in a live server, and the preload callback count matches the list length.
 
-Related: [[Workflow - Audio synthesis]], [[Checklist - Audio performance and accessibility]], [[Reference - Sound instance]]
+Related: [[Workflow - Audio synthesis]], Checklist - Audio performance and accessibility (planned), [[Reference - Sound instance]]

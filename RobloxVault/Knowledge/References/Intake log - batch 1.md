@@ -4,7 +4,7 @@ evidence: docs-read
 title: Reference intake log - batch 1
 type: index
 domain: tools
-tags: [references, intake, animation, ui, map, vfx, brain/temporal]
+tags: [references, intake, animation, ui, map, vfx, brain/memory]
 difficulty: beginner
 roblox_verified: 2026-12
 sources: [user-supplied screenshots and clips, 2026-12-11]

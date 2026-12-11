@@ -4,7 +4,7 @@ evidence: docs-read
 title: Pipeline - Video to animation
 type: pattern
 domain: animation
-tags: [animation-capture, video, mocap, comparison, draft, brain/cerebellum]
+tags: [animation-capture, video, mocap, comparison, draft, brain/animation]
 difficulty: advanced
 roblox_verified: 2026-12
 tested_in_studio: false
