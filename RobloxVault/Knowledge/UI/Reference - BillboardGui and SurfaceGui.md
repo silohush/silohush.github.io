@@ -65,7 +65,7 @@ function WorldUi.nameplate(character: Model, text: string, color: Color3): Billb
 	label.Text = text
 	label.TextColor3 = color
 	label.TextScaled = true
-	label.FontFace = Font.fromEnum(Enum.Font.GothamBold)
+	label.FontFace = Font.fromName("Montserrat", Enum.FontWeight.Bold)
 	label.AutoLocalize = false -- player names must not be translated
 	label.Parent = gui
 	local stroke = Instance.new("UIStroke")
@@ -90,9 +90,12 @@ local function take(): BillboardGui
 	label.Size = UDim2.fromScale(1, 1)
 	label.BackgroundTransparency = 1
 	label.TextSize = 26
-	label.FontFace = Font.fromEnum(Enum.Font.GothamBlack)
+	label.FontFace = Font.fromName("Montserrat", Enum.FontWeight.Heavy)
 	label.Parent = gui
-	Instance.new("UIStroke").Parent = label
+	local stroke = Instance.new("UIStroke")
+	stroke.Name = "Stroke"
+	stroke.Thickness = 2
+	stroke.Parent = label
 	return gui
 end
 
@@ -103,14 +106,18 @@ function WorldUi.damage(part: BasePart, amount: number, crit: boolean?)
 	label.TextColor3 = if crit then Color3.fromRGB(255, 214, 64) else Color3.new(1, 1, 1)
 	label.TextSize = if crit then 34 else 26
 	label.TextTransparency = 0
+	local stroke = label:FindFirstChild("Stroke") :: UIStroke
+	stroke.Transparency = 0
 	gui.StudsOffsetWorldSpace = Vector3.new((math.random() - 0.5) * 2, 2, 0)
 	gui.Adornee = part
 	gui.Parent = Players.LocalPlayer:WaitForChild("PlayerGui")
 
 	local rise = TweenInfo.new(0.7, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
 	TweenService:Create(gui, rise, { StudsOffsetWorldSpace = gui.StudsOffsetWorldSpace + Vector3.new(0, 3, 0) }):Play()
-	TweenService:Create(label, TweenInfo.new(0.3), { TextTransparency = 1 }):Play() -- replaced below
-	local fade = TweenService:Create(label, TweenInfo.new(0.25, Enum.EasingStyle.Linear, Enum.EasingDirection.In, 0, false, 0.45), { TextTransparency = 1 })
+	-- fade in the last 0.25 s (delay 0.45 s); the stroke needs its own tween
+	local late = TweenInfo.new(0.25, Enum.EasingStyle.Linear, Enum.EasingDirection.In, 0, false, 0.45)
+	local fade = TweenService:Create(label, late, { TextTransparency = 1 })
+	TweenService:Create(stroke, late, { Transparency = 1 }):Play()
 	fade:Play()
 	fade.Completed:Once(function()
 		gui.Adornee = nil
@@ -127,10 +134,10 @@ return WorldUi
 - Hundreds of live BillboardGuis are expensive; pool them, cap concurrent numbers (about 20), merge rapid hits.
 - `AlwaysOnTop` nameplates show through walls and reveal hidden players.
 - Scale-sized billboards become unreadable far away and huge up close; pixel-sized ones clutter at distance. Use `MaxDistance` either way.
-- The stroke on a faded label stays visible unless its `Transparency` is tweened as well.
+- A UIStroke on a fading label stays visible unless its `Transparency` is tweened as well (done above).
 - Player-typed text on a sign must be filtered and must not become a chat channel; see [[Reference - Text labels fonts and rich text]].
 
 ## Verify in Studio
-Not run. Check the three defaults that disagree between docs and dump, and that the fade also hides the UIStroke.
+Not run. Check the three defaults that disagree between docs and dump, and whether the stroke fade is needed or follows TextTransparency.
 
 Related: [[Reference - Text labels fonts and rich text]], [[Reference - UI performance]], [[Reference - ScreenGui properties and safe-area insets]], [[Guide - UI accessibility and localisation]]
