@@ -12,7 +12,7 @@ tags: [plugin, studio, tooling, automation]
 **Use when:** a repeated Studio chore deserves a toolbar button or a docked panel instead of a command bar paste.
 
 ## Key facts
-- A plugin is a Script (with child modules) that Studio runs with plugin security. The global `plugin` is the `Plugin` object. It runs in Edit mode and again in each test data model unless you return early.
+- A plugin is a Script (with child modules) that Studio runs with plugin security. The global `plugin` is the `Plugin` object. It runs in Edit mode and again in each test data model unless you return early (recall).
 - Toolbar: `plugin:CreateToolbar(name)` then `toolbar:CreateButton(buttonId, tooltip, iconname, text?)` returns a `PluginToolbarButton` with the `Click` event, `SetActive(bool)`, `Enabled`, and `ClickableWhenViewportHidden`.
 - Panel: `plugin:CreateDockWidgetPluginGuiAsync(pluginGuiId, info)` yields and returns a `DockWidgetPluginGui`. The older `CreateDockWidgetPluginGui` is deprecated.
 - `DockWidgetPluginGuiInfo.new(initialDockState, initialEnabled, overrideSavedEnabled, floatingXSize, floatingYSize, minWidth, minHeight)`. Defaults: `Enum.InitialDockState.Right`, false, false, 0, 0, 0, 0. Dock states: Top, Bottom, Left, Right, Float.
@@ -100,7 +100,7 @@ end)
 - Calling the deprecated `CreateDockWidgetPluginGui`, or creating a second widget with the same id.
 - Forgetting the Edit-mode guard: the plugin then also runs in every test session and can edit the temporary test copy.
 - Plugins can read and change the whole place and call HTTP with permission. Install only reviewed plugins; a third-party plugin is an attack surface.
-- `plugin` is nil in ModuleScripts; pass it in from the main Script.
+- `plugin` is nil in ModuleScripts (recall); pass it in from the main Script.
 - Button ids and widget ids must stay stable or saved layouts and shortcuts are lost.
 
 ## Verify in Studio
