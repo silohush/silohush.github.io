@@ -1,0 +1,29 @@
+{
+ "checks": {
+  "joint_limits": true,
+  "speed_readable": true,
+  "feet_on_ground": true,
+  "feet_do_not_slide": true,
+  "times_increasing": true,
+  "anticipation_before_strike": true,
+  "marker_on_impact": true,
+  "hold_after_impact": true
+ },
+ "metrics": {
+  "max_angular_speed_deg_s": 1100,
+  "foot_height_error_studs": 0.0,
+  "foot_drift_studs": 0.0,
+  "strike_segment": [
+   0.42,
+   0.52
+  ],
+  "impact_time": 0.52
+ },
+ "limit_violations": [],
+ "pass": true,
+ "played_in_studio": false,
+ "before_root_fit": {
+  "foot_height_error_studs": 0.596,
+  "foot_drift_studs": 0.177
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "name": "pine_autumn_5",
+ "size": [
+  28,
+  40,
+  28
+ ],
+ "voxel_studs": 0.5,
+ "palette": {
+  "leaf": "#e08a2e",
+  "leaf2": "#c9601f",
+  "cap": "#f6d36b",
+  "trunk": "#6b4a35",
+  "rock": "#8d8a86",
+  "rock2": "#74716e",
+  "glow": "#ffd36b"
+ },
+ "emissive": [
+  "glow"
+ ],
+ "parts": [
+  {
+   "shape": "capsule",
+   "a": [
+    14,
+    0,
+    14
+   ],
+   "b": [
+    14,
+    12,
+    14
+   ],
+   "r": [
+    2.2,
+    1.6
+   ],
+   "color": "trunk"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    14,
+    9,
+    14
+   ],
+   "b": [
+    14,
+    17,
+    14
+   ],
+   "r": [
+    9,
+    1.2
+   ],
+   "color": "leaf"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    14,
+    16,
+    14
+   ],
+   "b": [
+    14,
+    24,
+    14
+   ],
+   "r": [
+    7.5,
+    1.2
+   ],
+   "color": "leaf"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    14,
+    23,
+    14
+   ],
+   "b": [
+    14,
+    31,
+    14
+   ],
+   "r": [
+    6,
+    1.2
+   ],
+   "color": "leaf"
+  },
+  {
+   "shape": "capsule",
+   "a": [
+    14,
+    29,
+    14
+   ],
+   "b": [
+    14,
+    37,
+    14
+   ],
+   "r": [
+    4.2,
+    1.2
+   ],
+   "color": "leaf"
+  }
+ ],
+ "paint": [
+  {
+   "rule": "speckle",
+   "on": [
+    "leaf"
+   ],
+   "color": "leaf2",
+   "p": 0.3,
+   "seed": 5
+  },
+  {
+   "rule": "speckle",
+   "on": [
+    "rock"
+   ],
+   "color": "rock2",
+   "p": 0.3,
+   "seed": 5
+  },
+  {
+   "rule": "top",
+   "on": [
+    "leaf",
+    "leaf2",
+    "rock",
+    "rock2"
+   ],
+   "color": "cap",
+   "p": 0.75,
+   "seed": 6
+  }
+ ]
+}

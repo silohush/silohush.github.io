@@ -23,4 +23,8 @@ All scripts are in `Tools/`, run with `python3`. Missing dependencies: `pip inst
 | `map_blockout.py` | maps | [[Workflow - Map blockout]] |
 | `lua_test.py` | Lua logic tests | [[Workflow - Gameplay logic tests]] |
 | `new_project.py`, `learn.py`, `benchmark.py` | jobs, lessons, benchmarks | [[Workflow - Vault operations]] |
+| `voxel_forge.py` | voxel creatures and props | [[Workflow - Voxel forge]] |
+| `runway_map.py` | runway biome maps | [[Workflow - Runway biome map]] |
+| `ui_build.py` | UI Luau and mocks | [[Workflow - UI build]] |
+| `anim_pose.py` | R15 keyframe animation | [[Workflow - R15 pose animation]] |
 | `brain.py` | Obsidian brain graph, canvas, preview | [[Brain Map]] |

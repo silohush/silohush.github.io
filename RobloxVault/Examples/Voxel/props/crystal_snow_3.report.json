@@ -1,0 +1,28 @@
+{
+ "name": "crystal_snow_3",
+ "voxels": 1297,
+ "triangles": 1208,
+ "parts_if_built_from_parts": 286,
+ "extent_studs": [
+  10.5,
+  12.0,
+  9.0
+ ],
+ "colours_used": [
+  "cap",
+  "glow",
+  "rock",
+  "rock2"
+ ],
+ "checks": {
+  "triangles_within_20000": true,
+  "touches_ground": true,
+  "palette_at_most_10": true,
+  "has_glow_accent": true,
+  "roughly_symmetric": false,
+  "single_piece": true
+ },
+ "stray_voxels_removed": 0,
+ "pass": false,
+ "imported_in_studio": false
+}

@@ -1,0 +1,27 @@
+{
+ "name": "bush_snow_3",
+ "voxels": 855,
+ "triangles": 994,
+ "parts_if_built_from_parts": 367,
+ "extent_studs": [
+  8.0,
+  5.5,
+  5.5
+ ],
+ "colours_used": [
+  "cap",
+  "leaf",
+  "leaf2"
+ ],
+ "checks": {
+  "triangles_within_20000": true,
+  "touches_ground": true,
+  "palette_at_most_10": true,
+  "has_glow_accent": false,
+  "roughly_symmetric": false,
+  "single_piece": true
+ },
+ "stray_voxels_removed": 0,
+ "pass": false,
+ "imported_in_studio": false
+}

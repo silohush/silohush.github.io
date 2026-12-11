@@ -1,0 +1,33 @@
+{
+ "name": "frost_ram",
+ "voxels": 13916,
+ "triangles": 7588,
+ "parts_if_built_from_parts": 4298,
+ "extent_studs": [
+  11.2,
+  9.8,
+  5.6
+ ],
+ "colours_used": [
+  "band",
+  "face",
+  "fur",
+  "fur2",
+  "glow",
+  "horn",
+  "horn2",
+  "leg",
+  "snow"
+ ],
+ "checks": {
+  "triangles_within_20000": true,
+  "touches_ground": true,
+  "palette_at_most_10": true,
+  "has_glow_accent": true,
+  "roughly_symmetric": true,
+  "single_piece": true
+ },
+ "stray_voxels_removed": 2,
+ "pass": true,
+ "imported_in_studio": false
+}

@@ -17,5 +17,9 @@ Each example is editable, reproducible, and carries its evidence JSON. None has 
 - [[Example - VFX presets]]
 - [[Example - Blockout maps]]
 - [[Example - Gameplay logic]]
+- [[Example - Voxel creature and props]]
+- [[Example - Runway biomes]]
+- [[Example - Star Shop UI]]
+- [[Example - R15 clips]]
 
 Benchmarks deliberately avoid these. See [[Benchmark Suite - core]].

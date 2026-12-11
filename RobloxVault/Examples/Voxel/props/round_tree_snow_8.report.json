@@ -1,0 +1,28 @@
+{
+ "name": "round_tree_snow_8",
+ "voxels": 2075,
+ "triangles": 1836,
+ "parts_if_built_from_parts": 809,
+ "extent_studs": [
+  10.5,
+  14.5,
+  8.0
+ ],
+ "colours_used": [
+  "cap",
+  "leaf",
+  "leaf2",
+  "trunk"
+ ],
+ "checks": {
+  "triangles_within_20000": true,
+  "touches_ground": true,
+  "palette_at_most_10": true,
+  "has_glow_accent": false,
+  "roughly_symmetric": false,
+  "single_piece": true
+ },
+ "stray_voxels_removed": 0,
+ "pass": false,
+ "imported_in_studio": false
+}

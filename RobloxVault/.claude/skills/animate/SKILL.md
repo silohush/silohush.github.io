@@ -9,3 +9,4 @@ Read `Knowledge/Animation/AnimationTrack and Animator - reference.md` and `Knowl
 - Run `Tools/anim_check.py check` for slide, seam, support, markers; `fit` repairs root speed; `retime` gives `AdjustSpeed`.
 - Real import path is a gap: record what you observe in `Knowledge/Animation/Pipeline - Blender to Roblox animation.md`.
 - Capture video or keyframe frames for review when a rig is available.
+- R15 pose-to-pose clips: `Tools/anim_pose.py` (`Knowledge/Workflows/Workflow - R15 pose animation.md`). Always read the pose sheet: sign errors and floating feet show there, not in the numbers.

@@ -1,0 +1,27 @@
+{
+ "name": "pine_autumn_5",
+ "voxels": 4080,
+ "triangles": 3294,
+ "parts_if_built_from_parts": 1741,
+ "extent_studs": [
+  9.0,
+  19.0,
+  9.0
+ ],
+ "colours_used": [
+  "cap",
+  "leaf",
+  "leaf2"
+ ],
+ "checks": {
+  "triangles_within_20000": true,
+  "touches_ground": true,
+  "palette_at_most_10": true,
+  "has_glow_accent": false,
+  "roughly_symmetric": true,
+  "single_piece": true
+ },
+ "stray_voxels_removed": 0,
+ "pass": false,
+ "imported_in_studio": false
+}

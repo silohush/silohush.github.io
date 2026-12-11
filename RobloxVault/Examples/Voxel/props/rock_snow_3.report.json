@@ -1,0 +1,27 @@
+{
+ "name": "rock_snow_3",
+ "voxels": 1220,
+ "triangles": 1182,
+ "parts_if_built_from_parts": 539,
+ "extent_studs": [
+  9.0,
+  6.5,
+  6.0
+ ],
+ "colours_used": [
+  "cap",
+  "rock",
+  "rock2"
+ ],
+ "checks": {
+  "triangles_within_20000": true,
+  "touches_ground": true,
+  "palette_at_most_10": true,
+  "has_glow_accent": false,
+  "roughly_symmetric": false,
+  "single_piece": true
+ },
+ "stray_voxels_removed": 0,
+ "pass": false,
+ "imported_in_studio": false
+}

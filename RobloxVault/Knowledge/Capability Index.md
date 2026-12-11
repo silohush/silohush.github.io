@@ -20,6 +20,10 @@ Status words: **verified** = run with evidence on this machine; **checked off-en
 | [[Workflow - VFX preset check]] | preset, Luau | Python | `Tools/vfx_check.py` | checked off-engine; Luau authored | `Examples/VFX/` |
 | [[Workflow - Map blockout]] | layout, overview, Luau | Python, numpy, matplotlib | `Tools/map_blockout.py` | checked off-engine; Luau authored | `Examples/Map/` |
 | [[Workflow - Gameplay logic tests]] | tested modules | Python, lupa | `Tools/lua_test.py` | 17 tests pass on Lua 5.x | `Examples/Gameplay/` |
+| [[Workflow - Voxel forge]] | voxel creatures and props: GLB, Luau, render | Python, numpy, Pillow | `Tools/voxel_forge.py` | checked off-engine | `Examples/Voxel/` |
+| [[Workflow - Runway biome map]] | themed lane map, Luau builder | Python, numpy, matplotlib | `Tools/runway_map.py` | checked off-engine; Luau authored | `Examples/Runway/` |
+| [[Workflow - UI build]] | ScreenGui Luau, styled mocks | Python, Pillow | `Tools/ui_build.py` | checked on mocks; Luau authored | `Examples/UI/star_shop/` |
+| [[Workflow - R15 pose animation]] | KeyframeSequence Luau, pose sheet | Python, numpy, Pillow | `Tools/anim_pose.py` | checked off-engine; Luau authored | `Examples/Animation/r15/` |
 | [[Workflow - Vault operations]] | jobs, lessons, benchmarks | Python | `Tools/new_project.py`, `Tools/learn.py`, `Tools/benchmark.py` | run | `Projects/_template/` |
 
 ## Whole production stack, early view
@@ -27,9 +31,9 @@ Status words: **verified** = run with evidence on this machine; **checked off-en
 |---|---|
 | Hard-surface, organic, sculpted modelling in Blender | gap |
 | Rigging in Blender (humanoid, quadruped, serpent) | gap (documented limits only) |
-| Roblox animation import and KeyframeSequence export | gap |
+| KeyframeSequence authoring for R15 | implemented, unverified ([[Workflow - R15 pose animation]]); Blender import still a gap |
 | Face and avatar accessories | gap |
-| HUD, shop, menu Luau generation | gap (patterns in [[Pattern - Themed shop template]]) |
+| HUD, shop, menu Luau generation | implemented, unverified in Studio ([[Workflow - UI build]]) |
 | Music | gap |
 | Lighting, terrain, foliage | gap |
 | Full playable experience, onboarding, multiplayer | gap |

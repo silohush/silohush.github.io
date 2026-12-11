@@ -1,0 +1,112 @@
+{
+ "name": "IdleBreathe",
+ "loop": true,
+ "priority": "Idle",
+ "keyframes": [
+  {
+   "t": 0.0,
+   "pose": {
+    "UpperTorso": [
+     -2,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "RightLowerArm": [
+     12,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     12,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     -4,
+     0
+    ]
+   }
+  },
+  {
+   "t": 1.0,
+   "pose": {
+    "UpperTorso": [
+     3,
+     0,
+     1.5
+    ],
+    "RightUpperArm": [
+     -2,
+     0,
+     -9
+    ],
+    "LeftUpperArm": [
+     -2,
+     0,
+     9
+    ],
+    "RightLowerArm": [
+     18,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     18,
+     0,
+     0
+    ],
+    "Head": [
+     -3,
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "t": 2.0,
+   "pose": {
+    "UpperTorso": [
+     -2,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "RightLowerArm": [
+     12,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     12,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     -4,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "name": "GroundSlam",
+ "loop": false,
+ "priority": "Action",
+ "action_joint": "RightUpperArm",
+ "keyframes": [
+  {
+   "t": 0.0,
+   "pose": {}
+  },
+  {
+   "t": 0.18,
+   "pose": {
+    "UpperTorso": [
+     -15,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     -35,
+     0,
+     -10
+    ],
+    "LeftUpperArm": [
+     -35,
+     0,
+     10
+    ],
+    "RightUpperLeg": [
+     40,
+     0,
+     0
+    ],
+    "LeftUpperLeg": [
+     40,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -70,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -70,
+     0,
+     0
+    ],
+    "RightFoot": [
+     30,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     30,
+     0,
+     0
+    ],
+    "Head": [
+     -8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.42,
+   "pose": {
+    "UpperTorso": [
+     12,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     170,
+     0,
+     -12
+    ],
+    "LeftUpperArm": [
+     170,
+     0,
+     12
+    ],
+    "RightLowerArm": [
+     20,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     20,
+     0,
+     0
+    ],
+    "Head": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.52,
+   "marker": "Hit",
+   "pose": {
+    "UpperTorso": [
+     -40,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     60,
+     0,
+     -8
+    ],
+    "LeftUpperArm": [
+     60,
+     0,
+     8
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "Head": [
+     -15,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     60,
+     0,
+     0
+    ],
+    "LeftUpperLeg": [
+     60,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -95,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -95,
+     0,
+     0
+    ],
+    "RightFoot": [
+     35,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     35,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.68,
+   "pose": {
+    "UpperTorso": [
+     -43,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     56,
+     0,
+     -8
+    ],
+    "LeftUpperArm": [
+     56,
+     0,
+     8
+    ],
+    "RightLowerArm": [
+     8,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     8,
+     0,
+     0
+    ],
+    "Head": [
+     -17,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     62,
+     0,
+     0
+    ],
+    "LeftUpperLeg": [
+     62,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -98,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -98,
+     0,
+     0
+    ],
+    "RightFoot": [
+     36,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     36,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 1.05,
+   "pose": {}
+  }
+ ]
+}

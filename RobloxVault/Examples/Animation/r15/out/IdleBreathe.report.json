@@ -1,0 +1,22 @@
+{
+ "checks": {
+  "loop_closed": true,
+  "joint_limits": true,
+  "speed_readable": true,
+  "feet_on_ground": true,
+  "feet_do_not_slide": true,
+  "times_increasing": true
+ },
+ "metrics": {
+  "max_angular_speed_deg_s": 8,
+  "foot_height_error_studs": 0.0,
+  "foot_drift_studs": 0.0
+ },
+ "limit_violations": [],
+ "pass": true,
+ "played_in_studio": false,
+ "before_root_fit": {
+  "foot_height_error_studs": 0.0,
+  "foot_drift_studs": 0.0
+ }
+}
