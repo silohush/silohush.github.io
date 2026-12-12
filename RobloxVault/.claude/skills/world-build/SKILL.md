@@ -9,3 +9,5 @@ Read `Knowledge/World/World building basics.md` and `Knowledge/Workflows/Workflo
 - Review from player eye level and an overview; check spawn, collision, camera clearance, streaming and mobile performance in Studio when available.
 - Lane or runway maps: `Tools/runway_map.py` (`Knowledge/Workflows/Workflow - Runway biome map.md`), props from `Tools/voxel_forge.py`.
 - Knowledge first: open `Knowledge/Hubs/Hub - World Building.md`, or run `python3 Tools/find.py "<words from the brief>" --hub world`, and read the best matches (their Key facts and Pitfalls) before producing anything.
+
+- Runway maps: `Tools/runway_map.py --theme frost|pine|ember|grass|brick|candy|night|redlime`. See [[Workflow - Runway biome map]].

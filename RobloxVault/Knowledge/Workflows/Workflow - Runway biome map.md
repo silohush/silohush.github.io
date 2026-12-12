@@ -15,7 +15,7 @@ A themed runway map: `layout.json`, `plan.png`, `build_runway.luau` (lane, Neon 
 
 ## Run
 ```
-python3 Tools/runway_map.py <outdir> --theme frost --length 640 --seed 3     # themes frost, pine, ember
+python3 Tools/runway_map.py <outdir> --theme frost --length 640 --seed 3     # themes frost pine ember grass brick candy night redlime; --lane flat|checker
 ```
 
 ## Validation
@@ -26,6 +26,6 @@ DID NOT RUN: Studio build, playtest, performance, lighting look. Fog and brightn
 Paste `build_runway.luau` into the command bar of an empty place. Replace the block props with models from [[Workflow - Voxel forge]] by editing the `B[...]` builders.
 
 ## Examples
-`Examples/Runway/frost/`, `Examples/Runway/pine/`, `Examples/Runway/ember/` (93 props, about 920 to 1,000 parts each).
+`Examples/Runway/` has frost, pine, ember, grass, brick, candy, night and redlime (seed 3, 93 props each, all rule checks pass). The five newer themes come from clip 13638 in [[Intake log - batch 5]]; their Luau builders were not run.
 
 Style: [[Style - Runway biome map]]. Related: [[Workflow - Map blockout]], [[Capability Index]].

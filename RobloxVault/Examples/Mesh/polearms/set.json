@@ -1,0 +1,151 @@
+{
+ "seed": 4,
+ "weapons": [
+  {
+   "name": "spear_01",
+   "head": "leaf",
+   "palette": "gold",
+   "triangles": 360,
+   "height_studs": 8.28,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_02",
+   "head": "trident",
+   "palette": "silver",
+   "triangles": 432,
+   "height_studs": 9.14,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_03",
+   "head": "crescent",
+   "palette": "jade",
+   "triangles": 628,
+   "height_studs": 8.64,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_04",
+   "head": "winged",
+   "palette": "ember",
+   "triangles": 592,
+   "height_studs": 8.31,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_05",
+   "head": "halberd",
+   "palette": "void",
+   "triangles": 320,
+   "height_studs": 8.01,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_06",
+   "head": "ringed",
+   "palette": "bone",
+   "triangles": 592,
+   "height_studs": 8.89,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_07",
+   "head": "leaf",
+   "palette": "silver",
+   "triangles": 324,
+   "height_studs": 9.45,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_08",
+   "head": "trident",
+   "palette": "jade",
+   "triangles": 360,
+   "height_studs": 7.9,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_09",
+   "head": "crescent",
+   "palette": "ember",
+   "triangles": 628,
+   "height_studs": 8.6,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_10",
+   "head": "winged",
+   "palette": "void",
+   "triangles": 556,
+   "height_studs": 9.05,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_11",
+   "head": "halberd",
+   "palette": "bone",
+   "triangles": 320,
+   "height_studs": 9.45,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  },
+  {
+   "name": "spear_12",
+   "head": "ringed",
+   "palette": "gold",
+   "triangles": 628,
+   "height_studs": 8.73,
+   "checks": {
+    "tris_le_2000": true,
+    "no_nan": true,
+    "butt_on_origin": true
+   }
+  }
+ ],
+ "pass": true,
+ "imported_in_blender_or_studio": false
+}

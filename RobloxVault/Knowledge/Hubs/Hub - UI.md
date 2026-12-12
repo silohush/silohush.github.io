@@ -8,7 +8,7 @@ tags: [hub, ui, brain/ui]
 ---
 # Hub - UI
 
-Layout, input, motion, screens, styles, accessibility. **30 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Layout, input, motion, screens, styles, accessibility. **31 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `ui-build`.
@@ -39,6 +39,7 @@ Layout, input, motion, screens, styles, accessibility. **30 notes.** Written by 
 
 ## Patterns (code)
 - [[Pattern - Composition-first menu design]] `docs-read`
+- [[Pattern - Currency abbreviation and income rate]] `docs-read` - a simulator shows large numbers (clip 13078 in Intake log - batch 5: money `$245T`, income `+460B/s`). Function below was run against a Lua 5.5 int
 - [[Pattern - Themed shop template]] `docs-read`
 - [[Pattern - UI controller architecture]] `docs-read` - a game has more than two screens. One bootstrap script owns all UI; screens are modules; data arrives in one store.
 - [[Pattern - UI motion library]] `docs-read` - any panel opens, any button is pressed, any number changes. One module, one set of timings, one reduced-motion switch.

@@ -22,6 +22,7 @@ Status words: **verified** = run with evidence on this machine; **checked off-en
 | [[Workflow - Gameplay logic tests]] | tested modules | Python, lupa | `Tools/lua_test.py` | 17 tests pass on Lua 5.x | `Examples/Gameplay/` |
 | [[Workflow - Voxel forge]] | voxel creatures and props: GLB, Luau, render | Python, numpy, Pillow | `Tools/voxel_forge.py` | checked off-engine | `Examples/Voxel/` |
 | [[Workflow - Runway biome map]] | themed lane map, Luau builder | Python, numpy, matplotlib | `Tools/runway_map.py` | checked off-engine; Luau authored | `Examples/Runway/` |
+| [[Workflow - Polearm forge]] | spear and polearm set, GLB per weapon | Python, numpy, matplotlib | `Tools/polearm_forge.py` | mesh_audit pass; not imported | `Examples/Mesh/polearms/` |
 | [[Workflow - UI build]] | ScreenGui Luau, styled mocks | Python, Pillow | `Tools/ui_build.py` | checked on mocks; Luau authored | `Examples/UI/star_shop/` |
 | [[Workflow - R15 pose animation]] | KeyframeSequence Luau, pose sheet | Python, numpy, Pillow | `Tools/anim_pose.py` | checked off-engine; Luau authored | `Examples/Animation/r15/` |
 | [[Workflow - API lookup and Luau name check]] | offline Roblox API lookup (types, defaults, deprecations); name check of Luau | Python | `Tools/api.py` | implemented; names only | `Tools/data/roblox_api.json` |

@@ -8,7 +8,7 @@ tags: [hub, vfx, brain/vfx]
 ---
 # Hub - VFX
 
-Particles, beams, trails, camera feel, lighting and post effects. **39 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Particles, beams, trails, camera feel, lighting and post effects. **40 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `vfx-build`.
@@ -39,6 +39,7 @@ Particles, beams, trails, camera feel, lighting and post effects. **39 notes.** 
 - [[Technique - Crystal glow]] `docs-read`
 
 ## Recipes
+- [[Recipe - Ability showcase layering]] `assumption` - a big ability or a weapon trailer needs the "massive layered burst" look (clip 13637 in Intake log - batch 5): ground rings, light pillars, streaki
 - [[Recipe - Ambient environment particles]] `docs-read` - a biome needs air: snowfall, drifting embers, fireflies, dust motes or falling leaves, everywhere the player goes, at a fixed particle budget.
 - [[Recipe - Explosion]] `docs-read` - a bomb, barrel or boss attack needs a full explosion: flash, fireball, smoke, debris, embers, ground ring, light and camera shake.
 - [[Recipe - Fire torch and brazier]] `docs-read` - a map needs torches, braziers or campfires: looping flame, embers, smoke and a flickering light, cheap enough to place dozens.

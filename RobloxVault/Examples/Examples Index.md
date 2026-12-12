@@ -19,6 +19,7 @@ Each example is editable, reproducible, and carries its evidence JSON. None has 
 - [[Example - Gameplay logic]]
 - [[Example - Voxel creature and props]]
 - [[Example - Runway biomes]]
+- [[Example - Polearm set]]
 - [[Example - Star Shop UI]]
 - [[Example - R15 clips]]
 

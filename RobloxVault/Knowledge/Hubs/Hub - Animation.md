@@ -8,7 +8,7 @@ tags: [hub, animation, brain/animation]
 ---
 # Hub - Animation
 
-Rigs, clips, timing, blending, procedural motion, cutscenes. **31 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Rigs, clips, timing, blending, procedural motion, cutscenes. **32 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `animate`.
@@ -44,6 +44,7 @@ Rigs, clips, timing, blending, procedural motion, cutscenes. **31 notes.** Writt
 
 ## Recipes
 - [[Recipe - Biped walk and run cycles]] `docs-read` - authoring or retiming an R15 walk or run so the feet do not slide at a given `WalkSpeed`.
+- [[Recipe - Boss idle and presence loop]] `assumption` - a large creature or boss stands in view (lobby, intro, shop pet) and must feel alive without moving its feet. Decoded from clip 13071 in Intake log
 - [[Recipe - Hit reactions, knockback and ragdoll hand-off]] `docs-read` - a character takes a hit, gets pushed, staggers, or dies into physics.
 - [[Recipe - Idle variations]] `docs-read` - a character or NPC stands still and must look alive without drawing attention.
 - [[Recipe - Jump, fall, land and dash]] `docs-read` - authoring airborne and dash clips and switching them from Humanoid state.

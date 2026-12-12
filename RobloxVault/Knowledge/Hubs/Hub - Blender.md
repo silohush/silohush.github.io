@@ -8,7 +8,7 @@ tags: [hub, blender, brain/blender]
 ---
 # Hub - Blender
 
-Modelling, UVs, rigs, export, import, budgets, voxel and procedural meshes. **27 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Modelling, UVs, rigs, export, import, budgets, voxel and procedural meshes. **29 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `model-3d`.
@@ -17,6 +17,7 @@ Modelling, UVs, rigs, export, import, budgets, voxel and procedural meshes. **27
 
 ## Workflows (tools that run)
 - [[Workflow - Blender export]]
+- [[Workflow - Polearm forge]]
 - [[Workflow - Procedural mesh and audit]]
 - [[Workflow - Voxel forge]]
 
@@ -51,6 +52,7 @@ Modelling, UVs, rigs, export, import, budgets, voxel and procedural meshes. **27
 - [[Style - Faceted shard creatures]] `docs-read`
 
 ## Examples (with evidence)
+- [[Example - Polearm set]]
 - [[Example - Shard creatures]]
 - [[Example - Voxel creature and props]]
 

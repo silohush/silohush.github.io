@@ -11,3 +11,5 @@ Read `Knowledge/3D/Roblox mesh, rig and texture limits - reference.md` and the s
 - Style profile first if the style is new: use `style-research`.
 - Voxel pets, props and foliage: `Tools/voxel_forge.py` with a part spec; read `Styles/Style - Voxel stud creatures.md` and `Knowledge/Workflows/Workflow - Voxel forge.md`. Look at the three-view render before delivering.
 - Knowledge first: open `Knowledge/Hubs/Hub - Blender.md`, or run `python3 Tools/find.py "<words from the brief>" --hub blender`, and read the best matches (their Key facts and Pitfalls) before producing anything.
+
+- Weapon sets (spears, polearms): `python3 Tools/polearm_forge.py <outdir> --count 12`, then `Tools/mesh_audit.py` on each GLB. See [[Workflow - Polearm forge]] and [[Style - Fantasy polearm set]].

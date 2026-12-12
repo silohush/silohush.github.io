@@ -8,7 +8,7 @@ tags: [hub, gameplay, brain/gameplay]
 ---
 # Hub - Gameplay
 
-Systems, networking, data, combat, NPCs, economy code. **20 notes.** Written by `Tools/hubs.py`; do not edit by hand.
+Systems, networking, data, combat, NPCs, economy code. **21 notes.** Written by `Tools/hubs.py`; do not edit by hand.
 
 ## Start here
 - Skill: `gameplay-build`.
@@ -37,6 +37,9 @@ Systems, networking, data, combat, NPCs, economy code. **20 notes.** Written by 
 - [[Pattern - Round state machine with replicated timer]] `docs-read` - a game runs in rounds (Intermission, Loading, Playing, Ending) and every client, including one that joins mid-round, must show the same phase and c
 - [[Pattern - Typed remote layer with validation and rate limits]] `docs-read` - a game has more than two remotes. One module owns every remote, so no script creates or looks up remotes by hand, and no server handler runs before
 - [[Pattern - Weighted random with luck and pity]] `docs-read` - rolling eggs, crates, drops or spins. One pure module computes the real odds and performs the roll, so the odds shown to the player and the odds us
+
+## Recipes
+- [[Recipe - First-person viewmodel weapons]] `assumption` - a weapon should be seen from the first-person camera with its own arms, inspect and equip motion (clip 13639 in Intake log - batch 5: blocky white 
 
 ## Checklists
 - [[DataStore safety checklist]] `assumption`
